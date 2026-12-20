@@ -1,0 +1,13 @@
+{
+ "tiles": [
+  "https://sgx.geodatenzentrum.de/gdz_basemapde_vektor/tiles/v2/bm_web_de_3857/{z}/{x}/{y}.pbf"
+ ],
+ "maxzoom": 15,
+ "bounds": [
+  5.8,
+  47.2,
+  15.1,
+  55.1
+ ],
+ "attribution": "GeoBasis-DE"
+}

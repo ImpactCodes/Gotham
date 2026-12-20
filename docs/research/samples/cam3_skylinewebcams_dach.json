@@ -1,0 +1,1549 @@
+{
+ "fetchedAt": "2026-12-19",
+ "note": "Übersichts- und Kameraseiten von skylinewebcams.com, gekürzt; keine Tokens",
+ "cameras": [
+  {
+   "country": "DE",
+   "region": "baden-wurttemberg",
+   "id": "4964",
+   "url": "/de/webcam/deutschland/baden-wurttemberg/st-blasien/st-blasien.html",
+   "title": "St. Blasien - Deutschland",
+   "desc": "St. Blasien, direkt am Dom St. Blasien, Sanatorium und historischen Sanagarten",
+   "player": "skyline-hls-token",
+   "youtubeId": null,
+   "since": "2024-06-26T10:00:00+02:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 16798,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "baden-wurttemberg",
+   "id": "1040",
+   "url": "/de/webcam/deutschland/baden-wurttemberg/baden-baden/baden-baden.html",
+   "title": "Baden-Baden",
+   "desc": "Blick auf Goetheplatz vom Theater Baden-Baden",
+   "player": "skyline-hls-token",
+   "youtubeId": null,
+   "since": "2018-10-16T10:00:00+02:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 18117,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "baden-wurttemberg",
+   "id": "2247",
+   "url": "/de/webcam/deutschland/baden-wurttemberg/baden-baden/augustaplatz.html",
+   "title": "Baden-Baden - Augustaplatz",
+   "desc": "Blick auf den Augustaplatz in Baden-Baden, Deutschland",
+   "player": "youtube",
+   "youtubeId": "JBKs0WYlbHQ",
+   "since": "2021-08-25T10:00:00+02:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 16871,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "baden-wurttemberg",
+   "id": "4709",
+   "url": "/de/webcam/deutschland/baden-wurttemberg/kirchzarten/storks-nest.html",
+   "title": "Storchennest-Kirchzarten",
+   "desc": "Blick über das Storchennest in Kirchzarten, Deutschland",
+   "player": "youtube",
+   "youtubeId": "W2CicgFq5oo",
+   "since": "2024-02-26T10:00:00+01:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 32437,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "baden-wurttemberg",
+   "id": "5238",
+   "url": "/de/webcam/deutschland/baden-wurttemberg/sinsheim/technik-museum.html",
+   "title": "Technik Museum - Sinsheim",
+   "desc": "Blick über das Technikmuseum in Sinsheim, Deutschland",
+   "player": "youtube",
+   "youtubeId": "-lCARbJrSAw",
+   "since": "2024-10-28T10:00:00+01:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 23751,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "baden-wurttemberg",
+   "id": "2246",
+   "url": "/de/webcam/deutschland/baden-wurttemberg/biberach-an-der-riss/biberach-an-der-riss.html",
+   "title": "Biberach an der Riß - Deutschland",
+   "desc": "Blick auf den Marktplatz in Biberach an der Riß, Deutschland",
+   "player": "youtube",
+   "youtubeId": "RR_bvFBoM2s",
+   "since": "2021-08-25T10:00:00+02:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 21809,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "bayern",
+   "id": "3485",
+   "url": "/de/webcam/deutschland/bayern/schwangau/schloss-neuschwanstein.html",
+   "title": "Schwangau - Schloss Neuschwanstein",
+   "desc": "Panoramablick auf Schwangau, die Schlösser Neuschwanstein und Hohenschwangau",
+   "player": "skyline-hls-token",
+   "youtubeId": null,
+   "since": "2022-11-07T10:00:00+01:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 18223,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "bayern",
+   "id": "506",
+   "url": "/de/webcam/deutschland/bayern/kochel-am-see/walchensee.html",
+   "title": "Aus Walchensee am Walchensee",
+   "desc": "Panoramablick vom Herzogstand zum Jochberg - Sachenbach, 5 m. über dem Seespiegel (803 m.)",
+   "player": "skyline-hls-token",
+   "youtubeId": null,
+   "since": "2015-08-25T10:00:00+02:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 4300,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "bayern",
+   "id": "5796",
+   "url": "/de/webcam/deutschland/bayern/grainau/wetterstein.html",
+   "title": "Grainau - Deutschland",
+   "desc": "Grainau, Blick auf das Wettersteingebirge, von der Alpspitze links, bis zur Zugspitze, dem höchsten Berg Deutschlands, rechts im Bild",
+   "player": "skyline-hls-token",
+   "youtubeId": null,
+   "since": "2025-10-21T10:00:00+02:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 15051,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "bayern",
+   "id": "4772",
+   "url": "/de/webcam/deutschland/bayern/neustadt-an-der-aisch/flugplatz.html",
+   "title": "Neustadt an der Aisch - Flugplatz EDQN",
+   "desc": "Neustadt an der Aisch, Panoramatour zum Flugplatz EDQN, in der Nähe von Nürnberg",
+   "player": "skyline-hls-token",
+   "youtubeId": null,
+   "since": "2024-03-22T10:00:00+01:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 12028,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "bayern",
+   "id": "3753",
+   "url": "/de/webcam/deutschland/bayern/gunzenhausen/frankisches-seenland.html",
+   "title": "Gunzenhausen - Fränkisches Seenland",
+   "desc": "Gunzenhausen, Blick auf das Wassersportzentrum im Herzen des Fränkischen Seenlandes",
+   "player": "skyline-hls-token",
+   "youtubeId": null,
+   "since": "2023-02-14T10:00:00+01:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 13078,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "bayern",
+   "id": "6243",
+   "url": "/de/webcam/deutschland/bayern/bad-hindelang/allgau.html",
+   "title": "Bad Hindelang - Allgäu",
+   "desc": "Bad Hindelang, Panorama der Allgäuer Alpen",
+   "player": "skyline-hls-token",
+   "youtubeId": null,
+   "since": "2026-10-16T10:00:00+02:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 11867,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "bayern",
+   "id": "6230",
+   "url": "/de/webcam/deutschland/bayern/munchen/marienplatz.html",
+   "title": "München - Deutschland",
+   "desc": "Blick über den Marienplatz in München, Deutschland",
+   "player": "youtube",
+   "youtubeId": "VAS9A0LRGHA",
+   "since": "2026-10-09T10:00:00+02:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 27167,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "bayern",
+   "id": "3279",
+   "url": "/de/webcam/deutschland/bayern/oberbayern/munchen.html",
+   "title": "Oktoberfest - München",
+   "desc": "Blick auf die Tribünen und Fahrgeschäfte des Oktoberfestes in München",
+   "player": "youtube",
+   "youtubeId": "MW_4HaVspb8",
+   "since": "2022-09-06T10:00:00+02:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 21062,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "bayern",
+   "id": "3872",
+   "url": "/de/webcam/deutschland/bayern/freilassing/train-station.html",
+   "title": "Freilassing - Bahnhof",
+   "desc": "Panoramablick auf den Bahnhof Freilassing in Deutschland",
+   "player": "youtube",
+   "youtubeId": "0MlyBggb_Vo",
+   "since": "2023-03-15T10:00:00+01:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 19939,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "bayern",
+   "id": "4989",
+   "url": "/de/webcam/deutschland/bayern/gstadt-am-chiemsee/gstadt-am-chiemsee.html",
+   "title": "Gstadt am Chiemsee - Deutschland",
+   "desc": "Blick von Gstadt am Chiemsee, Deutschland",
+   "player": "youtube",
+   "youtubeId": "5xBjDA9idjA",
+   "since": "2024-07-04T10:00:00+02:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 18995,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "bayern",
+   "id": "4499",
+   "url": "/de/webcam/deutschland/bayern/oberbayern/munchen-michaelianger.html",
+   "title": "München - Michaelianger",
+   "desc": "Blick über den Michaelianger Park in München",
+   "player": "youtube",
+   "youtubeId": "KxWuwC7R5kY",
+   "since": "2023-12-04T10:00:00+01:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 16472,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "bayern",
+   "id": "4779",
+   "url": "/de/webcam/deutschland/bayern/weiszenburg/peregrine-falcons.html",
+   "title": "Wanderfalken aus Weißenburg - Deutschland",
+   "desc": "Blick auf das Wanderfalkennest in Weißenburg, Deutschland",
+   "player": "youtube",
+   "youtubeId": "LcD7xlaQjPk",
+   "since": "2024-03-28T10:00:00+01:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 17304,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "bayern",
+   "id": "4781",
+   "url": "/de/webcam/deutschland/bayern/weiszenburg/panorama.html",
+   "title": "Panorama von Weißenburg - Deutschland",
+   "desc": "Panoramablick über Weißenburg, Deutschland",
+   "player": "youtube",
+   "youtubeId": "SLnxBYwRb4Q",
+   "since": "2024-03-28T10:00:00+01:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 15626,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "bayern",
+   "id": "5514",
+   "url": "/de/webcam/deutschland/bayern/chieming/chiemsee.html",
+   "title": "Chieming - Deutschland",
+   "desc": "Blick auf den Chiemsee in Chieming, Deutschland",
+   "player": "youtube",
+   "youtubeId": "JYjzs87VjoY",
+   "since": "2025-04-15T10:00:00+02:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 12227,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "brandenburg",
+   "id": "803",
+   "url": "/de/webcam/deutschland/brandenburg/kyritz/kyritz-brandenburg.html",
+   "title": "Kyritz - Brandenburg",
+   "desc": "Die Webcam überblickt vom Rathaus den Marktplatz der Hansestadt Kyritz",
+   "player": "skyline-hls-token",
+   "youtubeId": null,
+   "since": "2016-11-16T10:00:00+01:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 8909,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "brandenburg",
+   "id": "4786",
+   "url": "/de/webcam/deutschland/brandenburg/havelsee/stork-of-fohrde.html",
+   "title": "Störche aus Fohrde - Deutschland",
+   "desc": "Blick auf das Storchennest in Fohrde, Deutschland",
+   "player": "youtube",
+   "youtubeId": "lr0r1bmVNvU",
+   "since": "2024-03-28T10:00:00+01:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 22056,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "hessen",
+   "id": "2690",
+   "url": "/de/webcam/deutschland/hessen/lindenfels/lindenfels-assia.html",
+   "title": "Lindenfels - Hessen",
+   "desc": "Im südhessischen vorderen Odenwald am Fuße der Burgruine Lindenfels im wunderschönen Schlierbachtal",
+   "player": "skyline-hls-token",
+   "youtubeId": null,
+   "since": "2021-12-03T10:00:00+01:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 9659,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "hessen",
+   "id": "2100",
+   "url": "/de/webcam/deutschland/hessen/bad-wildungen/bad-wildungen-brunnenallee-street.html",
+   "title": "Bad Wildungen - Brunnenallee",
+   "desc": "Blick auf die Innenstadt von Bad Wildungen und die Brunnenallee",
+   "player": "youtube",
+   "youtubeId": "pwC0sesDg0Q",
+   "since": "2021-08-02T10:00:00+02:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 27558,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "hessen",
+   "id": "2120",
+   "url": "/de/webcam/deutschland/hessen/bad-wildungen/bad-wildungen-town-hall.html",
+   "title": "Bad Wildungen - Rathaus",
+   "desc": "Blick auf Rathaus und Marktplatz",
+   "player": "youtube",
+   "youtubeId": "N-E1eKgJ0sY",
+   "since": "2021-08-03T10:00:00+02:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 30078,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "hessen",
+   "id": "3058",
+   "url": "/de/webcam/deutschland/hessen/altenstadt/lindheim.html",
+   "title": "Lindheim - Storchennest",
+   "desc": "Blick über das Storchennest in Lindheim, Deutschland",
+   "player": "youtube",
+   "youtubeId": "JhajwzEv1Fo",
+   "since": "2022-05-12T10:00:00+02:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 27422,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "lower-saxony",
+   "id": "5416",
+   "url": "/de/webcam/deutschland/lower-saxony/goslar/marktkirche-und-marktplatz.html",
+   "title": "Goslar - Deutschland",
+   "desc": "Goslar, Blick auf den Hohen Weg in Richtung Marktkirche und Marktkirchhof",
+   "player": "skyline-hls-token",
+   "youtubeId": null,
+   "since": "2025-02-19T10:00:00+01:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 22047,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "lower-saxony",
+   "id": "6281",
+   "url": "/de/webcam/deutschland/lower-saxony/spiekeroog/hafen-spiekeroog.html",
+   "title": "Spiekeroog - Deutschland",
+   "desc": "Blick auf den Hafen von Spiekeroog in der Nordsee",
+   "player": "skyline-hls-token",
+   "youtubeId": null,
+   "since": "2026-11-20T10:00:00+01:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 9231,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "lower-saxony",
+   "id": "2105",
+   "url": "/de/webcam/deutschland/lower-saxony/cuxhaven/cuxhaven-duhnen-strand-beach.html",
+   "title": "Cuxhaven - Strand Duhnen Strand",
+   "desc": "Blick auf den Strand Duhnen Strand",
+   "player": "youtube",
+   "youtubeId": "SZp1Q6LX7Wk",
+   "since": "2021-08-02T10:00:00+02:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 23796,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "lower-saxony",
+   "id": "3057",
+   "url": "/de/webcam/deutschland/lower-saxony/alfeld/storks-nest.html",
+   "title": "Alfeld - Storchennest",
+   "desc": "Blick über das Storchennest in Alfeld, Deutschland",
+   "player": "youtube",
+   "youtubeId": "XAGhVi3THeQ",
+   "since": "2022-05-12T10:00:00+02:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 23962,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "lower-saxony",
+   "id": "2115",
+   "url": "/de/webcam/deutschland/lower-saxony/dornum/dornum-dornumersiel-beach.html",
+   "title": "Dornum - Strand Dornumersiel",
+   "desc": "Blick auf den Strand von Dornumersiel",
+   "player": "youtube",
+   "youtubeId": "PWe3H9DP6cc",
+   "since": "2021-08-02T10:00:00+02:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 13339,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "lower-saxony",
+   "id": "5263",
+   "url": "/de/webcam/deutschland/lower-saxony/hannover/train.html",
+   "title": "Hannover - Bahnverkehr",
+   "desc": "Zugverkehrsüberwachung in Hannover",
+   "player": "youtube",
+   "youtubeId": "7LgzZdKn8xY",
+   "since": "2024-11-08T10:00:00+01:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 14028,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "lower-saxony",
+   "id": "2942",
+   "url": "/de/webcam/deutschland/lower-saxony/goslar/hahnenklee.html",
+   "title": "Hahnenklee - Deutschland",
+   "desc": "Blick auf den Hahnenklee-Teich in Deutschland",
+   "player": "youtube",
+   "youtubeId": "D7jxNJvJ6G0",
+   "since": "2022-03-11T10:00:00+01:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 21131,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "lower-saxony",
+   "id": "3212",
+   "url": "/de/webcam/deutschland/lower-saxony/cuxhaven/beach.html",
+   "title": "Cuxhavener Strand - Deutschland",
+   "desc": "Blick auf den Strand von Cuxhaven in Deutschland",
+   "player": "youtube",
+   "youtubeId": "_JdIwXDy3CU",
+   "since": "2022-07-28T10:00:00+02:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 18093,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "mecklenburg-vorpommern",
+   "id": "5973",
+   "url": "/de/webcam/deutschland/mecklenburg-vorpommern/mirow/landkreis-mecklenburgische-seenplatte.html",
+   "title": "Mirow - Deutschland",
+   "desc": "Blankenförde, Camping Mecklenburgische Seenplatte",
+   "player": "skyline-hls-token",
+   "youtubeId": null,
+   "since": "2026-03-06T10:00:00+01:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 3911,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "mecklenburg-vorpommern",
+   "id": "5620",
+   "url": "/de/webcam/deutschland/mecklenburg-vorpommern/ahlbeck/ahlbeck.html",
+   "title": "Ahlbeck - Deutschland",
+   "desc": "Panoramablick über den Strand von Ahlbeck, Deutschland",
+   "player": "youtube",
+   "youtubeId": "Uvhj6SvU5WI",
+   "since": "2025-06-24T10:00:00+02:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 16131,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "mecklenburg-vorpommern",
+   "id": "3110",
+   "url": "/de/webcam/deutschland/mecklenburg-vorpommern/rostock/warnemunde.html",
+   "title": "Rostock-Warnemünde",
+   "desc": "Blick auf das Warnemünder Dock in Rostock, Deutschland",
+   "player": "youtube",
+   "youtubeId": "EYdVPJ_wvHo",
+   "since": "2022-06-10T10:00:00+02:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 12503,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "mecklenburg-vorpommern",
+   "id": "2113",
+   "url": "/de/webcam/deutschland/mecklenburg-vorpommern/rostock/rostock-neustrelitz-warnemunde-railway.html",
+   "title": "Rostock - Neustrelitz-Warnemünde-Bahn",
+   "desc": "Blick auf die Neustrelitz-Warnemünde-Bahn mit der Warner im Hintergrund",
+   "player": "youtube",
+   "youtubeId": "dAHJivjQHlU",
+   "since": "2021-08-02T10:00:00+02:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 17661,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "mecklenburg-vorpommern",
+   "id": "5621",
+   "url": "/de/webcam/deutschland/mecklenburg-vorpommern/heringsdorf/heringsdorf.html",
+   "title": "Heringsdorf - Deutschland",
+   "desc": "Panoramablick über den Strand von Heringsdorf, Deutschland",
+   "player": "youtube",
+   "youtubeId": "flDfQPtZ8Qg",
+   "since": "2025-06-24T10:00:00+02:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 14544,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "mecklenburg-vorpommern",
+   "id": "5824",
+   "url": "/de/webcam/deutschland/mecklenburg-vorpommern/putgarten/kap-arkona.html",
+   "title": "Putgarten - Cape Arkona",
+   "desc": "Blick vom Kap Arkona in Putgarten, Deutschland",
+   "player": "youtube",
+   "youtubeId": "6G4_xtIDgy8",
+   "since": "2025-11-11T10:00:00+01:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 17853,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "north-rhine-westphalia",
+   "id": "4587",
+   "url": "/de/webcam/deutschland/north-rhine-westphalia/aachen/aachen.html",
+   "title": "Aachen",
+   "desc": "Aachen, Blick auf den Hof der Altstadt",
+   "player": "skyline-hls-token",
+   "youtubeId": null,
+   "since": "2024-01-19T10:00:00+01:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 24375,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "north-rhine-westphalia",
+   "id": "1230",
+   "url": "/de/webcam/deutschland/north-rhine-westphalia/cologne/cologne.html",
+   "title": "Köln",
+   "desc": "Blick von Köln-Sürth auf den Rhein in Richtung Bergisches Land (der idealer Punkt, um die Rheinpegel zu beobachten)",
+   "player": "skyline-hls-token",
+   "youtubeId": null,
+   "since": "2020-07-03T10:00:00+02:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 12048,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "north-rhine-westphalia",
+   "id": "3627",
+   "url": "/de/webcam/deutschland/north-rhine-westphalia/dortmund/dortmund-hansaplatz.html",
+   "title": "Dortmund - Hansplatz",
+   "desc": "Blick über den Hansplatz in Dortmund, Deutschland",
+   "player": "youtube",
+   "youtubeId": "U8jWjP5yUJg",
+   "since": "2022-12-21T10:00:00+01:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 25233,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "north-rhine-westphalia",
+   "id": "4782",
+   "url": "/de/webcam/deutschland/north-rhine-westphalia/cologne/bonn-falcons.html",
+   "title": "Bonn Falcons - Deutschland",
+   "desc": "Blick auf das Falkennest in Bonn, Deutschland",
+   "player": "youtube",
+   "youtubeId": "xa3PwsCqY_0",
+   "since": "2024-03-28T10:00:00+01:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 16518,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "north-rhine-westphalia",
+   "id": "2413",
+   "url": "/de/webcam/deutschland/north-rhine-westphalia/recke/animal-and-bird-feede.html",
+   "title": "Recke - Tier- &amp; Vogelfutterhaus",
+   "desc": "Blick auf das Tier- und Vogelhäuschen in Recke, Deutschland",
+   "player": "youtube",
+   "youtubeId": "l0nT3wSnxEo",
+   "since": "2021-09-08T10:00:00+02:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 33092,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "north-rhine-westphalia",
+   "id": "3257",
+   "url": "/de/webcam/deutschland/north-rhine-westphalia/rees/rees.html",
+   "title": "Rees - Deutschland",
+   "desc": "Blick über den Rhein von Rees, Deutschland",
+   "player": "youtube",
+   "youtubeId": "gF4Cle4U9_w",
+   "since": "2022-08-29T10:00:00+02:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 14497,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "north-rhine-westphalia",
+   "id": "4809",
+   "url": "/de/webcam/deutschland/north-rhine-westphalia/cologne/cathedral.html",
+   "title": "Kölner Dom - Deutschland",
+   "desc": "Panoramablick auf den Kölner Dom, Deutschland",
+   "player": "youtube",
+   "youtubeId": "u3pwYYYeDKE",
+   "since": "2024-04-16T10:00:00+02:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 15861,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "north-rhine-westphalia",
+   "id": "5663",
+   "url": "/de/webcam/deutschland/north-rhine-westphalia/ratingen/panorama.html",
+   "title": "Panorama von Ratinger - Deutschland",
+   "desc": "Panoramablick über Ratinger, Deutschland",
+   "player": "youtube",
+   "youtubeId": "XhI8CZ3ktac",
+   "since": "2025-07-15T10:00:00+02:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 18429,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "north-rhine-westphalia",
+   "id": "5664",
+   "url": "/de/webcam/deutschland/north-rhine-westphalia/ratingen/ratingen.html",
+   "title": "Ratinger - Deutschland",
+   "desc": "Panoramablick auf die Altstadt von Ratinger, Deutschland",
+   "player": "youtube",
+   "youtubeId": "XhI8CZ3ktac",
+   "since": "2025-07-15T10:00:00+02:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 18429,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "north-rhine-westphalia",
+   "id": "5229",
+   "url": "/de/webcam/deutschland/north-rhine-westphalia/olsberg/olsberg.html",
+   "title": "Olsberg - Deutschland",
+   "desc": "Panoramablick über Olsberg, Deutschland",
+   "player": "youtube",
+   "youtubeId": "_jAlzVCAoe8",
+   "since": "2024-10-22T10:00:00+02:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 17767,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "rheinland-pfalz",
+   "id": "3154",
+   "url": "/de/webcam/deutschland/rheinland-pfalz/linz-am-rhein/der-rhein.html",
+   "title": "Linz am Rhein - Rhein",
+   "desc": "Linz am Rhein, Blick auf den Rhein, die Erperler Ley und die Brücke von Remagen im Hintergrund",
+   "player": "skyline-hls-token",
+   "youtubeId": null,
+   "since": "2022-07-01T10:00:00+02:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 7026,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "rheinland-pfalz",
+   "id": "2260",
+   "url": "/de/webcam/deutschland/rheinland-pfalz/boppard/rhine-valley.html",
+   "title": "Boppard - Rheintal",
+   "desc": "Blick über das Rheintal von Boppard, Deutschland",
+   "player": "youtube",
+   "youtubeId": "heh5yYqqCa0",
+   "since": "2021-08-26T10:00:00+02:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 20694,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "rheinland-pfalz",
+   "id": "3943",
+   "url": "/de/webcam/deutschland/rheinland-pfalz/filsen/bopparder-hamm.html",
+   "title": "Filsen-Bopparder Hamm",
+   "desc": "Blick auf die Biegung des Bopparder Hamm in Deutschland",
+   "player": "youtube",
+   "youtubeId": "rTR0fkzM-tI",
+   "since": "2023-04-03T10:00:00+02:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 20941,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "rheinland-pfalz",
+   "id": "5135",
+   "url": "/de/webcam/deutschland/rheinland-pfalz/boppard/boppard.html",
+   "title": "Boppard - Deutschland",
+   "desc": "Blick von Boppard und dem Rhein in Deutschland",
+   "player": "youtube",
+   "youtubeId": "HZjgxHtNWoQ",
+   "since": "2024-09-13T10:00:00+02:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 20962,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "rheinland-pfalz",
+   "id": "6022",
+   "url": "/de/webcam/deutschland/rheinland-pfalz/kirn/panorama.html",
+   "title": "Panorama von Kirn - Deutschland",
+   "desc": "Panoramablick über Kirn, Deutschland",
+   "player": "youtube",
+   "youtubeId": "Rzpgp9eylzw",
+   "since": "2026-04-10T10:00:00+02:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 24893,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "sachsen-anhalt",
+   "id": "5577",
+   "url": "/de/webcam/deutschland/sachsen-anhalt/oberharz-am-brocken/tanne-im-harz.html",
+   "title": "Tanne im Harz",
+   "desc": "Panoramablick auf Tanne, Ortsteil Oberharz am Brocken",
+   "player": "skyline-hls-token",
+   "youtubeId": null,
+   "since": "2025-05-23T10:00:00+02:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 7330,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "sachsen-anhalt",
+   "id": "5847",
+   "url": "/de/webcam/deutschland/sachsen-anhalt/magdeburg/altstadt.html",
+   "title": "Magdeburg - Deutschland",
+   "desc": "Magdeburg, Blick auf die Altstadt mit der St.-Johannis-Kirche im Hintergrund",
+   "player": "skyline-hls-token",
+   "youtubeId": null,
+   "since": "2025-11-25T10:00:00+01:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 17021,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "sachsen-anhalt",
+   "id": "6218",
+   "url": "/de/webcam/deutschland/sachsen-anhalt/naumburg/bad-kosen-gradierwerk.html",
+   "title": "Bad Kösen - Gradierwerk",
+   "desc": "Bad Kösen, Blick auf das Gradierwerk, Naumburg",
+   "player": "skyline-hls-token",
+   "youtubeId": null,
+   "since": "2026-09-29T10:00:00+02:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 7804,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "sachsen-anhalt",
+   "id": "3585",
+   "url": "/de/webcam/deutschland/sachsen-anhalt/naumburg/marktplatz.html",
+   "title": "Naumburg - Marktplatz",
+   "desc": "Blick über den Marktplatz von Naumburg, Deutschland",
+   "player": "youtube",
+   "youtubeId": "WoybvWtR4h0",
+   "since": "2022-12-07T10:00:00+01:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 30787,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "thuringen",
+   "id": "5374",
+   "url": "/de/webcam/deutschland/thuringen/bad-lobenstein/alter-turm.html",
+   "title": "Bad Lobenstein - Deutschland",
+   "desc": "Bad Lobenstein, Richtung Alter Turm, das  Wahrzeichen der Stadt",
+   "player": "skyline-hls-token",
+   "youtubeId": null,
+   "since": "2025-01-22T10:00:00+01:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 7281,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "DE",
+   "region": "thuringen",
+   "id": "3582",
+   "url": "/de/webcam/deutschland/thuringen/bad-langensalza/bad-langensalza.html",
+   "title": "Bad Langensalza - Deutschland",
+   "desc": "Panoramablick über Bad Langensalza in Deutschland",
+   "player": "youtube",
+   "youtubeId": "huTfRXMDFTk",
+   "since": "2022-12-07T10:00:00+01:00",
+   "embedImage": {
+    "status": 200,
+    "bytes": 23749,
+    "w": 450,
+    "h": 264
+   }
+  },
+  {
+   "country": "AT",
+   "region": "salzburg",
+   "id": "3",
+   "url": "/de/webcam/austria/salzburg/radstadt/radstadt.html",
+   "title": "Radstadt",
+   "desc": "Panorama-Blick über den zentralen Platz der Stadt",
+   "player": "skyline-hls-token",
+   "youtubeId": null,
+   "since": "2018-07-04T10:00:00+02:00"
+  },
+  {
+   "country": "AT",
+   "region": "salzburg",
+   "id": "940",
+   "url": "/de/webcam/austria/salzburg/altenmarkt-im-pongau/altenmarkt-im-pongau.html",
+   "title": "Altenmarkt im Pongau - Österreich",
+   "desc": "Blick über das Skigebiet in Altenmarkt im Pongau, Österreich",
+   "player": "skyline-hls-token",
+   "youtubeId": null,
+   "since": "2017-06-30T10:00:00+02:00"
+  },
+  {
+   "country": "AT",
+   "region": "salzburg",
+   "id": "4568",
+   "url": "/de/webcam/austria/salzburg/salzburg/gaisberg.html",
+   "title": "Gaisberg-Gipfel - Österreich",
+   "desc": "Blick vom Gaisber Peak in Österreich",
+   "player": "youtube",
+   "youtubeId": "uZV_CZCAf8g",
+   "since": "2024-01-09T10:00:00+01:00"
+  },
+  {
+   "country": "AT",
+   "region": "salzburg",
+   "id": "2342",
+   "url": "/de/webcam/austria/salzburg/salzburg/embach.html",
+   "title": "Embach - Österreich",
+   "desc": "Blick über das Dorf Embach in Österreich",
+   "player": "youtube",
+   "youtubeId": "tQBGH__Fq_0",
+   "since": "2021-09-02T10:00:00+02:00"
+  },
+  {
+   "country": "AT",
+   "region": "salzburg",
+   "id": "6219",
+   "url": "/de/webcam/austria/salzburg/saalbach-hinterglemm/saalbach-hinterglemm.html",
+   "title": "Saalbach Hinterglemm - Österreich",
+   "desc": "Blick auf die Skianlagen in Saalbach Hinterglemm, Österreich",
+   "player": "youtube",
+   "youtubeId": "CjG8iZY4JK4",
+   "since": "2026-09-29T10:00:00+02:00"
+  },
+  {
+   "country": "AT",
+   "region": "tyrol",
+   "id": "1410",
+   "url": "/de/webcam/austria/tyrol/kufstein/kufstein.html",
+   "title": "Kufstein",
+   "desc": "Blick von Kufstein auf den Fluss Inn",
+   "player": "skyline-hls-token",
+   "youtubeId": null,
+   "since": "2021-06-15T10:00:00+02:00"
+  },
+  {
+   "country": "AT",
+   "region": "tyrol",
+   "id": "5625",
+   "url": "/de/webcam/austria/tyrol/lermoos/zugspitze-sonnenspitze.html",
+   "title": "Lermoos - Österreich",
+   "desc": "Lermoos, Blick auf die Berge Zugspitze und Sonnenspitze",
+   "player": "skyline-hls-token",
+   "youtubeId": null,
+   "since": "2025-06-26T10:00:00+02:00"
+  },
+  {
+   "country": "AT",
+   "region": "tyrol",
+   "id": "4659",
+   "url": "/de/webcam/austria/tyrol/kufstein/kufstein-thierberg.html",
+   "title": "Thierberg - Tirol",
+   "desc": "Thierberg, Panoramablick Richtung Kufstein",
+   "player": "skyline-hls-token",
+   "youtubeId": null,
+   "since": "2024-02-08T10:00:00+01:00"
+  },
+  {
+   "country": "AT",
+   "region": "tyrol",
+   "id": "4660",
+   "url": "/de/webcam/austria/tyrol/kufstein/thiersee.html",
+   "title": "Thiersee - Kufstein",
+   "desc": "Bergbahn Thiersee, Kufstein",
+   "player": "skyline-hls-token",
+   "youtubeId": null,
+   "since": "2024-02-08T10:00:00+01:00"
+  },
+  {
+   "country": "AT",
+   "region": "tyrol",
+   "id": "5928",
+   "url": "/de/webcam/austria/tyrol/lermoos/skigebiet-grubigstein-zugspitz-arena.html",
+   "title": "Skigebiet Grubigstein - Zugspitz Arena",
+   "desc": "Skigebiet Grubigstein in Lermoos in der Tiroler Zugspitz Arena",
+   "player": "skyline-hls-token",
+   "youtubeId": null,
+   "since": "2026-02-06T10:00:00+01:00"
+  },
+  {
+   "country": "AT",
+   "region": "tyrol",
+   "id": "1235",
+   "url": "/de/webcam/austria/tyrol/ebbs/ebbs.html",
+   "title": "Ebbs",
+   "desc": "Blick über den Freizeitpark Hallo du, im Hintergrund das Kaisergebirge und rechts der Pendling",
+   "player": "skyline-hls-token",
+   "youtubeId": null,
+   "since": "2020-07-09T10:00:00+02:00"
+  },
+  {
+   "country": "AT",
+   "region": "tyrol",
+   "id": "1412",
+   "url": "/de/webcam/austria/tyrol/kufstein/kufstein-panorama.html",
+   "title": "Panorama von Kufstein",
+   "desc": "Panoramablick auf Kufstein",
+   "player": "skyline-hls-token",
+   "youtubeId": null,
+   "since": "2021-06-15T10:00:00+02:00"
+  },
+  {
+   "country": "AT",
+   "region": "tyrol",
+   "id": "5023",
+   "url": "/de/webcam/austria/tyrol/ebbs/eislaufplatz.html",
+   "title": "Ebbs - Erlebnis- &amp; Freizeitpark",
+   "desc": "Ebbs, Blick auf den Eislaufplatz bzw. Sportplatz im Hallo du",
+   "player": "skyline-hls-token",
+   "youtubeId": null,
+   "since": "2024-07-19T10:00:00+02:00"
+  },
+  {
+   "country": "AT",
+   "region": "tyrol",
+   "id": "1493",
+   "url": "/de/webcam/austria/tyrol/ebbs/ebbs-zahmer-kaiser.html",
+   "title": "Ebbs - Zahmer Kaiser",
+   "desc": "Panoramablick auf Zahmer Kaiser in Ebbs",
+   "player": "skyline-hls-token",
+   "youtubeId": null,
+   "since": "2021-03-29T10:00:00+02:00"
+  },
+  {
+   "country": "AT",
+   "region": "tyrol",
+   "id": "4658",
+   "url": "/de/webcam/austria/tyrol/kufstein/thierberg.html",
+   "title": "Thierberg - Kufstein",
+   "desc": "Thierberg, Panoramablick Richtung Untere Schranne",
+   "player": "skyline-hls-token",
+   "youtubeId": null,
+   "since": "2024-02-08T10:00:00+01:00"
+  },
+  {
+   "country": "AT",
+   "region": "tyrol",
+   "id": "6079",
+   "url": "/de/webcam/austria/tyrol/mayrhofen/zillertal.html",
+   "title": "Mayrhofen - Österreich",
+   "desc": "Blick auf das Zillertal in Mayrhofen, Österreich",
+   "player": "youtube",
+   "youtubeId": "yULIVDUb2gg",
+   "since": "2026-06-10T10:00:00+02:00"
+  },
+  {
+   "country": "AT",
+   "region": "tyrol",
+   "id": "2339",
+   "url": "/de/webcam/austria/tyrol/fugen/fugen.html",
+   "title": "Fügen - Österreich",
+   "desc": "Blick auf das Dorf Fügen im österreichischen Tirol",
+   "player": "youtube",
+   "youtubeId": "G_PCMh479tE",
+   "since": "2021-09-02T10:00:00+02:00"
+  },
+  {
+   "country": "AT",
+   "region": "tyrol",
+   "id": "6188",
+   "url": "/de/webcam/austria/tyrol/kaltenbach/hochzillertal.html",
+   "title": "Kaltenbach - Hochzillertal Skigebiet",
+   "desc": "Blick auf das Skigebiet Hochzillertal in Kaltenbach, Österreich",
+   "player": "youtube",
+   "youtubeId": "zlSlSgwnBs8",
+   "since": "2026-09-07T10:00:00+02:00"
+  },
+  {
+   "country": "AT",
+   "region": "upper-austria",
+   "id": "5985",
+   "url": "/de/webcam/austria/upper-austria/bad-goisern/bad-goisern-am-hallstattersee.html",
+   "title": "Bad Goisern - Österreich",
+   "desc": "Blick auf Bad Goisern, St. Agatha, Raschberg, Loser, Sandling, Hütteneckalm und Predigtstuhl",
+   "player": "skyline-hls-token",
+   "youtubeId": null,
+   "since": "2026-03-11T10:00:00+01:00"
+  },
+  {
+   "country": "AT",
+   "region": "vorarlberg",
+   "id": "1668",
+   "url": "/de/webcam/austria/vorarlberg/feldkirch-district/dafins.html",
+   "title": "Dafins",
+   "desc": "Blick auf Dafins, ein kleines Bergdorf in den österreichischen Alpen",
+   "player": "skyline-hls-token",
+   "youtubeId": null,
+   "since": "2021-04-21T10:00:00+02:00"
+  },
+  {
+   "country": "CH",
+   "region": "canton-of-bern",
+   "id": "5727",
+   "url": "/de/webcam/schweiz/canton-of-bern/oberland/interlaken.html",
+   "title": "Interlaken - Schweiz",
+   "desc": "Interlaken, Panoramablick vom Niesen zum Amisbühl mit dem Harder und der Aare",
+   "player": "skyline-hls-token",
+   "youtubeId": null,
+   "since": "2025-09-11T10:00:00+02:00"
+  },
+  {
+   "country": "CH",
+   "region": "canton-of-bern",
+   "id": "1558",
+   "url": "/de/webcam/schweiz/canton-of-bern/oberland/unterseen.html",
+   "title": "Unterseen",
+   "desc": "Blick über die Berge Eiger und Mönch von Unterseen",
+   "player": "skyline-hls-token",
+   "youtubeId": null,
+   "since": "2021-05-18T10:00:00+02:00"
+  },
+  {
+   "country": "CH",
+   "region": "canton-of-lucerne",
+   "id": "1163",
+   "url": "/de/webcam/schweiz/canton-of-lucerne/entlebuch/entlebuch.html",
+   "title": "Biosphäre Entlebuch",
+   "desc": "Rundumsicht vom Entlebucher/hebu-shop.ch Turm",
+   "player": "skyline-hls-token",
+   "youtubeId": null,
+   "since": "2019-12-06T10:00:00+01:00"
+  },
+  {
+   "country": "CH",
+   "region": "canton-of-lucerne",
+   "id": "3255",
+   "url": "/de/webcam/schweiz/canton-of-lucerne/luzern/luzern.html",
+   "title": "Luzern - Schweiz",
+   "desc": "Luzern, Blick auf Kapellbrücke, Altstadt, Seebecken und Bahnhofsplatz",
+   "player": "youtube",
+   "youtubeId": "QIt1FaDMnQc",
+   "since": "2022-08-25T10:00:00+02:00"
+  },
+  {
+   "country": "CH",
+   "region": "canton-of-valais",
+   "id": "4511",
+   "url": "/de/webcam/schweiz/canton-of-valais/saas-fee/dom-mountain.html",
+   "title": "Saas-Fee - der Dom",
+   "desc": "Saas-Fee, Blick auf Dom, Alphubel, Gletscher und Skigebiet",
+   "player": "skyline-hls-token",
+   "youtubeId": null,
+   "since": "2023-12-07T10:00:00+01:00"
+  },
+  {
+   "country": "CH",
+   "region": "canton-of-valais",
+   "id": "5576",
+   "url": "/de/webcam/schweiz/canton-of-valais/martigny/valais.html",
+   "title": "Martigny - Wallis",
+   "desc": "Panoramablick auf Martigny von Sommet des Vignes",
+   "player": "skyline-hls-token",
+   "youtubeId": null,
+   "since": "2025-05-23T10:00:00+02:00"
+  },
+  {
+   "country": "CH",
+   "region": "canton-of-valais",
+   "id": "2233",
+   "url": "/de/webcam/schweiz/canton-of-valais/bagnes/verbier.html",
+   "title": "Verbier - Schweiz",
+   "desc": "Blick auf den Place Central in Verbier, Schweiz",
+   "player": "youtube",
+   "youtubeId": "9ljoXhTxjag",
+   "since": "2021-08-24T10:00:00+02:00"
+  },
+  {
+   "country": "CH",
+   "region": "canton-of-valais",
+   "id": "3663",
+   "url": "/de/webcam/schweiz/canton-of-valais/bagnes/verbier-ski-area.html",
+   "title": "Verbier - 4 Vallées",
+   "desc": "Blick auf das Skigebiet 4 Vallées in Verbier, Schweiz",
+   "player": "youtube",
+   "youtubeId": "LVlzqBs0r6g",
+   "since": "2023-01-11T10:00:00+01:00"
+  },
+  {
+   "country": "CH",
+   "region": "canton-of-valais",
+   "id": "4849",
+   "url": "/de/webcam/schweiz/canton-of-valais/bouveret/port-valais.html",
+   "title": "Bouveret - Port-Valais",
+   "desc": "Blick auf Port Valais in Bouveret, Schweiz",
+   "player": "youtube",
+   "youtubeId": "Du8kmgjsOew",
+   "since": "2024-05-08T10:00:00+02:00"
+  },
+  {
+   "country": "CH",
+   "region": "canton-of-valais",
+   "id": "3827",
+   "url": "/de/webcam/schweiz/canton-of-valais/anniviers/grimentz.html",
+   "title": "Grimentz - Schweiz",
+   "desc": "Panoramablick auf die Grimentz-Hänge in der Schweiz",
+   "player": "youtube",
+   "youtubeId": "iCxfe27HpaY",
+   "since": "2023-03-02T10:00:00+01:00"
+  },
+  {
+   "country": "CH",
+   "region": "canton-of-valais",
+   "id": "3973",
+   "url": "/de/webcam/schweiz/canton-of-valais/martigny/panorama.html",
+   "title": "Panorama von Martigny - Schweiz",
+   "desc": "Panoramablick über Martigny, Schweiz",
+   "player": "youtube",
+   "youtubeId": "nHCZaNatODQ",
+   "since": "2023-04-20T10:00:00+02:00"
+  },
+  {
+   "country": "CH",
+   "region": "canton-of-valais",
+   "id": "5955",
+   "url": "/de/webcam/schweiz/canton-of-valais/nendaz/panorama.html",
+   "title": "Panorama von Nendaz – Schweiz",
+   "desc": "Panoramablick über Nendaz, Schweiz",
+   "player": "youtube",
+   "youtubeId": "Bqt_-LraJMU",
+   "since": "2026-02-23T10:00:00+01:00"
+  },
+  {
+   "country": "CH",
+   "region": "graubunden",
+   "id": "957",
+   "url": "/de/webcam/schweiz/graubunden/silvaplana/silvaplana-switzerland.html",
+   "title": "Silvaplana - Schweiz",
+   "desc": "Silvaplana, Surlej, Piz Surlej, Schloss Crap da Sass",
+   "player": "skyline-hls-token",
+   "youtubeId": null,
+   "since": "2017-07-14T10:00:00+02:00"
+  },
+  {
+   "country": "CH",
+   "region": "graubunden",
+   "id": "6286",
+   "url": "/de/webcam/schweiz/graubunden/mesocco/san-bernardino.html",
+   "title": "San Bernardino - Schweiz",
+   "desc": "San Bernardino, Aussicht auf das Feriengebiet im Herzen der Schweizer Alpen",
+   "player": "skyline-hls-token",
+   "youtubeId": null,
+   "since": "2026-11-24T10:00:00+01:00"
+  },
+  {
+   "country": "CH",
+   "region": "graubunden",
+   "id": "5968",
+   "url": "/de/webcam/schweiz/graubunden/st-moritz/panorama-st-moritz.html",
+   "title": "St. Moritz",
+   "desc": "Panoramablick auf St. Moritz",
+   "player": "skyline-hls-token",
+   "youtubeId": null,
+   "since": "2026-03-04T10:00:00+01:00"
+  },
+  {
+   "country": "CH",
+   "region": "graubunden",
+   "id": "951",
+   "url": "/de/webcam/schweiz/graubunden/silvaplana/silvaplana.html",
+   "title": "Silvaplana",
+   "desc": "Silvaplana, Kitesurf Beach, Sportzentrum Mulets, Corvatsch, Seehöhe 1’791 m.",
+   "player": "skyline-hls-token",
+   "youtubeId": null,
+   "since": "2017-07-12T10:00:00+02:00"
+  },
+  {
+   "country": "CH",
+   "region": "graubunden",
+   "id": "1012",
+   "url": "/de/webcam/schweiz/graubunden/silvaplana/silvaplana-surfcenter.html",
+   "title": "Silvaplana - Surfcenter",
+   "desc": "Blick auf das Silvaplana Surfcenter auf 1791 Meter",
+   "player": "skyline-hls-token",
+   "youtubeId": null,
+   "since": "2018-08-24T10:00:00+02:00"
+  },
+  {
+   "country": "CH",
+   "region": "graubunden",
+   "id": "2230",
+   "url": "/de/webcam/schweiz/graubunden/st-moritz/st-moritz.html",
+   "title": "Panorama von St. Moritz",
+   "desc": "Panoramablick von St. Moritz in der Schweiz",
+   "player": "youtube",
+   "youtubeId": "ALZU0HGq-1c",
+   "since": "2021-08-24T10:00:00+02:00"
+  },
+  {
+   "country": "CH",
+   "region": "graubunden",
+   "id": "5860",
+   "url": "/de/webcam/schweiz/graubunden/st-moritz/ski-area.html",
+   "title": "Skigebiet St. Moritz",
+   "desc": "Blick über das Skigebiet in St. Moritz",
+   "player": "youtube",
+   "youtubeId": "cSoHoz5hqfo",
+   "since": "2025-12-03T10:00:00+01:00"
+  },
+  {
+   "country": "CH",
+   "region": "kanton-tessin",
+   "id": "3520",
+   "url": "/de/webcam/schweiz/kanton-tessin/locarno/ascona.html",
+   "title": "Ascona - Schweiz",
+   "desc": "Ascona, Blick auf den Lago Maggiore",
+   "player": "skyline-hls-token",
+   "youtubeId": null,
+   "since": "2022-11-21T10:00:00+01:00"
+  },
+  {
+   "country": "CH",
+   "region": "c-schweiz",
+   "id": "2231",
+   "url": "/de/webcam/schweiz/basel-stadt/basel/basel.html",
+   "title": "Basel - Schweiz",
+   "desc": "Blick über die alte Brücke in Basel, Schweiz",
+   "player": "youtube",
+   "youtubeId": "jtLh8BdmHUU",
+   "since": "2021-08-24T10:00:00+02:00"
+  },
+  {
+   "country": "CH",
+   "region": "c-schweiz",
+   "id": "2235",
+   "url": "/de/webcam/schweiz/vaud/lausanne/bessieres-bridge.html",
+   "title": "Lausanne - Bessières-Brücke",
+   "desc": "Blick über die Bessières-Brücke in Lausanne",
+   "player": "youtube",
+   "youtubeId": "y3sMI1HtZfE",
+   "since": "2021-08-24T10:00:00+02:00"
+  },
+  {
+   "country": "CH",
+   "region": "c-schweiz",
+   "id": "2234",
+   "url": "/de/webcam/schweiz/canton-of-schaffhausen/neuhausen-am-rheinfall/rhine-falls.html",
+   "title": "Rheinfall - Schweiz",
+   "desc": "Blick über den Rheinfall in der Schweiz",
+   "player": "youtube",
+   "youtubeId": "h7RChRwe2mM",
+   "since": "2021-08-24T10:00:00+02:00"
+  },
+  {
+   "country": "CH",
+   "region": "c-schweiz",
+   "id": "2482",
+   "url": "/de/webcam/schweiz/canton-of-schaffhausen/stein-am-rhein/burg-hohenklingen.html",
+   "title": "Burg Hohenklingen - Stein am Rhein",
+   "desc": "Blick von der Burg Hohenklingen auf Stein am Rhein",
+   "player": "youtube",
+   "youtubeId": "-FxxQZXOKZk",
+   "since": "2021-09-15T10:00:00+02:00"
+  },
+  {
+   "country": "CH",
+   "region": "c-schweiz",
+   "id": "5637",
+   "url": "/de/webcam/schweiz/canton-of-fribourg/villars-sur-glane/villars-sur-glane.html",
+   "title": "Villars-sur-Glâne - Schweiz",
+   "desc": "Blick auf das Serinetal und die Schweizer Voralpen von Villars-sur-Glâne",
+   "player": "youtube",
+   "youtubeId": "VreEVGrjALc",
+   "since": "2025-07-02T10:00:00+02:00"
+  },
+  {
+   "country": "CH",
+   "region": "c-schweiz",
+   "id": "6196",
+   "url": "/de/webcam/schweiz/canton-of-schaffhausen/neuhausen-am-rheinfall/wettervorhersage.html",
+   "title": "Neuhausen am Rheinfall - Wetter",
+   "desc": "Wetterüberwachung für Neuhausen am Rheinfall, Schweiz",
+   "player": "youtube",
+   "youtubeId": "afp5bVcvQ7U",
+   "since": "2026-09-10T10:00:00+02:00"
+  }
+ ]
+}

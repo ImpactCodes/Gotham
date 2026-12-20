@@ -1,0 +1,214 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "bbox": [
+    -25.6355,
+    -58.9473,
+    -25.6355,
+    -58.9473
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -25.6355,
+     -58.9473
+    ]
+   },
+   "properties": {
+    "eventtype": "EQ",
+    "eventid": 1583105,
+    "episodeid": 1753064,
+    "eventname": "",
+    "glide": "",
+    "name": "Earthquake in South Sandwich Islands Region",
+    "description": "Earthquake in South Sandwich Islands Region",
+    "htmldescription": "Green M 4.8 Earthquake in South Sandwich Islands Region at: 17 Dec 2026 18:57:20.",
+    "icon": "https://www.gdacs.org/images/gdacs_icons/maps/Green/EQ.png",
+    "iconoverall": "https://www.gdacs.org/images/gdacs_icons/maps/Green/EQ.png",
+    "url": {
+     "geometry": "https://www.gdacs.org/gdacsapi/api/polygons/getgeometry?eventtype=EQ&eventid=1583105&episodeid=1753064",
+     "report": "https://www.gdacs.org/report.aspx?eventid=1583105&episodeid=1753064&eventtype=EQ",
+     "details": "https://www.gdacs.org/gdacsapi/api/events/geteventdata?eventtype=EQ&eventid=1583105"
+    },
+    "alertlevel": "Green",
+    "alertscore": 1,
+    "episodealertlevel": "Green",
+    "episodealertscore": 0,
+    "istemporary": "false",
+    "iscurrent": "true",
+    "country": "South Sandwich Islands Region",
+    "fromdate": "2026-12-17T18:57:20",
+    "todate": "2026-12-17T18:57:20",
+    "datemodified": "2026-12-17T19:37:22",
+    "iso3": "",
+    "source": "NEIC",
+    "sourceid": "",
+    "polygonlabel": "Centroid",
+    "Class": "Point_Centroid",
+    "affectedcountries": [],
+    "severitydata": {
+     "severity": 4.8,
+     "severitytext": "Magnitude 4.8M, Depth:103.648km",
+     "severityunit": "M"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "bbox": [
+    139.6236,
+    27.964,
+    139.6236,
+    27.964
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.6236,
+     27.964
+    ]
+   },
+   "properties": {
+    "eventtype": "EQ",
+    "eventid": 1583093,
+    "episodeid": 1753052,
+    "eventname": "",
+    "glide": "",
+    "name": "Earthquake in Bonin Islands, Japan Region",
+    "description": "Earthquake in Bonin Islands, Japan Region",
+    "htmldescription": "Green M 4.5 Earthquake in Bonin Islands, Japan Region at: 17 Dec 2026 16:53:14.",
+    "icon": "https://www.gdacs.org/images/gdacs_icons/maps/Green/EQ.png",
+    "iconoverall": "https://www.gdacs.org/images/gdacs_icons/maps/Green/EQ.png",
+    "url": {
+     "geometry": "https://www.gdacs.org/gdacsapi/api/polygons/getgeometry?eventtype=EQ&eventid=1583093&episodeid=1753052",
+     "report": "https://www.gdacs.org/report.aspx?eventid=1583093&episodeid=1753052&eventtype=EQ",
+     "details": "https://www.gdacs.org/gdacsapi/api/events/geteventdata?eventtype=EQ&eventid=1583093"
+    },
+    "alertlevel": "Green",
+    "alertscore": 1,
+    "episodealertlevel": "Green",
+    "episodealertscore": 0,
+    "istemporary": "false",
+    "iscurrent": "true",
+    "country": "Bonin Islands, Japan Region",
+    "fromdate": "2026-12-17T16:53:14",
+    "todate": "2026-12-17T16:53:14",
+    "datemodified": "2026-12-17T17:15:23",
+    "iso3": "",
+    "source": "NEIC",
+    "sourceid": "",
+    "polygonlabel": "Centroid",
+    "Class": "Point_Centroid",
+    "affectedcountries": [],
+    "severitydata": {
+     "severity": 4.5,
+     "severitytext": "Magnitude 4.5M, Depth:511.107km",
+     "severityunit": "M"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "bbox": [
+    97.635,
+    25.207,
+    97.635,
+    25.207
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     97.635,
+     25.207
+    ]
+   },
+   "properties": {
+    "eventtype": "DR",
+    "eventid": 1027462,
+    "episodeid": 5,
+    "eventname": "Nepal, India, Myanmar, China, Bangladesh-2026",
+    "glide": "",
+    "name": "Drought in Bangladesh, Bhutan, China, India, Laos, Myanmar, Nepal, Thailand, Vietnam",
+    "description": "Drought in Bangladesh, Bhutan, China, India, Laos, Myanmar, Nepal, Thailand, Vietnam",
+    "htmldescription": "Green Drought in Bangladesh, Bhutan, China, India, Laos, Myanmar, Nepal, Thailand, Vietnam from: 21 May 2026  to: 17 Dec 2026 .",
+    "icon": "https://www.gdacs.org/images/gdacs_icons/maps/Green/DR.png",
+    "iconoverall": "https://www.gdacs.org/images/gdacs_icons/maps/Green/DR.png",
+    "url": {
+     "geometry": "https://www.gdacs.org/gdacsapi/api/polygons/getgeometry?eventtype=DR&eventid=1027462&episodeid=5",
+     "report": "https://www.gdacs.org/report.aspx?eventid=1027462&episodeid=5&eventtype=DR",
+     "details": "https://www.gdacs.org/gdacsapi/api/events/geteventdata?eventtype=DR&eventid=1027462"
+    },
+    "alertlevel": "Green",
+    "alertscore": 1,
+    "episodealertlevel": "Green",
+    "episodealertscore": 0.5,
+    "istemporary": "false",
+    "iscurrent": "false",
+    "country": "Bangladesh, Bhutan, China, India, Laos, Myanmar, Nepal, Thailand, Vietnam",
+    "fromdate": "2026-05-21T00:00:00",
+    "todate": "2026-12-17T16:04:03",
+    "datemodified": "2026-12-17T16:04:03",
+    "iso3": "BGD",
+    "source": "GDO",
+    "sourceid": "",
+    "polygonlabel": "Centroid",
+    "Class": "Point_Centroid",
+    "affectedcountries": [
+     {
+      "iso2": "BD",
+      "iso3": "BGD",
+      "countryname": "Bangladesh"
+     },
+     {
+      "iso2": "BT",
+      "iso3": "BTN",
+      "countryname": "Bhutan"
+     },
+     {
+      "iso2": "CN",
+      "iso3": "CHN",
+      "countryname": "China"
+     },
+     {
+      "iso2": "IN",
+      "iso3": "IND",
+      "countryname": "India"
+     },
+     {
+      "iso2": "LA",
+      "iso3": "LAO",
+      "countryname": "Laos"
+     },
+     {
+      "iso2": "MM",
+      "iso3": "MMR",
+      "countryname": "Myanmar"
+     },
+     {
+      "iso2": "NP",
+      "iso3": "NPL",
+      "countryname": "Nepal"
+     },
+     {
+      "iso2": "TH",
+      "iso3": "THA",
+      "countryname": "Thailand"
+     },
+     {
+      "iso2": "VN",
+      "iso3": "VNM",
+      "countryname": "Vietnam"
+     }
+    ],
+    "severitydata": {
+     "severity": 1058058,
+     "severitytext": "Minor impact for agricultural drought in 1058058 km2",
+     "severityunit": "km2"
+    }
+   }
+  }
+ ],
+ "bbox": null
+}

@@ -1,0 +1,105 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:geo="http://www.w3.org/2003/01/geo/wgs84_pos#" xmlns:gdacs="http://www.gdacs.org" xmlns:glide="http://glidenumber.net" xmlns:georss="http://www.georss.org/georss" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>GDACS RSS information</title>
+    <link>http://www.gdacs.org/</link>
+    <copyright>public domain</copyright>
+    <description>Near real-time notification about natural disaster with a potential humanitarian impact</description>
+    <managingEditor>stefano.paris@ext.ec.europa.eu</managingEditor>
+    <!--Records number 268-->
+    <!--Start 12/17/2026 9:55:02 PM-->
+    <!--=Start 12/17/2026 9:55:02 PM-->
+    <webMaster>stefano.paris@ext.ec.europa.eu</webMaster>
+    <pubDate>Thu, 17 Dec 2026 20:55:02 GMT</pubDate>
+    <atom:link href="http://www.gdacs.org/xml/rss.xml" rel="self" type="application/rss+xml" />
+    
+<item>
+      <title>Green earthquake (Magnitude 5.7M, Depth:146km) in Rat Islands, Aleutian Islands 16/12/2026 21:13 UTC, [unknown].</title>
+      <description>On 12/16/2026 9:13:03 PM, an earthquake occurred in Rat Islands, Aleutian Islands potentially affecting [unknown]. The earthquake had Magnitude 5.7M, Depth:146km.</description>...
+      <enclosure type="image/png" length="1" url="https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1752924_1.png" />
+      <gdacs:temporary>false</gdacs:temporary>
+      <link>http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1582943</link>
+      <pubDate>Wed, 16 Dec 2026 21:19:55 GMT</pubDate>
+      <gdacs:dateadded>Wed, 16 Dec 2026 21:19:55 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Thu, 17 Dec 2026 02:13:43 GMT</gdacs:datemodified>
+      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:fromdate>Wed, 16 Dec 2026 21:13:03 GMT</gdacs:fromdate>
+      <gdacs:todate>Wed, 16 Dec 2026 21:13:03 GMT</gdacs:todate>
+      <gdacs:durationinweek>0</gdacs:durationinweek>
+      <gdacs:year>2026</gdacs:year>
+      <dc:subject>EQ1</dc:subject>
+      <guid isPermaLink="false">EQ1582943</guid>
+      <geo:Point>
+        <geo:lat>52.3539</geo:lat>
+        <geo:long>178.2</geo:long>
+      </geo:Point>
+      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
+      <gdacs:bbox>174.2 182.2 48.3539 56.3539</gdacs:bbox>
+      <georss:point>52.3539 178.2</georss:point>
+      <gdacs:cap>https://www.gdacs.org/contentdata/resources/EQ/1582943/cap_1582943.xml</gdacs:cap>
+      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png</gdacs:icon>
+      <gdacs:version>1</gdacs:version>
+      <gdacs:eventtype>EQ</gdacs:eventtype>
+      <gdacs:alertlevel>Green</gdacs:alertlevel>
+      <gdacs:alertscore>0</gdacs:alertscor
+<item>
+      <title>Green earthquake (Magnitude 5.7M, Depth:550.078km) in Bonin Islands, Japan Region 16/12/2026 01:00 UTC, No people affected in 100km.</title>
+      <description>On 12/16/2026 1:00:47 AM, an earthquake occurred in Bonin Islands, Japan Region potentially affecting No people affected in 100km. The earthquake had Magnitude 5.7M, Depth:550.078km.</description>...
+      <enclosure type="image/png" length="1" url="https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1752742_1.png" />
+      <gdacs:temporary>false</gdacs:temporary>
+      <link>http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1582816</link>
+      <pubDate>Wed, 16 Dec 2026 01:12:49 GMT</pubDate>
+      <gdacs:dateadded>Wed, 16 Dec 2026 01:12:49 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Wed, 16 Dec 2026 01:12:49 GMT</gdacs:datemodified>
+      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:fromdate>Wed, 16 Dec 2026 01:00:47 GMT</gdacs:fromdate>
+      <gdacs:todate>Wed, 16 Dec 2026 01:00:47 GMT</gdacs:todate>
+      <gdacs:durationinweek>0</gdacs:durationinweek>
+      <gdacs:year>2026</gdacs:year>
+      <dc:subject>EQ1</dc:subject>
+      <guid isPermaLink="false">EQ1582816</guid>
+      <geo:Point>
+        <geo:lat>27.4429</geo:lat>
+        <geo:long>138.9595</geo:long>
+      </geo:Point>
+      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
+      <gdacs:bbox>134.9595 142.9595 23.4429 31.4429</gdacs:bbox>
+      <georss:point>27.4429 138.9595</georss:point>
+      <gdacs:cap>https://www.gdacs.org/contentdata/resources/EQ/1582816/cap_1582816.xml</gdacs:cap>
+      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png</gdacs:icon>
+      <gdacs:version>1</gdacs:version>
+      <gdacs:eventtype>EQ</gdacs:eventtype>
+      <gdacs:alertlevel>Green</gdacs:al
+<item>
+      <title>Green forest fire notification in Australia</title>
+      <description>On 16/12/2026, a forest fire started in Australia,  until 17/12/2026.</description>...
+      <enclosure type="image/png" length="1" url="" />
+      <gdacs:temporary>false</gdacs:temporary>
+      <link>http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034528</link>
+      <pubDate>Wed, 16 Dec 2026 16:00:47 GMT</pubDate>
+      <gdacs:dateadded>Wed, 16 Dec 2026 16:00:47 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Thu, 17 Dec 2026 20:00:25 GMT</gdacs:datemodified>
+      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:fromdate>Wed, 16 Dec 2026 00:00:00 GMT</gdacs:fromdate>
+      <gdacs:todate>Thu, 17 Dec 2026 00:00:00 GMT</gdacs:todate>
+      <gdacs:durationinweek>0</gdacs:durationinweek>
+      <gdacs:year>2026</gdacs:year>
+      <dc:subject>WF1</dc:subject>
+      <guid isPermaLink="false">WF1034528</guid>
+      <geo:Point>
+        <geo:lat>-16.127791493786393</geo:lat>
+        <geo:long>143.04727954061624</geo:long>
+      </geo:Point>
+      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
+      <gdacs:bbox>139.047279540616 147.047279540616 -20.1277914937864 -12.1277914937864</gdacs:bbox>
+      <georss:point>-16.127791493786393 143.04727954061624</georss:point>
+      <gdacs:cap>https://www.gdacs.org/contentdata/resources/WF/1034528/cap_1034528.xml</gdacs:cap>
+      <gdacs:icon>http://www.gdacs.org/Images/gdacs_icons/alerts/Green/WF.png</gdacs:icon>
+      <gdacs:version>0</gdacs:version>
+      <gdacs:eventtype>WF</gdacs:eventtype>
+      <gdacs:alertlevel>Green</gdacs:alertlevel>
+      <gdacs:alertscore>1</gdacs:alertscore>
+      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
+      <gdacs:episodealertscore>1</gdacs:episodealertscore>
+      <gdacs:eventnam
+[trimmed]

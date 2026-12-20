@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="de">
+<head><meta charset="utf-8"><title>TEST-EINBETTUNG</title></head>
+<!--
+  Platzhalter der Ablauftests (T1) für https://www.youtube.com/embed/…: kein YouTube, kein Netz.
+  Antwortet auf die postMessage-Befehle des IFrame-API (listening, mute, unMute, playVideo, pauseVideo) wie der echte Player,
+  damit die Oberfläche ihren Zustand „spielt“ und den Ton-Schalter zeigen kann.
+-->
+<body style="margin:0;background:#16202a;color:#dfe7ee;font:13px/1.5 monospace;display:grid;place-items:center;height:100vh;text-align:center">
+<div><b style="font-size:16px;letter-spacing:.08em">TEST-EINBETTUNG</b><br>kein YouTube · Platzhalter der Ablauftests<br><span id="s">wartet</span></div>
+<script>
+let muted = true, state = -1;
+const origin = new URLSearchParams(location.search).get('origin') || '*';
+const send = (m) => parent.postMessage(JSON.stringify(m), origin);
+const show = () => { document.getElementById('s').textContent = (muted ? 'stumm' : 'Ton an') + ' · ' + (state === 1 ? 'spielt' : state === 2 ? 'angehalten' : 'bereit'); };
+addEventListener('message', (e) => {
+  let d; try { d = JSON.parse(e.data); } catch { return; }
+  if (d.event === 'listening') { state = 1; send({ event: 'onReady', info: null }); send({ event: 'initialDelivery', info: { playerState: 1, muted, videoData: { title: 'TESTTITEL der Ablauftests' } } }); }
+  if (d.event === 'command') {
+    if (d.func === 'mute') muted = true; if (d.func === 'unMute') muted = false;
+    if (d.func === 'pauseVideo') state = 2; if (d.func === 'playVideo') state = 1;
+    send({ event: 'infoDelivery', info: { muted, playerState: state } });
+  }
+  show();
+});
+</script>
+</body>
+</html>

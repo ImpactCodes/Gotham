@@ -1,0 +1,165 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "CctvSimple_v2.547115027",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.044283,
+     67.8999
+    ]
+   },
+   "geometry_name": "GEOM",
+   "properties": {
+    "CAMERA_ID": "3000615_1",
+    "RECORD_ID": "3000615_1",
+    "DESCRIPTION": "Moskenes ferjekai",
+    "ORIENTATION_DESCRIPTION": "Moskenes",
+    "STILL_IMAGE_SERVICE_LEVEL": 1,
+    "STATUS_STILL_IMAGE_SERVICE_LEVEL": 1,
+    "STATUS_STILL_IMAGE_AVAILABILITY": "videoOrImagesAvailable",
+    "STILL_IMAGE_FORMAT": "jpeg",
+    "STILL_IMAGE_URL": "https://kamera.atlas.vegvesen.no/api/images/3000615_1",
+    "STILL_IMAGE_URL_DESCRIPTION": "https://www.yr.no/nb/værvarsel/daglig-tabell/67.8999045,13.0442827/",
+    "VIDEO_SERVICE_LEVEL": 0,
+    "VIDEO_ENCODING_STANDARD": null,
+    "ROAD_NUMBER": "E10",
+    "PUB_ID": 1797640025,
+    "PUBLICATION_TIME": "2026-12-19T01:27:14.209+01:00",
+    "LAST_UPDATE_TIME": "2026-12-19T01:27:14.209+01:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "CctvSimple_v2.547115028",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.16883,
+     69.23657
+    ]
+   },
+   "geometry_name": "GEOM",
+   "properties": {
+    "CAMERA_ID": "3000074_1",
+    "RECORD_ID": "3000074_1",
+    "DESCRIPTION": "Vaggatem",
+    "ORIENTATION_DESCRIPTION": "Kirkenes",
+    "STILL_IMAGE_SERVICE_LEVEL": 1,
+    "STATUS_STILL_IMAGE_SERVICE_LEVEL": 1,
+    "STATUS_STILL_IMAGE_AVAILABILITY": "videoOrImagesAvailable",
+    "STILL_IMAGE_FORMAT": "jpeg",
+    "STILL_IMAGE_URL": "https://kamera.atlas.vegvesen.no/api/images/3000074_1",
+    "STILL_IMAGE_URL_DESCRIPTION": "https://www.yr.no/nb/værvarsel/daglig-tabell/69.2365749,29.1688311/",
+    "VIDEO_SERVICE_LEVEL": 0,
+    "VIDEO_ENCODING_STANDARD": null,
+    "ROAD_NUMBER": "F8850",
+    "PUB_ID": 1797640025,
+    "PUBLICATION_TIME": "2026-12-19T01:27:14.211+01:00",
+    "LAST_UPDATE_TIME": "2026-12-19T01:27:14.211+01:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "CctvSimple_v2.547115029",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.4554515,
+     59.640755
+    ]
+   },
+   "geometry_name": "GEOM",
+   "properties": {
+    "CAMERA_ID": "0929005_2",
+    "RECORD_ID": "0929005_2",
+    "DESCRIPTION": "Bjåen",
+    "ORIENTATION_DESCRIPTION": "Hovden",
+    "STILL_IMAGE_SERVICE_LEVEL": 1,
+    "STATUS_STILL_IMAGE_SERVICE_LEVEL": 1,
+    "STATUS_STILL_IMAGE_AVAILABILITY": "videoOrImagesAvailable",
+    "STILL_IMAGE_FORMAT": "jpeg",
+    "STILL_IMAGE_URL": "https://kamera.atlas.vegvesen.no/api/images/0929005_2",
+    "STILL_IMAGE_URL_DESCRIPTION": "https://www.yr.no/nb/værvarsel/daglig-tabell/59.6407546,7.4554513/",
+    "VIDEO_SERVICE_LEVEL": 0,
+    "VIDEO_ENCODING_STANDARD": null,
+    "ROAD_NUMBER": "R9",
+    "PUB_ID": 1797640025,
+    "PUBLICATION_TIME": "2026-12-19T01:27:14.213+01:00",
+    "LAST_UPDATE_TIME": "2026-12-19T01:27:14.213+01:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "CctvSimple_v2.547115030",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.4554515,
+     59.640755
+    ]
+   },
+   "geometry_name": "GEOM",
+   "properties": {
+    "CAMERA_ID": "0929005_1",
+    "RECORD_ID": "0929005_1",
+    "DESCRIPTION": "Bjåen",
+    "ORIENTATION_DESCRIPTION": "Haukeli",
+    "STILL_IMAGE_SERVICE_LEVEL": 1,
+    "STATUS_STILL_IMAGE_SERVICE_LEVEL": 1,
+    "STATUS_STILL_IMAGE_AVAILABILITY": "videoOrImagesAvailable",
+    "STILL_IMAGE_FORMAT": "jpeg",
+    "STILL_IMAGE_URL": "https://kamera.atlas.vegvesen.no/api/images/0929005_1",
+    "STILL_IMAGE_URL_DESCRIPTION": "https://www.yr.no/nb/værvarsel/daglig-tabell/59.6407546,7.4554513/",
+    "VIDEO_SERVICE_LEVEL": 0,
+    "VIDEO_ENCODING_STANDARD": null,
+    "ROAD_NUMBER": "R9",
+    "PUB_ID": 1797640025,
+    "PUBLICATION_TIME": "2026-12-19T01:27:14.215+01:00",
+    "LAST_UPDATE_TIME": "2026-12-19T01:27:14.215+01:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "CctvSimple_v2.547115064",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.32249,
+     62.0276
+    ]
+   },
+   "geometry_name": "GEOM",
+   "properties": {
+    "CAMERA_ID": "3001140_2",
+    "RECORD_ID": "3001140_2",
+    "DESCRIPTION": "Djupvatnet",
+    "ORIENTATION_DESCRIPTION": "Grotli",
+    "STILL_IMAGE_SERVICE_LEVEL": 1,
+    "STATUS_STILL_IMAGE_SERVICE_LEVEL": 1,
+    "STATUS_STILL_IMAGE_AVAILABILITY": "videoOrImagesUnavailableDueToCameraFault",
+    "STILL_IMAGE_FORMAT": "jpeg",
+    "STILL_IMAGE_URL": "https://kamera.atlas.vegvesen.no/api/images/3001140_2",
+    "STILL_IMAGE_URL_DESCRIPTION": "https://www.yr.no/nb/værvarsel/daglig-tabell/62.0275988,7.3224904/",
+    "VIDEO_SERVICE_LEVEL": 0,
+    "VIDEO_ENCODING_STANDARD": null,
+    "ROAD_NUMBER": "F63",
+    "PUB_ID": 1797640025,
+    "PUBLICATION_TIME": "2026-12-19T01:27:14.301+01:00",
+    "LAST_UPDATE_TIME": "2026-12-19T01:27:14.301+01:00"
+   }
+  }
+ ],
+ "totalFeatures": 926,
+ "numberMatched": 926,
+ "numberReturned": 926,
+ "timeStamp": "2026-12-19T00:28:04.089Z",
+ "crs": {
+  "type": "name",
+  "properties": {
+   "name": "urn:ogc:def:crs:EPSG::4326"
+  }
+ }
+}

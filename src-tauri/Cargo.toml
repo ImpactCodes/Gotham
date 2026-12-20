@@ -1,0 +1,39 @@
+[package]
+name = "palantir-gotham"
+description = "Palantir GOTHAM"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+default-run = "palantir-gotham"
+
+[lib]
+name = "palantir_gotham_lib"
+crate-type = ["rlib"]
+
+[[bin]]
+name = "palantir-gotham"
+path = "src/main.rs"
+
+[build-dependencies]
+tauri-build = { version = "2.8", features = [] }
+
+[dependencies]
+gotham-core.workspace = true
+tauri = { version = "2.13", features = [] }
+tauri-plugin-single-instance = "2.5"
+tauri-plugin-window-state = "2.5"
+tauri-plugin-notification = "2.8"
+serde.workspace = true
+serde_json.workspace = true
+base64.workspace = true
+tokio.workspace = true
+
+[dev-dependencies]
+tempfile = "3"
+# Mock runtime for the ACL tests of web windows (src/web.rs); only test builds compile it.
+tauri = { version = "2.13", features = ["test"] }
+
+[target.'cfg(windows)'.dependencies]
+webview2-com = "0.39"
+windows = { version = "0.62", features = ["Win32_Foundation", "Win32_Security", "Win32_System_LibraryLoader", "Win32_System_Pipes", "Win32_System_Threading", "Win32_UI_WindowsAndMessaging"] }

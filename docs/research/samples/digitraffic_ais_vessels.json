@@ -1,0 +1,50 @@
+[
+ {
+  "callSign": "OJMI",
+  "destination": "DE TRAVEMUNDE",
+  "draught": 68,
+  "eta": 822528,
+  "imo": 9319466,
+  "mmsi": 230982000,
+  "name": "FINNMAID",
+  "posType": 1,
+  "referencePointA": 27,
+  "referencePointB": 192,
+  "referencePointC": 15,
+  "referencePointD": 16,
+  "shipType": 60,
+  "timestamp": 1797456079369
+ },
+ {
+  "callSign": "5LQE2",
+  "destination": "FIUKI >> NOHRY",
+  "draught": 74,
+  "eta": 826432,
+  "imo": 9979242,
+  "mmsi": 636023939,
+  "name": "AMIS YOUTH",
+  "posType": 1,
+  "referencePointA": 170,
+  "referencePointB": 29,
+  "referencePointC": 11,
+  "referencePointD": 21,
+  "shipType": 70,
+  "timestamp": 1797461001452
+ },
+ {
+  "callSign": "PDBQ",
+  "destination": "LVRIX",
+  "draught": 61,
+  "eta": 822144,
+  "imo": 9196187,
+  "mmsi": 246457000,
+  "name": "WESTBORG",
+  "posType": 1,
+  "referencePointA": 82,
+  "referencePointB": 7,
+  "referencePointC": 6,
+  "referencePointD": 7,
+  "shipType": 70,
+  "timestamp": 1797463552803
+ }
+]

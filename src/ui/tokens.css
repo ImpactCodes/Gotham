@@ -1,0 +1,444 @@
+/*
+ * Design-Tokens. Einzige Stelle mit Farbwerten. Nach Paket U0 eingefroren: Änderungswünsche melden.
+ *
+ * Gesteuert wird alles am <html>-Element, siehe applyAppearance() in theme.ts:
+ *   data-theme   = gotham | graphite | midnight | contrast
+ *   data-density = compact | normal | comfortable
+ *   data-motion  = on | off
+ *   --font-size  = Grundschrift in px ohne Einheit (12 bis 16)
+ *   --scale      = Skalierung der gesamten Oberfläche (0.8 bis 2)
+ *
+ * Maße immer als calc(N * var(--u)) oder über die Tokens, nie als feste px, sonst greift die Skalierung nicht.
+ */
+:root {
+  --scale: 1;
+  --font-size: 13;
+  --u: calc(1px * var(--scale));
+
+  /* ── Schrift ─────────────────────────────────────────────── */
+  --font-ui: 'Inter Variable', 'Segoe UI', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace;
+  --fs-base: calc(var(--font-size) * var(--u));
+  --fs-2xs: max(calc(9.5 * var(--u)), calc(var(--fs-base) * 0.73)); /* Zähler an Chips */
+  --fs-xs: max(calc(10 * var(--u)), calc(var(--fs-base) * 0.77));   /* technische Beschriftung */
+  --fs-sm: calc(var(--fs-base) * 0.846);                            /* 11 */
+  --fs-md: calc(var(--fs-base) * 0.923);                            /* 12 */
+  --fs-lg: calc(var(--fs-base) * 1.154);                            /* 15 */
+  --fs-xl: calc(var(--fs-base) * 1.385);                            /* 18 */
+  --lh-tight: 1.2;
+  --lh: 1.45;
+  --fw-normal: 400;
+  --fw-medium: 500;
+  --fw-strong: 600;
+  --track-caps: 0.06em; /* Laufweite für Versalien */
+
+  /* ── Abstände ────────────────────────────────────────────── */
+  --sp-1: calc(2 * var(--u));
+  --sp-2: calc(4 * var(--u));
+  --sp-3: calc(6 * var(--u));
+  --sp-4: calc(8 * var(--u));
+  --sp-5: calc(12 * var(--u));
+  --sp-6: calc(16 * var(--u));
+  --sp-7: calc(24 * var(--u));
+  --sp-8: calc(32 * var(--u));
+
+  /* ── Formen ──────────────────────────────────────────────── */
+  --radius-sm: 2px;
+  --radius: 3px;
+  --radius-lg: 5px;
+  --line-w: 1px;
+  --icon-sm: calc(12 * var(--u));
+  --icon-md: calc(14 * var(--u));
+  --icon-lg: calc(16 * var(--u));
+  --icon-xl: calc(24 * var(--u));
+  --scrollbar: calc(10 * var(--u));
+
+  /* ── Feste Leistenhöhen (Anforderung 05.1) ───────────────── */
+  --nav-h: calc(44 * var(--u));
+  --tabs-h: calc(32 * var(--u));
+  --ticker-h: calc(28 * var(--u));
+  --status-h: calc(24 * var(--u));
+  --layers-w: calc(300 * var(--u));     /* Ebenenmenü */
+  --inspector-w: calc(340 * var(--u));  /* Flugzeug- und Schiffsfenster */
+  --splitter: calc(5 * var(--u));
+
+  /* ── Bewegung ────────────────────────────────────────────── */
+  --dur-fast: 90ms;
+  --dur: 140ms;
+  --dur-slow: 220ms;
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+  --blink: 1.6s;
+
+  /* ── Z-Ebenen ────────────────────────────────────────────── */
+  --z-map-ui: 10;      /* Bedienelemente auf der Karte */
+  --z-sticky: 20;      /* Tabellenköpfe, klebende Leisten */
+  --z-splitter: 30;
+  --z-maximized: 100;  /* maximiertes Panel */
+  --z-windows: 1000;   /* Ebene der schwebenden Fenster, innen eigener Stapel */
+  --z-dialog: 2000;
+  --z-palette: 2500;
+  --z-popover: 3000;   /* Menüs, Auswahllisten */
+  --z-toast: 4000;
+  --z-tooltip: 5000;
+  --z-splash: 6000;
+}
+
+/* ── Dichte ────────────────────────────────────────────────── */
+:root,
+:root[data-density='compact'] {
+  --control-h: calc(24 * var(--u));
+  --control-h-sm: calc(20 * var(--u));
+  --control-h-lg: calc(30 * var(--u));
+  --chip-h: calc(18 * var(--u));
+  --row-h: calc(24 * var(--u));
+  --item-h: calc(24 * var(--u));
+  --panel-head-h: calc(32 * var(--u));
+  --toolbar-h: calc(32 * var(--u));
+  --pad: calc(8 * var(--u));
+  --pad-lg: calc(12 * var(--u));
+  --gap: calc(6 * var(--u));
+  --gap-sm: calc(4 * var(--u));
+  --cell-x: calc(8 * var(--u));
+  --field-x: calc(7 * var(--u));
+}
+:root[data-density='normal'] {
+  --control-h: calc(28 * var(--u));
+  --control-h-sm: calc(23 * var(--u));
+  --control-h-lg: calc(34 * var(--u));
+  --chip-h: calc(21 * var(--u));
+  --row-h: calc(28 * var(--u));
+  --item-h: calc(28 * var(--u));
+  --panel-head-h: calc(36 * var(--u));
+  --toolbar-h: calc(36 * var(--u));
+  --pad: calc(10 * var(--u));
+  --pad-lg: calc(15 * var(--u));
+  --gap: calc(8 * var(--u));
+  --gap-sm: calc(5 * var(--u));
+  --cell-x: calc(10 * var(--u));
+  --field-x: calc(9 * var(--u));
+}
+:root[data-density='comfortable'] {
+  --control-h: calc(32 * var(--u));
+  --control-h-sm: calc(26 * var(--u));
+  --control-h-lg: calc(38 * var(--u));
+  --chip-h: calc(24 * var(--u));
+  --row-h: calc(34 * var(--u));
+  --item-h: calc(33 * var(--u));
+  --panel-head-h: calc(40 * var(--u));
+  --toolbar-h: calc(40 * var(--u));
+  --pad: calc(14 * var(--u));
+  --pad-lg: calc(20 * var(--u));
+  --gap: calc(10 * var(--u));
+  --gap-sm: calc(7 * var(--u));
+  --cell-x: calc(12 * var(--u));
+  --field-x: calc(11 * var(--u));
+}
+
+/* ── Theme „gotham“ (Standard, Palette aus 04.1) ───────────── */
+:root,
+:root[data-theme='gotham'] {
+  color-scheme: dark;
+
+  /* Flächen */
+  --bg: #090b0d;          /* Hauptfenster */
+  --map-bg: #101214;      /* Kartenhintergrund */
+  --panel: #111416;       /* primäre Panels */
+  --panel-2: #191d21;     /* sekundäre Panels */
+  --toolbar: #15191c;     /* Werkzeugleisten, Kopfzeilen */
+  --raised: #20262c;      /* Menüs, Tooltips, Hover */
+  --sunken: #0b0d0f;      /* Eingabefelder, Schienen */
+  --overlay: #050607;     /* Flächen auf der Karte, Telemetrie */
+  --telemetry-head: #1a2430; /* dunkelblau-graue Kopfzeile der Inspektoren */
+  --backdrop: rgb(3 4 5 / 0.72);
+
+  /* Linien */
+  --line: #30363b;
+  --line-soft: #21262a;
+  --line-strong: #4a535b;
+  --line-control: #69747e; /* Ränder von Checkbox, Schalter, Regler: mindestens 3:1 */
+
+  /* Text */
+  --text: #e8edf1;
+  --text-2: #929da7;
+  --text-3: #87929c;       /* leiseste Stufe, überall noch mindestens 4,5:1 */
+
+  /* Auswahl und Status: Grundfarbe für Flächen/Symbole, -text für Schrift */
+  --accent: #4ddb98;
+  --accent-hover: #6be5ac;
+  --accent-text: #4ddb98;
+  --on-accent: #04120b;
+  --live: #40f58b;
+  --critical: #ef4444;
+  --critical-text: #f97c7c;
+  --critical-fill: #cf2f2f;
+  --on-critical: #ffffff;
+  --warn: #f2a93b;
+  --warn-text: #f2a93b;
+  --on-warn: #170e00;
+  --info: #479dff;
+  --info-text: #6bb0ff;
+  --on-info: #02101f;
+  --ai: #a78bfa;
+  --ai-text: #b7a0fb;
+  --on-ai: #0f0722;
+  --telemetry: #4ddb98;    /* Messwerte in Inspektoren */
+
+  /* Schweregrade 0 bis 4 */
+  --sev-0: #929da7;
+  --sev-1: #479dff;
+  --sev-2: #f2a93b;
+  --sev-3: #ff7a45;
+  --sev-4: #ef4444;
+
+  --focus: #8fd0ff;
+  --selection-bg: #1d4d37;
+
+  /* Diagrammreihen, Reihenfolge fest */
+  --series-1: #4ddb98;
+  --series-2: #479dff;
+  --series-3: #f2a93b;
+  --series-4: #a78bfa;
+  --series-5: #3cc4d4;
+  --series-6: #f0708c;
+  --series-7: #b9cf57;
+  --series-8: #c4946f;
+  --pos: #4ddb98;
+  --neg: #f0605f;
+  /* Stufenfarben für Heatmaps, dunkel nach hell */
+  --heat-0: #14211f;
+  --heat-1: #1c4a40;
+  --heat-2: #2b7d62;
+  --heat-3: #8fae45;
+  --heat-4: #f2a93b;
+  --heat-5: #ef4444;
+
+  /* Taktische Karte */
+  --map-water: #05080a;
+  --map-land: #0d1f1b;
+  --map-land-2: #122a24;   /* hervorgehobenes Land */
+  --map-border: #1f6b5a;
+  --map-border-soft: #17443b;
+  --map-graticule: #0f3a33;
+  --map-label: #a3b3ae;
+  --map-halo: #05080a;
+}
+
+/* ── Theme „graphite“: neutrales, helleres Anthrazit ───────── */
+:root[data-theme='graphite'] {
+  --bg: #121314;
+  --map-bg: #17181a;
+  --panel: #1a1c1e;
+  --panel-2: #222427;
+  --toolbar: #1f2123;
+  --raised: #2a2d30;
+  --sunken: #141517;
+  --overlay: #101112;
+  --telemetry-head: #262c33;
+  --backdrop: rgb(8 8 9 / 0.72);
+  --line: #3a3e42;
+  --line-soft: #2b2e31;
+  --line-strong: #565c62;
+  --line-control: #7c848c;
+  --text: #ececee;
+  --text-2: #a6abb0;
+  --text-3: #999fa5;
+  --critical-text: #fb8a8a;
+  --info-text: #7ebaff;
+  --ai-text: #bfabfc;
+  --sev-0: #a6abb0;
+  --sev-4: #f25555;
+  --selection-bg: #27503e;
+  --map-water: #0f1011;
+  --map-land: #24272a;
+  --map-land-2: #2d3135;
+  --map-border: #5c656d;
+  --map-border-soft: #40464b;
+  --map-graticule: #2a2e31;
+  --map-label: #b3b9be;
+  --map-halo: #0f1011;
+  --heat-0: #23282a;
+}
+
+/* ── Theme „midnight“: blauschwarz ─────────────────────────── */
+:root[data-theme='midnight'] {
+  --bg: #060a14;
+  --map-bg: #0a101d;
+  --panel: #0c1322;
+  --panel-2: #131c2f;
+  --toolbar: #101829;
+  --raised: #1a2540;
+  --sunken: #080d18;
+  --overlay: #04070e;
+  --telemetry-head: #172745;
+  --backdrop: rgb(2 4 9 / 0.74);
+  --line: #283654;
+  --line-soft: #1a2439;
+  --line-strong: #42547a;
+  --line-control: #657aa6;
+  --text: #e6ecf7;
+  --text-2: #96a4bf;
+  --text-3: #8b9ab6;
+  --accent: #45d6b0;
+  --accent-hover: #68e2c3;
+  --accent-text: #45d6b0;
+  --on-accent: #03130f;
+  --telemetry: #45d6b0;
+  --info-text: #74b5ff;
+  --selection-bg: #14473f;
+  --sev-0: #96a4bf;
+  --series-1: #45d6b0;
+  --pos: #45d6b0;
+  --map-water: #050913;
+  --map-land: #0f1b33;
+  --map-land-2: #152544;
+  --map-border: #34598f;
+  --map-border-soft: #223c63;
+  --map-graticule: #152746;
+  --map-label: #9fb0cf;
+  --map-halo: #050913;
+  --heat-0: #10203a;
+}
+
+/* ── Theme „contrast“: höchste Lesbarkeit (Text AAA) ───────── */
+:root[data-theme='contrast'] {
+  --bg: #000000;
+  --map-bg: #000000;
+  --panel: #000000;
+  --panel-2: #0c0c0c;
+  --toolbar: #080808;
+  --raised: #171717;
+  --sunken: #000000;
+  --overlay: #000000;
+  --telemetry-head: #10243c;
+  --backdrop: rgb(0 0 0 / 0.84);
+  --line: #7a838b;
+  --line-soft: #4c5359;
+  --line-strong: #aab3bb;
+  --line-control: #c3cbd2;
+  --text: #ffffff;
+  --text-2: #d3dae0;
+  --text-3: #c0c8cf;
+  --accent: #5cffb0;
+  --accent-hover: #93ffcb;
+  --accent-text: #5cffb0;
+  --on-accent: #000000;
+  --live: #5cff9d;
+  --critical: #ff6b6b;
+  --critical-text: #ff9c9c;
+  --critical-fill: #b80f0f;
+  --warn: #ffc35c;
+  --warn-text: #ffc35c;
+  --on-warn: #000000;
+  --info: #7dbbff;
+  --info-text: #9bcbff;
+  --on-info: #000000;
+  --ai: #c9b6ff;
+  --ai-text: #d3c4ff;
+  --on-ai: #000000;
+  --telemetry: #5cffb0;
+  --sev-0: #d3dae0;
+  --sev-1: #7dbbff;
+  --sev-2: #ffc35c;
+  --sev-3: #ff9466;
+  --sev-4: #ff6b6b;
+  --focus: #ffffff;
+  --selection-bg: #00583a;
+  --series-1: #5cffb0;
+  --series-2: #7dbbff;
+  --series-3: #ffc35c;
+  --series-4: #c9b6ff;
+  --series-5: #63e6f5;
+  --series-6: #ff9db3;
+  --series-7: #dcf277;
+  --series-8: #e6b894;
+  --pos: #5cffb0;
+  --neg: #ff8a8a;
+  --map-water: #000000;
+  --map-land: #16211e;
+  --map-land-2: #22332e;
+  --map-border: #7fd9c2;
+  --map-border-soft: #4d8778;
+  --map-graticule: #24423b;
+  --map-label: #e3ebe8;
+  --map-halo: #000000;
+  --heat-0: #1b2a27;
+}
+
+/* ── Abgeleitete Farben, gelten in jedem Theme ─────────────── */
+:root {
+  --hover: color-mix(in srgb, var(--text) 7%, transparent);
+  --press: color-mix(in srgb, var(--text) 12%, transparent);
+  --accent-bg: color-mix(in srgb, var(--accent) 13%, var(--panel));
+  --accent-line: color-mix(in srgb, var(--accent) 45%, var(--panel));
+  --critical-bg: color-mix(in srgb, var(--critical) 13%, var(--panel));
+  --critical-line: color-mix(in srgb, var(--critical) 50%, var(--panel));
+  --warn-bg: color-mix(in srgb, var(--warn) 12%, var(--panel));
+  --warn-line: color-mix(in srgb, var(--warn) 45%, var(--panel));
+  --info-bg: color-mix(in srgb, var(--info) 13%, var(--panel));
+  --info-line: color-mix(in srgb, var(--info) 45%, var(--panel));
+  --ai-bg: color-mix(in srgb, var(--ai) 12%, var(--panel));
+  --ai-line: color-mix(in srgb, var(--ai) 45%, var(--panel));
+  --row-alt: color-mix(in srgb, var(--text) 2%, var(--panel));
+  --row-hover: color-mix(in srgb, var(--text) 6%, var(--panel));
+  --row-selected: color-mix(in srgb, var(--accent) 15%, var(--panel));
+  --shadow-float: 0 0 0 1px rgb(0 0 0 / 0.6), 0 8px 24px rgb(0 0 0 / 0.55);
+  --shadow-menu: 0 6px 18px rgb(0 0 0 / 0.6);
+
+  /* Objekttypen (Graph, Explorer, Suche) */
+  --type-organization: var(--series-2);
+  --type-company: var(--series-5);
+  --type-authority: var(--series-4);
+  --type-person: var(--series-6);   /* öffentliche Funktionsträger */
+  --type-country: var(--series-7);
+  --type-location: var(--series-1);
+  --type-event: var(--sev-3);
+  --type-publication: var(--series-8);
+  --type-project: var(--series-3);
+  --type-contract: var(--warn);
+  --type-programme: var(--series-7);
+  --type-article: var(--info);
+  --type-document: var(--text-2);
+  --type-case: var(--accent);
+  --type-source: var(--sev-0);
+  --type-vessel: var(--series-5);
+  --type-aircraft: var(--series-3);
+  --type-webcam: var(--live);
+  --type-custom: var(--text);
+
+  /* Ebenenkategorien (07.1 bis 07.8) */
+  --cat-geopolitics: var(--series-6);
+  --cat-security: var(--sev-3);
+  --cat-aviation: var(--series-3);
+  --cat-maritime: var(--series-5);
+  --cat-nature: var(--series-7);
+  --cat-infrastructure: var(--series-4);
+  --cat-germany: var(--series-2);
+  --cat-own: var(--accent);
+
+  /* Erkennungsrahmen der Kameraanalyse */
+  --cv-person: var(--series-1);
+  --cv-car: var(--series-2);
+  --cv-truck: var(--series-4);
+  --cv-bus: var(--series-3);
+  --cv-motorcycle: var(--series-6);
+  --cv-bicycle: var(--series-7);
+  --cv-train: var(--series-8);
+  --cv-boat: var(--series-5);
+  --cv-airplane: var(--text);
+  --cv-animal: var(--sev-3);
+}
+
+:root[data-motion='off'] {
+  --dur-fast: 0ms;
+  --dur: 0ms;
+  --dur-slow: 0ms;
+  --blink: 0s;
+}
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0ms;
+    --dur: 0ms;
+    --dur-slow: 0ms;
+    --blink: 0s;
+  }
+}

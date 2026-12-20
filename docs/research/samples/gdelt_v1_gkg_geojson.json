@@ -1,0 +1,56 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.1167,
+     51.5
+    ]
+   },
+   "properties": {
+    "urlpubtimedate": "2026-12-17T10:00:00Z",
+    "name": "London, London, City Of, United Kingdom",
+    "urltone": -3.32,
+    "url": "https://www.zazoom.it/2026-12-17/cera-il-timore-che-tutto-degenerasse-nel-caos-la-premiere-mondiale-della-nuova-serie-di-harry-potter-e-blindata-hbo-chiede-ai-fan-di-tenersi-lontani-la-rabbia-del-regista/20068271/",
+    "mentionedthemes": ";MEDIA_MSM;PROTEST;"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.9833,
+     48.0333
+    ]
+   },
+   "properties": {
+    "urlpubtimedate": "2026-12-17T10:00:00Z",
+    "name": "Timis, Romania (General), Romania",
+    "urltone": -6.5,
+    "url": "https://www.ziuadevest.ro/17-decembrie-1989-ziua-in-care-timisoara-a-fost-transformata-in-camp-de-represiune-66-de-oameni-au-fost-impuscati-iar-40-de-cadavre-au-fost-furate-si-incinerate-la-bucuresti/",
+    "mentionedthemes": ";PROTEST;TAX_FNCACT_DEMONSTRATORS;PROTEST;TAX_FNCACT_DEMONSTRATORS;TAX_FNCACT_REPRESENTATIVES;TAX_DISEASE_GOITER;EPU_CATS_NATIONAL_SECURITY;TAX_FNCACT_MINISTER;"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.0,
+     10.0
+    ]
+   },
+   "properties": {
+    "urlpubtimedate": "2026-12-17T10:00:00Z",
+    "name": "Nigeria",
+    "urltone": 3.53,
+    "url": "https://www.thisdaylive.com/2026/12/17/business-women-to-mobilise-3m-votes-for-tinubu-shettima/",
+    "mentionedthemes": ";PROTEST;TAX_FNCACT_STUDENT;TAX_FNCACT_WOMAN;"
+   }
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+[
+  {
+    "name": "Schenefeld",
+    "district": "01056",
+    "note": "Stadt im Kreis Pinneberg. Fehlt in gazetteer.txt (Stand 17.12.2026), weil build-gazetteer.mjs bis dahin Gemeinden verwarf, deren Name anderswo schon als Siedlung vorkam (Schenefeld, Kreis Steinburg). Nach dem nächsten Neuerzeugen entfernen; das Skript bricht sonst ab."
+  }
+]

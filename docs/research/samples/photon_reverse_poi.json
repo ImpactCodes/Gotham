@@ -1,0 +1,166 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "osm_type": "N",
+    "osm_id": 614127515,
+    "osm_key": "amenity",
+    "osm_value": "restaurant",
+    "type": "house",
+    "housenumber": "12",
+    "name": "Wang",
+    "street": "Niederwall",
+    "locality": "Gundlach-Carré",
+    "district": "Mitte",
+    "city": "Bielefeld",
+    "state": "Nordrhein-Westfalen",
+    "country": "Deutschland",
+    "postcode": "33602",
+    "countrycode": "DE"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.5338875,
+     52.0213326
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "osm_type": "N",
+    "osm_id": 8936596611,
+    "osm_key": "amenity",
+    "osm_value": "restaurant",
+    "type": "house",
+    "housenumber": "25",
+    "name": "Hofbräu am Alten Rathaus",
+    "street": "Niederwall",
+    "locality": "Gundlach-Carré",
+    "district": "Mitte",
+    "city": "Bielefeld",
+    "state": "Nordrhein-Westfalen",
+    "country": "Deutschland",
+    "postcode": "33602",
+    "countrycode": "DE"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.53507,
+     52.0212855
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "osm_type": "N",
+    "osm_id": 310099284,
+    "osm_key": "amenity",
+    "osm_value": "restaurant",
+    "type": "house",
+    "housenumber": "22",
+    "name": "Fabel Food Bar",
+    "street": "Niederwall",
+    "locality": "Gundlach-Carré",
+    "district": "Mitte",
+    "city": "Bielefeld",
+    "state": "Nordrhein-Westfalen",
+    "country": "Deutschland",
+    "postcode": "33602",
+    "countrycode": "DE"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.5341236,
+     52.0205144
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "osm_type": "N",
+    "osm_id": 311086694,
+    "osm_key": "amenity",
+    "osm_value": "restaurant",
+    "type": "house",
+    "housenumber": "23",
+    "name": "Grec Tavernio",
+    "street": "Niederwall",
+    "locality": "Gundlach-Carré",
+    "district": "Mitte",
+    "city": "Bielefeld",
+    "state": "Nordrhein-Westfalen",
+    "country": "Deutschland",
+    "postcode": "33602",
+    "countrycode": "DE"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.535769,
+     52.0215056
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "osm_type": "N",
+    "osm_id": 307459087,
+    "osm_key": "amenity",
+    "osm_value": "pharmacy",
+    "type": "house",
+    "housenumber": "20",
+    "name": "Apotheke am Rathaus",
+    "street": "Niederwall",
+    "locality": "Gundlach-Carré",
+    "district": "Mitte",
+    "city": "Bielefeld",
+    "state": "Nordrhein-Westfalen",
+    "country": "Deutschland",
+    "postcode": "33602",
+    "countrycode": "DE"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.5341432,
+     52.0206623
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "osm_type": "N",
+    "osm_id": 307459430,
+    "osm_key": "amenity",
+    "osm_value": "pharmacy",
+    "type": "house",
+    "housenumber": "7",
+    "name": "Niederwall-Apotheke",
+    "street": "Niederwall",
+    "district": "Mitte",
+    "city": "Bielefeld",
+    "state": "Nordrhein-Westfalen",
+    "country": "Deutschland",
+    "postcode": "33602",
+    "countrycode": "DE"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.5339593,
+     52.0225373
+    ]
+   }
+  }
+ ]
+}

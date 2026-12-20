@@ -1,0 +1,9 @@
+SELECT ?c ?cLabel ?start ?coord ?partLabel WHERE {
+  ?c wdt:P31/wdt:P279* wd:Q350604 .
+  ?c wdt:P580 ?start .
+  FILTER NOT EXISTS { ?c wdt:P582 ?end }
+  FILTER(?start >= "2000-01-01"^^xsd:dateTime)
+  OPTIONAL { ?c wdt:P625 ?coord }
+  OPTIONAL { ?c wdt:P710 ?part }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+} LIMIT 300

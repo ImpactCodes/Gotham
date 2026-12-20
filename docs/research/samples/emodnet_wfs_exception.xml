@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?><ows:ExceptionReport xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:ows="http://www.opengis.net/ows/1.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.0.0" xsi:schemaLocation="http://www.opengis.net/ows/1.1 https://ows.emodnet-humanactivities.eu/geoserver/schemas/ows/1.1.0/owsAll.xsd">
+  <ows:Exception exceptionCode="InvalidParameterValue" locator="GetFeature">
+    <ows:ExceptionText>Requested property: doesnotexist is not available for emodnet:wwshipwrecks.  The possible propertyName values are: [wreck_id, wreck_cate, status, position, latitude, longitude, horizontal, position_m, depth, depth_meth, depth_qual, depth_accu, water_dept, water_leve, vertical_d, name, type, flag, length, width, draught, sonar_leng, sonar_widt, shadow_hei, orientatio, tonnage, tonnage_ty, cargo, conspic_vi, conspic_ra, date_sunk, bottom_tex, scour_dime, debris_fie, original_s, last_senso, original_d, last_detec, original00, markers, circumstan, surveying_, general_co, last_amend, the_geom]</ows:ExceptionText>
+  </ows:Exception>
+</ows:ExceptionReport>

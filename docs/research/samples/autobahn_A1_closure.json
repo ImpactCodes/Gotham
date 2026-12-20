@@ -1,0 +1,230 @@
+{
+ "closure": [
+  {
+   "identifier": "2026-064597--vi-fbm.2026-12-17_22-00-00-000.devi-fbm.2026-12-17_22-00-00-000.de0",
+   "icon": "250",
+   "isBlocked": "false",
+   "future": true,
+   "extent": "49.6148366735437,6.954769249290579,49.61942087610282,6.943035274025663",
+   "point": "49.6148366735437,6.954769249290579",
+   "startLcPosition": "22",
+   "impact": {
+    "lower": "Steinerwald",
+    "upper": "Nonnweiler-Bierfeld",
+    "symbols": [
+     "SEPARATE",
+     "CLOSED",
+     "CLOSED"
+    ]
+   },
+   "display_type": "CLOSURE",
+   "subtitle": " Saarbrücken -> Trier",
+   "title": "A1 | Nonnweiler-Bierfeld - Steinerwald",
+   "coordinate": {
+    "lat": 49.6148366735437,
+    "long": 6.954769249290579
+   },
+   "description": [
+    "Die Baustelle ist zu folgenden Zeiträumen gültig:",
+    "17.12.26 von 22:00 bis 23:45 Uhr",
+    "(Ende der Gesamtmaßnahme: 17.12.26)",
+    "",
+    "A1: Saarbrücken -> Trier, zwischen 1.0 km hinter AS Nonnweiler-Bierfeld und 2.9 km vor Steinerwald",
+    "",
+    "Länge: konnte nicht ermittelt werden",
+    "",
+    "A1 Sperrung Richtungsfahrbahn wegen GST Löstertalbrücke"
+   ],
+   "routeRecommendation": [],
+   "footer": [],
+   "lorryParkingFeatureIcons": [],
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      6.954769249,
+      49.614836674
+     ],
+     [
+      6.9544671,
+      49.615021601
+     ],
+     [
+      6.9541601,
+      49.615191701
+     ],
+     [
+      6.9535898,
+      49.615483601
+     ],
+     [
+      6.9530563,
+      49.615747401
+     ],
+     [
+      6.9520349,
+      49.616212501
+     ],
+     [
+      6.9505545,
+      49.616817101
+     ],
+     [
+      6.9494419,
+      49.617232101
+     ],
+     [
+      6.9483169,
+      49.617627801
+     ],
+     [
+      6.9435206,
+      49.619250301
+     ],
+     [
+      6.943035274,
+      49.619420876
+     ]
+    ]
+   }
+  },
+  {
+   "identifier": "2023-004432--vi-fbm.2026-12-18_22-00-00-000.devi-zus.2024-11-08_20-00-00-000_004.f.de11",
+   "icon": "250",
+   "isBlocked": "false",
+   "future": true,
+   "extent": "52.337864469323485,8.012818442694476,52.34528432514662,8.025065837394894",
+   "point": "52.337864469323485,8.012818442694476",
+   "startLcPosition": "149",
+   "impact": {
+    "lower": "Wallenhorster Straße",
+    "upper": "Hasetal",
+    "symbols": [
+     "CLOSED",
+     "BORDER_LEFT",
+     "CLOSED",
+     "CLOSED",
+     "CLOSED",
+     "SEPARATE",
+     "CLOSED",
+     "CLOSED",
+     "CLOSED",
+     "BORDER_RIGHT",
+     "CLOSED"
+    ]
+   },
+   "display_type": "CLOSURE",
+   "subtitle": " Osnabrück -> Bremen",
+   "title": "A1 | Hasetal - Wallenhorster Straße",
+   "startTimestamp": "2026-12-18T22:00:00+01:00",
+   "coordinate": {
+    "lat": 52.337864469323485,
+    "long": 8.012818442694476
+   },
+   "description": [
+    "Zeitraum dieser Bauphase:",
+    "Beginn: 18.12.26 um 22:00 Uhr",
+    "Ende: 21.12.26 um 04:00 Uhr",
+    "(Ende der Gesamtmaßnahme: 01.11.27)",
+    "",
+    "A1: Osnabrück -> Bremen, zwischen 4.2 km hinter Hasetal und 2.9 km vor Wallenhorster Straße",
+    "",
+    "Länge: konnte nicht ermittelt werden",
+    "",
+    "A1 - Ersatzneubau BW AS Osnabrück-Nord-B68 - Wallenhorst - AlD 4432"
+   ],
+   "routeRecommendation": [],
+   "footer": [],
+   "lorryParkingFeatureIcons": [],
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      8.012818443,
+      52.337864469
+     ],
+     [
+      8.0131768,
+      52.338008701
+     ],
+     [
+      8.013887,
+      52.338312001
+     ],
+     [
+      8.0142842,
+      52.338492301
+     ],
+     [
+      8.0147854,
+      52.338720001
+     ],
+     [
+      8.0158298,
+      52.339221801
+     ],
+     [
+      8.016383,
+      52.339504301
+     ],
+     [
+      8.0169243,
+      52.339793601
+     ],
+     [
+      8.0179644,
+      52.340366201
+     ],
+     [
+      8.0186535,
+      52.340769601
+     ],
+     [
+      8.0192654,
+      52.341142801
+     ],
+     [
+      8.019863,
+      52.341518901
+     ],
+     [
+      8.0204593,
+      52.341898901
+     ],
+     [
+      8.0210381,
+      52.342283801
+     ],
+     [
+      8.0217448,
+      52.342772001
+     ],
+     [
+      8.0224349,
+      52.343264001
+     ],
+     [
+      8.0231142,
+      52.343765401
+     ],
+     [
+      8.0238489,
+      52.344321001
+     ],
+     [
+      8.0239404,
+      52.344390201
+     ],
+     [
+      8.0248251,
+      52.345089501
+     ],
+     [
+      8.025065837,
+      52.345284325
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "latitude": 54.208336,
+ "longitude": 7.8750153,
+ "generationtime_ms": 0.1418590545654297,
+ "utc_offset_seconds": 0,
+ "timezone": "GMT",
+ "timezone_abbreviation": "GMT",
+ "elevation": 0,
+ "current_units": {
+  "time": "iso8601",
+  "interval": "seconds",
+  "wave_height": "m",
+  "wave_direction": "°"
+ },
+ "current": {
+  "time": "2026-12-17T20:45",
+  "interval": 900,
+  "wave_height": 0.82,
+  "wave_direction": 270
+ }
+}

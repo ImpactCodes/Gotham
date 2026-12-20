@@ -1,0 +1,25 @@
+[
+ {
+  "id": "lhp.LHP.BY.16715_374",
+  "version": 23,
+  "startDate": "2026-12-17T06:00:00+01:00",
+  "expiresDate": "2026-12-18T06:00:00+01:00",
+  "severity": "Unknown",
+  "urgency": "Past",
+  "type": "Cancel",
+  "i18nTitle": {
+   "de": "Entwarnung"
+  }
+ },
+ {
+  "id": "lhp.LHP.ST.catdaa0501844e84efefc72d49cee3b32b7",
+  "version": 23,
+  "startDate": "2026-12-16T14:08:00+01:00",
+  "severity": "Unknown",
+  "urgency": "Future",
+  "type": "Update",
+  "i18nTitle": {
+   "de": "Hochwasser Vorwarnung"
+  }
+ }
+]

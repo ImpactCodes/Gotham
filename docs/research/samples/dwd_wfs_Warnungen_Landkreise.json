@@ -1,0 +1,129 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "Warnungen_Landkreise.2.49.0.1.276.DWD.PVW.1797540590281.0.3.109279000",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": "[trimmed 2052 chars] first: [[[12.7692,48.7695],[12.7791,48.7809],[12.7644,48.7896],[12.7641,48.7978],[12.7533,48.7992],[12.7326,48.7903],[12.6983,4"
+   },
+   "geometry_name": "THE_GEOM",
+   "properties": {
+    "IDENTIFIER": "2.49.0.1.276.DWD.PVW.1797540590281.0",
+    "SENDER": "opendata@dwd.de",
+    "SENT": "2026-12-17T20:50:00Z",
+    "STATUS": "Actual",
+    "MSGTYPE": "Alert",
+    "SOURCE": "PVW",
+    "SCOPE": "Public",
+    "PROCESSTIME": "2026-12-17T20:49:50.281Z",
+    "INFO_ID": 3,
+    "LANGUAGE": "de-DE",
+    "CATEGORY": "Met",
+    "EVENT": "GLÄTTE",
+    "RESPONSETYPE": "Prepare",
+    "URGENCY": "Immediate",
+    "SEVERITY": "Minor",
+    "CERTAINTY": "Observed",
+    "EC_PROFILE": "2.1",
+    "EC_LICENSE": "Geobasisdaten: Copyright Bundesamt für Kartographie und Geodäsie, Frankfurt am Main, 2017",
+    "EC_II": "84",
+    "EC_GROUP": "SLIPPERINESS",
+    "EC_AREA_COLOR": "255 235 59",
+    "EFFECTIVE": "2026-12-17T18:42:00Z",
+    "ONSET": "2026-12-17T19:00:00Z",
+    "EXPIRES": "2026-12-18T07:00:00Z",
+    "SENDERNAME": "Deutscher Wetterdienst",
+    "HEADLINE": "Amtliche WARNUNG vor GLÄTTE",
+    "DESCRIPTION": "Es besteht vereinzelt Glättegefahr.",
+    "INSTRUCTION": "Hinweis auf: \n · Rutschgefahr\n\nHandlungsempfehlungen: \n · Verhalten im Straßenverkehr anpassen",
+    "WEB": "https://dwd.de/warnungen",
+    "CONTACT": "Deutscher Wetterdienst",
+    "PARAMETERNAME": "Glätteort",
+    "PARAMETERVALUE": "isolated",
+    "AREADESC": "Kreis Dingolfing-Landau",
+    "GC_WARNCELLID": 109279000,
+    "GC_STATE": "BY",
+    "ALTITUDE": 0,
+    "CEILING": 9842.5197
+   },
+   "bbox": [
+    12.3253,
+    48.481,
+    12.9617,
+    48.7992
+   ]
+  },
+  {
+   "type": "Feature",
+   "id": "Warnungen_Landkreise.2.49.0.1.276.DWD.PVW.1797540590281.0.5.109279000",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": "[trimmed 2052 chars] first: [[[12.7692,48.7695],[12.7791,48.7809],[12.7644,48.7896],[12.7641,48.7978],[12.7533,48.7992],[12.7326,48.7903],[12.6983,4"
+   },
+   "geometry_name": "THE_GEOM",
+   "properties": {
+    "IDENTIFIER": "2.49.0.1.276.DWD.PVW.1797540590281.0",
+    "SENDER": "opendata@dwd.de",
+    "SENT": "2026-12-17T20:50:00Z",
+    "STATUS": "Actual",
+    "MSGTYPE": "Alert",
+    "SOURCE": "PVW",
+    "SCOPE": "Public",
+    "PROCESSTIME": "2026-12-17T20:49:50.281Z",
+    "INFO_ID": 5,
+    "LANGUAGE": "de-DE",
+    "CATEGORY": "Met",
+    "EVENT": "NEBEL",
+    "RESPONSETYPE": "Prepare",
+    "URGENCY": "Immediate",
+    "SEVERITY": "Minor",
+    "CERTAINTY": "Observed",
+    "EC_PROFILE": "2.1",
+    "EC_LICENSE": "Geobasisdaten: Copyright Bundesamt für Kartographie und Geodäsie, Frankfurt am Main, 2017",
+    "EC_II": "59",
+    "EC_GROUP": "FOG",
+    "EC_AREA_COLOR": "255 235 59",
+    "EFFECTIVE": "2026-12-17T17:58:00Z",
+    "ONSET": "2026-12-17T17:58:00Z",
+    "EXPIRES": "2026-12-18T09:00:00Z",
+    "SENDERNAME": "Deutscher Wetterdienst",
+    "HEADLINE": "Amtliche WARNUNG vor NEBEL",
+    "DESCRIPTION": "Es tritt gebietsweise Nebel mit Sichtweiten unter 150 Metern auf.",
+    "INSTRUCTION": "Hinweis auf: \n · mögliche starke Sichteinschränkungen\n\nHandlungsempfehlungen: \n · Fahrverhalten an plötzlich auftretende Sichtbehinderungen (Nebelbänke) anpassen",
+    "WEB": "https://dwd.de/warnungen",
+    "CONTACT": "Deutscher Wetterdienst",
+    "PARAMETERNAME": "Sicht",
+    "PARAMETERVALUE": "<150 [m]",
+    "AREADESC": "Kreis Dingolfing-Landau",
+    "GC_WARNCELLID": 109279000,
+    "GC_STATE": "BY",
+    "ALTITUDE": 0,
+    "CEILING": 9842.5197
+   },
+   "bbox": [
+    12.3253,
+    48.481,
+    12.9617,
+    48.7992
+   ]
+  }
+ ],
+ "totalFeatures": 197,
+ "numberMatched": 197,
+ "numberReturned": 2,
+ "timeStamp": "2026-12-17T20:58:33.230Z",
+ "crs": {
+  "type": "name",
+  "properties": {
+   "name": "urn:ogc:def:crs:EPSG::4326"
+  }
+ },
+ "bbox": [
+  12.3253,
+  48.481,
+  12.9617,
+  48.7992
+ ]
+}

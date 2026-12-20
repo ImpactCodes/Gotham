@@ -1,0 +1,206 @@
+/* Schiffsradar: Seitenleiste, Einbettung über der Karte, Hinweise, Häfen, Seewetter, Vessel Inspector. Nur Tokens aus src/ui/tokens.css. */
+
+/* ── Seitenleiste ─────────────────────────────────────────────────────── */
+/* Wenig Höhe (z. B. 1366×768): Kopf, Betriebsart, Live-Schiffe und Reviere behalten ihre Höhe, die Leiste scrollt als Ganzes, und
+   der Inhalt der Reiter (Schiffsliste) behält seine Mindesthöhe und scrollt in sich (AK17-B1). Mit genug Höhe scrollt die Leiste nicht. */
+.sea-side { --sea-body-min: calc(330 * var(--u)); display: flex; flex-direction: column; width: 100%; height: 100%; min-width: 0; min-height: 0; overflow-x: hidden; overflow-y: auto; background: var(--panel); }
+.sea-head { gap: var(--sp-3); }
+.sea-head .ui-switch { margin-left: var(--sp-3); margin-right: var(--sp-2); }
+.sea-state { display: inline-flex; align-items: center; gap: calc(5 * var(--u)); flex: none; height: calc(18 * var(--u)); padding: 0 calc(6 * var(--u)); border: 1px solid var(--line); border-radius: var(--radius-sm); color: var(--text-2); font: var(--fw-medium) var(--fs-xs) / 1 var(--font-mono); letter-spacing: var(--track-caps); white-space: nowrap; }
+.sea-state .ui-dot { color: var(--text-3); }
+.sea-state.is-live { border-color: var(--accent-line); color: var(--accent-text); }
+.sea-state.is-live .ui-dot { color: var(--live); animation: ui-blink var(--blink) infinite; }
+.sea-state.is-info { border-color: var(--info-line); background: var(--info-bg); color: var(--info-text); }
+.sea-state.is-info .ui-dot { color: var(--info); }
+.sea-state.is-warn { border-color: var(--warn-line); background: var(--warn-bg); color: var(--warn-text); }
+.sea-state.is-warn .ui-dot { color: var(--warn); }
+.sea-state.is-critical { border-color: var(--critical-line); background: var(--critical-bg); color: var(--critical-text); }
+.sea-state.is-critical .ui-dot { color: var(--critical); }
+
+.sea-mode { display: flex; flex-direction: column; gap: var(--sp-3); flex: none; padding: var(--sp-4) var(--pad) var(--sp-3); border-bottom: 1px solid var(--line-soft); background: var(--overlay); }
+.sea-mode-row { display: flex; align-items: center; gap: var(--sp-4); min-width: 0; color: var(--text-2); }
+.sea-mode-row .ui-segmented { min-width: 0; }
+.sea-status { display: flex; flex-wrap: wrap; gap: calc(2 * var(--u)) var(--sp-6); color: var(--text); font: var(--fs-sm) / 1.35 var(--font-mono); }
+.sea-status > span { display: inline-flex; align-items: baseline; gap: calc(5 * var(--u)); min-width: 0; white-space: nowrap; }
+.sea-status i { color: var(--text-3); font-style: normal; font-size: var(--fs-2xs); letter-spacing: var(--track-caps); text-transform: uppercase; }
+.sea-status em { color: var(--text-2); font-style: normal; }
+.sea-status b { color: var(--telemetry); font-weight: var(--fw-medium); }
+.sea-status .is-none { color: var(--warn-text); }
+.sea-status .is-part { color: var(--info-text); }
+
+.sea-regions { display: flex; align-items: flex-start; gap: var(--sp-4); flex: none; padding: var(--sp-3) var(--pad); border-bottom: 1px solid var(--line); color: var(--text-2); }
+.sea-regions > .ui-caps { flex: none; padding-top: calc(4 * var(--u)); }
+.sea-region-list { display: flex; flex-wrap: wrap; gap: calc(3 * var(--u)); min-width: 0; }
+
+.sea-chip { display: inline-flex; align-items: center; gap: calc(5 * var(--u)); flex: none; height: var(--chip-h); padding: 0 calc(6 * var(--u)); border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--overlay); color: var(--text-2); font: var(--fs-2xs) / 1 var(--font-mono); letter-spacing: 0.04em; text-transform: uppercase; white-space: nowrap; }
+.sea-chip:hover { border-color: var(--line-control); color: var(--text); }
+.sea-chip > i { width: calc(6 * var(--u)); height: calc(6 * var(--u)); border-radius: 50%; }
+.sea-chip b { color: var(--text-3); font-weight: var(--fw-normal); letter-spacing: 0; }
+.sea-chip.is-on { border-color: var(--accent); background: var(--accent-bg); color: var(--accent-text); font-weight: var(--fw-strong); }
+.sea-chip.is-on b { color: var(--text); }
+.sea-chip.is-zero { border-style: dashed; color: var(--text-3); }
+.sea-chip.is-native { border-color: var(--accent-line); color: var(--accent-text); }
+.sea-chip.is-link { border-style: dashed; }
+
+/* Reviere: links Karte dorthin, rechts Live-Schiffe bei VesselFinder (eigenes Fenster) */
+.sea-rchip { display: inline-flex; flex: none; align-items: stretch; height: var(--chip-h); border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--overlay); }
+.sea-rchip:hover { border-color: var(--line-control); }
+.sea-rchip-go { display: inline-flex; align-items: center; padding: 0 calc(6 * var(--u)); color: var(--text-2); font: var(--fs-2xs) / 1 var(--font-mono); letter-spacing: 0.04em; text-transform: uppercase; white-space: nowrap; }
+.sea-rchip-go:hover { color: var(--text); }
+.sea-rchip-vf { display: grid; place-items: center; width: calc(20 * var(--u)); border-left: 1px solid var(--line); color: var(--info-text); }
+.sea-rchip-vf:hover { background: var(--info-bg); color: var(--text); }
+.sea-rchip-vf[aria-disabled='true'] { color: var(--text-3); cursor: not-allowed; }
+.sea-rchip.is-on { border-color: var(--accent); background: var(--accent-bg); }
+.sea-rchip.is-on .sea-rchip-go { color: var(--accent-text); font-weight: var(--fw-strong); }
+.sea-rchip.is-on .sea-rchip-vf { border-left-color: var(--accent-line); }
+
+/* Live-Schiffe bei VesselFinder (SEA2) */
+.sea-live { display: flex; flex-direction: column; gap: var(--sp-2); flex: none; padding: var(--sp-3) var(--pad); border-bottom: 1px solid var(--line-soft); background: var(--panel-2); }
+.sea-live-row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-2) var(--sp-4); min-width: 0; }
+.sea-live-where { display: inline-flex; align-items: baseline; gap: calc(5 * var(--u)); min-width: 0; color: var(--text); font: var(--fs-sm) / 1.3 var(--font-mono); }
+.sea-live-where i { color: var(--text-3); font-style: normal; font-size: var(--fs-2xs); letter-spacing: var(--track-caps); text-transform: uppercase; }
+.sea-live-note { margin: 0; color: var(--text-2); font-size: var(--fs-sm); line-height: 1.4; }
+.sea-live-dev { flex: none; padding: calc(1 * var(--u)) calc(5 * var(--u)); border: 1px dashed var(--info-line); border-radius: var(--radius-sm); color: var(--info-text); font: var(--fs-2xs) / 1.4 var(--font-mono); cursor: help; }
+/* contain: Die einzeilige Zeile darf die Breite des Umfelds nicht bestimmen (sonst wächst das Banner über die Karte) */
+.sea-terms { display: flex; align-items: flex-start; gap: var(--sp-3); min-width: 0; contain: inline-size; color: var(--text-3); font-size: var(--fs-xs); line-height: 1.45; }
+.sea-terms > .ui-icon { flex: none; margin-top: calc(2 * var(--u)); }
+.sea-terms-text { flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sea-terms.is-open .sea-terms-text { white-space: normal; }
+.sea-terms > .ui-iconbtn { flex: none; margin-top: calc(-3 * var(--u)); }
+.sea-terms.is-hud { margin-top: var(--sp-2); }
+
+.sea-side > .ui-tabs { flex: none; padding: 0 var(--sp-3); }
+.sea-body { position: relative; flex: 1 1 0; min-height: var(--sea-body-min); overflow: hidden; }
+
+/* Liste, Häfen */
+.sea-list, .sea-ports, .sea-weather { display: flex; flex-direction: column; height: 100%; min-height: 0; }
+.sea-ports-panel { height: 100%; }
+.sea-filter { display: flex; align-items: center; gap: var(--gap-sm); flex: none; padding: var(--sp-3) var(--pad) 0; }
+.sea-ports .sea-filter { padding-bottom: var(--sp-3); border-bottom: 1px solid var(--line-soft); }
+.sea-search { flex: 1 1 auto; min-width: 0; }
+.sea-hits { flex: none; color: var(--text-2); font: var(--fs-xs) / 1 var(--font-mono); }
+.sea-cats { display: flex; flex-wrap: wrap; align-items: center; gap: calc(3 * var(--u)); flex: none; padding: var(--sp-3) var(--pad); border-bottom: 1px solid var(--line-soft); }
+.sea-cats-note { margin-left: var(--sp-2); color: var(--text-3); font: var(--fs-2xs) / 1.3 var(--font-mono); cursor: help; text-decoration: underline dotted; text-underline-offset: 3px; }
+.sea-banner { display: flex; align-items: flex-start; gap: var(--sp-3); flex: none; padding: var(--sp-3) var(--pad); border-bottom: 1px solid var(--info-line); background: var(--info-bg); color: var(--info-text); font-size: var(--fs-sm); line-height: 1.35; }
+.sea-table { position: relative; flex: 1 1 0; min-height: 0; overflow: hidden; }
+.sea-table > .ui-state, .sea-fill, .sea-fill > .ui-state { height: 100%; }
+.sea-table .ui-table { background: transparent; }
+.sea-name { display: inline-flex; align-items: center; gap: calc(6 * var(--u)); max-width: 100%; overflow: hidden; color: var(--accent-text); font: var(--fw-strong) var(--fs-sm) / 1.2 var(--font-mono); letter-spacing: 0.02em; text-overflow: ellipsis; white-space: nowrap; }
+.sea-name > i { flex: none; width: calc(7 * var(--u)); height: calc(7 * var(--u)); border-radius: 50%; }
+.sea-name:hover { text-decoration: underline; text-underline-offset: 3px; }
+.sea-name.is-anon { color: var(--text-2); font-weight: var(--fw-normal); }
+.sea-derived { color: var(--info-text); font-style: italic; cursor: help; }
+.sea-old { color: var(--warn-text); }
+.sea-src { flex: none; margin: 0; padding: var(--sp-2) var(--pad); border-top: 1px solid var(--line-soft); color: var(--text-3); font: var(--fs-2xs) / 1.45 var(--font-mono); }
+.sea-src.is-warn { color: var(--warn-text); }
+.sea-link { display: inline-flex; align-items: center; gap: calc(3 * var(--u)); color: var(--text-2); font: inherit; text-decoration: underline; text-underline-offset: 2px; }
+.sea-link:hover { color: var(--text); }
+
+/* Einbettung: Hinweis statt Liste */
+.sea-embedinfo { display: flex; flex-direction: column; gap: var(--sp-4); height: 100%; padding: var(--sp-5) var(--pad); overflow: auto; color: var(--text-2); font-size: var(--fs-sm); line-height: 1.45; }
+.sea-embedinfo header { display: flex; align-items: center; gap: var(--sp-3); color: var(--text); }
+.sea-embedinfo header .ui-icon { color: var(--info); }
+.sea-embedinfo header strong { font: var(--fw-strong) var(--fs-base) / 1.3 var(--font-ui); }
+.sea-embedinfo p { margin: 0; max-width: 72ch; }
+.sea-embedinfo-terms { color: var(--text-3); }
+.sea-embedinfo-actions { display: flex; flex-wrap: wrap; gap: var(--gap-sm); }
+.sea-kv { display: grid; grid-template-columns: 1fr; gap: 1px; margin: 0; border: 1px solid var(--line-soft); background: var(--line-soft); }
+.sea-kv > div { display: grid; grid-template-columns: calc(96 * var(--u)) minmax(0, 1fr); gap: var(--sp-4); padding: var(--sp-2) var(--sp-4); background: var(--overlay); }
+.sea-kv dt { color: var(--text-3); font: var(--fs-2xs) / 1.6 var(--font-mono); letter-spacing: var(--track-caps); text-transform: uppercase; }
+.sea-kv dd { margin: 0; color: var(--text); font: var(--fs-sm) / 1.4 var(--font-mono); overflow-wrap: anywhere; }
+.sea-kv dd.is-warn { color: var(--warn-text); }
+
+.sea-foot { display: flex; align-items: flex-start; gap: var(--sp-3); flex: none; padding: var(--sp-3) var(--pad); border-top: 1px solid var(--line); background: var(--toolbar); color: var(--text-2); font-size: var(--fs-sm); line-height: 1.35; }
+.sea-foot .ui-icon { flex: none; margin-top: calc(2 * var(--u)); color: var(--accent); }
+
+/* ── Ebenen aus EMODnet (SEA2) ────────────────────────────────────────── */
+.sea-layers { display: flex; flex-direction: column; gap: var(--sp-3); height: 100%; padding: var(--sp-3) var(--pad) var(--sp-5); overflow: auto; }
+.sea-layers-intro { margin: 0; color: var(--text-2); font-size: var(--fs-sm); line-height: 1.4; }
+.sea-layer { display: flex; flex-direction: column; gap: var(--sp-2); padding: var(--sp-3) var(--sp-4); border: 1px solid var(--line-soft); border-radius: var(--radius); background: var(--overlay); }
+.sea-layer.is-on { border-color: var(--line); }
+.sea-layer-head { display: flex; align-items: center; gap: var(--sp-3); min-width: 0; }
+.sea-layer-head > .ui-icon { flex: none; color: var(--text-3); }
+.sea-layer.is-on .sea-layer-head > .ui-icon { color: var(--accent); }
+.sea-layer-head .ui-switch { flex: 1 1 auto; min-width: 0; }
+.sea-layer-head .ui-check-text { color: var(--text); font-weight: var(--fw-medium); }
+.sea-layer-state { flex: none; color: var(--text-3); font: var(--fs-xs) / 1.3 var(--font-mono); white-space: nowrap; }
+.sea-layer-state.is-ok { color: var(--accent-text); }
+.sea-layer-state.is-info { color: var(--info-text); }
+.sea-layer-state.is-warn { color: var(--warn-text); }
+.sea-layer-state.is-critical { color: var(--critical-text); }
+.sea-layer-legend { display: flex; flex-direction: column; gap: var(--sp-2); }
+.sea-layer:not(.is-on) .sea-layer-legend { opacity: 0.75; }
+.sea-layer-desc { margin: 0; color: var(--text-2); font-size: var(--fs-sm); line-height: 1.45; }
+.sea-layer-credit { margin: 0; color: var(--text-3); font: var(--fs-2xs) / 1.45 var(--font-mono); }
+.sea-legend-note { margin: 0; color: var(--text-2); font-size: var(--fs-xs); line-height: 1.45; }
+.sea-legend-note b { color: var(--text); font-weight: var(--fw-medium); }
+.sea-legend-note.is-warn { color: var(--warn-text); }
+.sea-legend-note.is-critical { color: var(--critical-text); }
+.sea-swatches { display: flex; flex-wrap: wrap; gap: var(--sp-1) var(--sp-5); margin: 0; padding: 0; list-style: none; color: var(--text); font-size: var(--fs-sm); }
+.sea-swatches li { display: inline-flex; align-items: center; gap: calc(5 * var(--u)); }
+.sea-swatches i { flex: none; width: calc(9 * var(--u)); height: calc(9 * var(--u)); border-radius: 50%; }
+.sea-swatches i.is-area { border-radius: var(--radius-sm); opacity: 0.85; }
+/* Farbstufen der Dichte: gleiche Breite je Stufe, Zahl = Untergrenze */
+.sea-ramp { display: grid; grid-auto-columns: minmax(0, 1fr); grid-auto-flow: column; gap: 1px; border: 1px solid var(--line); background: var(--line); }
+.sea-ramp-step { display: flex; align-items: flex-end; min-height: calc(26 * var(--u)); padding: 0 calc(3 * var(--u)) calc(2 * var(--u)); }
+.sea-ramp-step b { padding: 0 calc(2 * var(--u)); border-radius: var(--radius-sm); background: var(--overlay); color: var(--text); font: var(--fw-medium) var(--fs-2xs) / 1.3 var(--font-mono); white-space: nowrap; }
+.sea-ramp-step.is-clear { background: repeating-linear-gradient(135deg, var(--overlay) 0 calc(4 * var(--u)), var(--panel-2) calc(4 * var(--u)) calc(8 * var(--u))); }
+
+/* ── Seewetter ────────────────────────────────────────────────────────── */
+.sea-wx-head { display: flex; align-items: center; gap: var(--sp-4); flex: none; padding: var(--sp-2) var(--sp-2) var(--sp-2) var(--pad); border-bottom: 1px solid var(--line-soft); color: var(--text-2); font-size: var(--fs-sm); line-height: 1.3; }
+.sea-model { flex: none; padding: calc(1 * var(--u)) calc(5 * var(--u)); border: 1px dashed var(--info-line); border-radius: var(--radius-sm); color: var(--info-text); font: var(--fw-medium) var(--fs-2xs) / 1.4 var(--font-mono); letter-spacing: var(--track-caps); }
+.sea-wx-body { position: relative; flex: 1 1 0; min-height: 0; overflow: auto; }
+.sea-wx-body > .ui-state { height: 100%; }
+.sea-wx { width: 100%; border-collapse: collapse; font: var(--fs-sm) / 1.3 var(--font-mono); }
+.sea-wx th, .sea-wx td { height: var(--row-h); padding: 0 var(--sp-3); border-bottom: 1px solid var(--line-soft); text-align: left; white-space: nowrap; }
+.sea-wx th:first-child { padding-left: var(--pad); }
+.sea-wx thead th { position: sticky; top: 0; z-index: 1; background: var(--toolbar); color: var(--text-3); font-size: var(--fs-2xs); font-weight: var(--fw-medium); letter-spacing: var(--track-caps); text-transform: uppercase; }
+.sea-wx tbody th { max-width: 0; width: 46%; overflow: hidden; color: var(--text); font-family: var(--font-ui); font-weight: var(--fw-normal); text-overflow: ellipsis; }
+.sea-wx td { color: var(--info-text); font-style: italic; }
+.sea-wx td.is-num, .sea-wx th.is-num { text-align: right; }
+.sea-wx td.is-high { color: var(--warn-text); }
+.sea-wx td small { color: var(--text-3); font-size: var(--fs-2xs); font-style: normal; }
+.sea-wx-bar { width: 22%; }
+.sea-wx-bar i { display: block; height: calc(6 * var(--u)); min-width: 1px; background: var(--info); opacity: 0.7; }
+.sea-wx-go { width: 1%; padding-right: var(--sp-2); }
+
+/* ── Einbettung über der Karte ────────────────────────────────────────── */
+.sea-embed-layer { position: absolute; inset: 0; display: flex; flex-direction: column; background: var(--overlay); }
+.sea-embed-bar { display: flex; align-items: center; gap: var(--sp-4); flex: none; min-height: calc(30 * var(--u)); padding: 0 var(--sp-2) 0 var(--pad); border-bottom: 1px solid var(--info-line); background: var(--toolbar); color: var(--text-2); font-size: var(--fs-sm); }
+.sea-embed-tag { flex: none; padding: calc(2 * var(--u)) calc(6 * var(--u)); border: 1px solid var(--info-line); border-radius: var(--radius-sm); background: var(--info-bg); color: var(--info-text); font: var(--fw-strong) var(--fs-2xs) / 1.3 var(--font-mono); letter-spacing: var(--track-caps); }
+.sea-embed-bar strong { flex: none; color: var(--text); font: var(--fw-strong) var(--fs-sm) / 1.2 var(--font-mono); letter-spacing: 0.03em; text-transform: uppercase; }
+.sea-embed-by { min-width: 0; overflow: hidden; color: var(--text-3); text-overflow: ellipsis; white-space: nowrap; }
+.sea-embed { position: relative; flex: 1 1 0; min-height: 0; background: var(--overlay); }
+.sea-embed > .ui-state { height: 100%; }
+.sea-embed-frame { position: absolute; inset: 0; display: block; width: 100%; height: 100%; border: 0; background: var(--overlay); }
+.sea-embed-cover { position: absolute; inset: 0; display: grid; place-items: center; background: var(--overlay); }
+.sea-embed-cover > .ui-state { height: 100%; }
+
+.sea-consent { position: absolute; top: 50%; left: 50%; display: flex; flex-direction: column; gap: var(--sp-4); width: min(calc(560 * var(--u)), calc(100% - 2 * var(--pad))); max-height: calc(100% - 2 * var(--pad)); padding: var(--sp-6); overflow: auto; border: 1px solid var(--line); border-left: calc(3 * var(--u)) solid var(--info); border-radius: var(--radius); background: var(--panel); color: var(--text-2); font-size: var(--fs-sm); line-height: 1.5; transform: translate(-50%, -50%); }
+.sea-consent header { display: flex; align-items: center; gap: var(--sp-3); color: var(--text); }
+.sea-consent header .ui-icon { color: var(--info); }
+.sea-consent header strong { font: var(--fw-strong) var(--fs-md) / 1.3 var(--font-ui); }
+.sea-consent p { margin: 0; }
+.sea-consent-region { font: var(--fs-xs) / 1.3 var(--font-mono); letter-spacing: 0.04em; text-transform: uppercase; }
+.sea-consent-region b { color: var(--text); font-weight: var(--fw-strong); }
+.sea-consent-why, .sea-consent-foot { color: var(--text-3); }
+.sea-consent-actions { display: flex; flex-wrap: wrap; gap: var(--gap-sm); padding-top: var(--sp-2); }
+
+/* ── Hinweise auf der eigenen Karte ───────────────────────────────────── */
+.sea-hud { position: absolute; top: calc(48 * var(--u)); left: 50%; display: flex; flex-direction: column; align-items: center; gap: var(--sp-3); width: max-content; max-width: min(calc(560 * var(--u)), calc(100% - 96 * var(--u))); transform: translateX(-50%); pointer-events: none; }
+.sea-hud > * { pointer-events: auto; }
+.sea-hud-banner { display: flex; align-items: flex-start; gap: var(--sp-4); padding: var(--sp-3) var(--sp-4) var(--sp-3) var(--pad); border-left-width: calc(3 * var(--u)); }
+.sea-hud-banner > .ui-icon { margin-top: calc(2 * var(--u)); }
+.sea-hud-banner.is-warn { border-color: var(--warn); } .sea-hud-banner.is-warn > .ui-icon { color: var(--warn); }
+.sea-hud-banner.is-critical { border-color: var(--critical); } .sea-hud-banner.is-critical > .ui-icon { color: var(--critical); }
+.sea-hud-banner.is-info { border-color: var(--info); } .sea-hud-banner.is-info > .ui-icon { color: var(--info); }
+.sea-hud-text { display: flex; flex-direction: column; gap: calc(2 * var(--u)); min-width: 0; }
+.sea-hud-text strong { color: var(--text); font: var(--fw-strong) var(--fs-xs) / 1.3 var(--font-mono); letter-spacing: var(--track-caps); text-transform: uppercase; }
+.sea-hud-text > span { color: var(--text-2); font-size: var(--fs-sm); line-height: 1.35; }
+.sea-hud-actions { display: flex; flex-wrap: wrap; gap: var(--gap-sm); padding-top: var(--sp-2); }
+
+/* ── Vessel Inspector ─────────────────────────────────────────────────── */
+.sea-profile { padding: var(--sp-2) var(--sp-3) var(--sp-3) var(--sp-2); }
+.sea-profile-cap { display: flex; justify-content: space-between; margin: 0; padding: var(--sp-2) var(--sp-3) 0 var(--sp-4); color: var(--text-2); font: var(--fs-2xs) / 1.3 var(--font-mono); letter-spacing: 0.05em; text-transform: uppercase; }
+.sea-profile-cap span { color: var(--text-3); text-transform: none; letter-spacing: 0; }
+.sea-profile .ui-chart { margin: 0; }

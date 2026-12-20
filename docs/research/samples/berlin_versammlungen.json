@@ -1,0 +1,45 @@
+{
+ "messages": {
+  "messages": [
+   "Ende des Berichts"
+  ],
+  "success": true
+ },
+ "results": {
+  "count": 1228,
+  "items_per_page": 99999
+ },
+ "index": [
+  {
+   "id": 2,
+   "datum": "17.12.2026",
+   "von": "09:00",
+   "bis": "10:00",
+   "thema": "Aufklärung rechter Straftaten und rechter Strukturen in den Sicherheitsbehörden",
+   "plz": "12101",
+   "strasse_nr": "Tempelhofer Damm 12",
+   "aufzugsstrecke": ""
+  },
+  {
+   "id": 5,
+   "datum": "17.12.2026",
+   "von": "09:00",
+   "bis": "10:00",
+   "thema": "Aufklärung rechter Straftaten und rechter Strukturen in den Sicherheitsbehörden",
+   "plz": "12101",
+   "strasse_nr": "Tempelhofer Damm 12",
+   "aufzugsstrecke": ""
+  },
+  {
+   "id": 8,
+   "datum": "17.12.2026",
+   "von": "10:30",
+   "bis": "13:00",
+   "thema": "Die Verfolgung von FALUN DAFA / FALUN-GONG Praktizierenden in China beenden, Gerechtigkeit und  Wiedergutmachung für alle von der KP Verfolgte (vom 01.01. bis 31.12.2026 - jeweils Mo., Di., Mi., Do., Fr., Sa., So.)",
+   "plz": "10179",
+   "strasse_nr": "Jannowitzbrücke",
+   "aufzugsstrecke": ""
+  }
+ ],
+ "item": []
+}

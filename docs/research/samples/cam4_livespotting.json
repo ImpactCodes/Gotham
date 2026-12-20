@@ -1,0 +1,3006 @@
+{
+ "fetchedAt": "2026-12-19, 19:10–19:25 MEZ",
+ "note": "Je Kennung von livespotting.tv/deutschland: öffentliche Livesource-Schnittstelle des livespotting-Players (player.livespotting.com/v2/livesource/<id>) und kurze Strom-Prüfung (Master-Playlist, kleinste Variante, erste 64 KB eines Segments: Spurtypen). Keine Tokens; die Sitzungsparameter der Varianten vergibt der Server.",
+ "probes": [
+  {
+   "page": "bad-harzburg/y9d76k31",
+   "api": 200,
+   "id": "y9d76k31",
+   "name": "Live im Harz von der BaumSchwebeBahn in Bad Harzburg",
+   "city": "Bad Harzburg",
+   "lat": 51.870676971314765,
+   "lon": 10.5701023,
+   "customer": "Kur-, Tourismus- und Wirtschaftsbetriebe der Stadt Bad Harzburg GmbH",
+   "source": "https://cdn.livespotting.com/vpu/gu43zuoj/y9d76k31.m3u8",
+   "resolutions": [
+    "3840x2160",
+    "640x360",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "bad-brueckenau/LS_2eb4c",
+   "api": 200,
+   "id": "3d2d2tcm",
+   "name": "Webcam live aus dem Bayerischen Staatsbad Bad Brückenau",
+   "city": "Bad Brückenau",
+   "lat": 50.30347,
+   "lon": 9.7475,
+   "customer": "Bayerisches Staatsbad Bad Brückenau",
+   "source": "https://cdn.livespotting.com/vpu/to4d3rza/3d2d2tcm.m3u8",
+   "resolutions": [
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "bad-hindelang-oberjoch/LS_56d19",
+   "api": 200,
+   "id": "edlyww6d",
+   "name": "Webcam aus den Allgäuer Alpen in Bad Hindelang Oberjoch",
+   "city": "Bad Hindelang Oberjoch",
+   "lat": 47.514528,
+   "lon": 10.411167,
+   "customer": "Bergbahnen Hindelang-Oberjoch ",
+   "source": "https://cdn.livespotting.com/vpu/d6se1ryf/edlyww6d.m3u8",
+   "resolutions": [],
+   "stream": "Master 502"
+  },
+  {
+   "page": "bad-wildbad/wk5ju0m2",
+   "api": 200,
+   "id": "wk5ju0m2",
+   "name": "Webcam mit Livestream aus Bad Wildbad vom Sommerberg",
+   "city": "Bad Wildbad",
+   "lat": 48.746172357848785,
+   "lon": 8.534592690234582,
+   "customer": "Stadt Bad Wildbad",
+   "source": "https://cdn.livespotting.com/vpu/qzlr74we/wk5ju0m2.m3u8",
+   "resolutions": [
+    "1920x1080",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "bad-wildbad/zykw5kx5",
+   "api": 200,
+   "id": "zykw5kx5",
+   "name": "Webcam mit Livestream vom Kurplatz in Bad Wildbad",
+   "city": "Bad Wildbad",
+   "lat": 48.74987277131782,
+   "lon": 8.550273622560647,
+   "customer": "Stadt Bad Wildbad",
+   "source": "https://cdn.livespotting.com/vpu/qzlr74we/zykw5kx5.m3u8",
+   "resolutions": [
+    "1920x1080",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "bad-wildbad-im-schwarzwald/e3vtevl8",
+   "api": 200,
+   "id": "e3vtevl8",
+   "name": "Livestream vom Camping Kleinenzhof – Natur, Erholung und Komfort im Schwarzwald",
+   "city": "Bad Wildbad im Schwarzwald",
+   "lat": 48.737670607882215,
+   "lon": 8.57615987,
+   "customer": "Camping Kleinenzhof",
+   "source": "https://cdn.livespotting.com/vpu/qzlr74we/e3vtevl8.m3u8",
+   "resolutions": [
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "bad-zwischenahn/LS_ae7fb",
+   "api": 200,
+   "id": "i4gpp4ev",
+   "name": "Live-Stream aus dem Kurpark am Zwischenahner Meer",
+   "city": "Bad Zwischenahn",
+   "lat": 53.18372,
+   "lon": 8.01261,
+   "customer": "Bad Zwischenahner Touristik GmbH",
+   "source": "https://cdn.livespotting.com/vpu/kuih506k/i4gpp4ev.m3u8",
+   "resolutions": [
+    "1920x1080",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "barssel/p5cpq5le",
+   "api": 200,
+   "id": "p5cpq5le",
+   "name": "Live in Barßel am Sportboothafen an der Soeste",
+   "city": "Barßel",
+   "lat": 53.167911,
+   "lon": 7.73441,
+   "customer": "Gemeinde Barßel",
+   "source": "https://cdn.livespotting.com/vpu/9hznyh2w/p5cpq5le.m3u8",
+   "resolutions": [
+    "2560x1440",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "barth/wvzw07rb",
+   "api": 200,
+   "id": "wvzw07rb",
+   "name": "Webcam im Hafen von Barth mit Bodden und Ostsee",
+   "city": "Barth",
+   "lat": 54.371236,
+   "lon": 12.728734,
+   "customer": "Stadt Barth",
+   "source": "https://cdn.livespotting.com/vpu/tchyk5bd/wvzw07rb.m3u8",
+   "resolutions": [
+    "2560x1440",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "beelitz/t6jvxnwb",
+   "api": 200,
+   "id": "t6jvxnwb",
+   "name": "Webcam vom Wasserturm der Spargelstadt Beelitz",
+   "city": "Beelitz",
+   "lat": 52.23995224590705,
+   "lon": 12.964923052170846,
+   "customer": "Spargelstadt Beelitz",
+   "source": "https://cdn.livespotting.com/vpu/dslnpdtz/t6jvxnwb.m3u8",
+   "resolutions": [
+    "1920x1080",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "bensersiel/su7qjwzh",
+   "api": 200,
+   "id": "su7qjwzh",
+   "name": "BENSERSIEL WEBCAM - Hafen | Strand | Camping | Nordsee",
+   "city": "Bensersiel",
+   "lat": 53.67684828426981,
+   "lon": 7.570460221600571,
+   "customer": "Esens-Bensersiel Tourismus GmbH",
+   "source": "https://cdn.livespotting.com/vpu/cn5r0yhi/su7qjwzh.m3u8",
+   "resolutions": [
+    "2560x1440",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "berlin/w6wqy7il",
+   "api": 200,
+   "id": "w6wqy7il",
+   "name": "KPM Hotel & Residences Dachterrasse mit Blick über Berlin",
+   "city": "Berlin",
+   "lat": 52.515631886799525,
+   "lon": 13.332324587754675,
+   "customer": "KPM Hotel & Residences GmbH",
+   "source": "https://cdn.livespotting.com/vpu/h8ga2o1s/w6wqy7il.m3u8",
+   "resolutions": [],
+   "ended": false,
+   "stream": "keine Segmente"
+  },
+  {
+   "page": "berlin/cc225eef",
+   "api": 200,
+   "id": "cc225eef",
+   "name": "Webcam am Müggelsee mit Surf-und Segelschule",
+   "city": "Berlin",
+   "lat": 52.44315062674711,
+   "lon": 13.67653438,
+   "customer": "Surf-und Segelschule Müggelsee",
+   "source": "https://cdn.livespotting.com/vpu/k4s2mr06/cc225eef.m3u8",
+   "resolutions": [
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "berlin/55kq0hij",
+   "api": 200,
+   "id": "55kq0hij",
+   "name": "Webcam live aus den Gärten der Welt in Berlin",
+   "city": "Berlin",
+   "lat": 52.53743241835216,
+   "lon": 13.572679228300192,
+   "customer": "Grün Berlin GmbH ",
+   "source": "https://cdn.livespotting.com/vpu/uyp4cqdf/55kq0hij.m3u8",
+   "resolutions": [
+    "2560x1440",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "berlin/nkw9elfh",
+   "api": 200,
+   "id": "nkw9elfh",
+   "name": "Webcam am Park Inn by Radisson Berlin Alexanderplatz",
+   "city": "Berlin",
+   "lat": 52.52307387246681,
+   "lon": 13.412868248915279,
+   "customer": "Park Inn by Radisson Berlin Alexanderplatz",
+   "source": "https://cdn.livespotting.com/vpu/ehlpzb4g/nkw9elfh.m3u8",
+   "resolutions": [
+    "2560x1440",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "bonn/LS_31d7b",
+   "api": 200,
+   "id": "77cg6wgw",
+   "name": "Webcam in Bonn-Beuel an der Kennedybrücke am Rhein",
+   "city": "Bonn",
+   "lat": 50.7395789,
+   "lon": 7.1112938,
+   "customer": "Uwe Brodesser",
+   "source": "https://cdn.livespotting.com/vpu/t811tdat/77cg6wgw.m3u8",
+   "resolutions": [
+    "1920x1080",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "borkum/LS_cb2dd",
+   "api": 200,
+   "id": "2u3imco2",
+   "name": "Live von der höchsten Webcam mit Blick über Borkum",
+   "city": "Borkum",
+   "lat": 53.58876,
+   "lon": 6.662137,
+   "customer": "Nordseeheilbad Borkum GmbH",
+   "source": "https://cdn.livespotting.com/vpu/yoobmx27/2u3imco2.m3u8",
+   "resolutions": [
+    "1920x1080"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "borkum/1257o3y4",
+   "api": 200,
+   "id": "1257o3y4",
+   "name": "Live vom Strand und der Seehundbank von Borkum",
+   "city": "Borkum",
+   "lat": 53.590493,
+   "lon": 6.659153,
+   "customer": " CVJM - Gästehaus Victoria GmbH",
+   "source": "https://cdn.livespotting.com/vpu/jieh1q7f/1257o3y4.m3u8",
+   "resolutions": [
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "borkum/yh6bdfty",
+   "api": 200,
+   "id": "yh6bdfty",
+   "name": "Kiteboarding World Cup Borkum",
+   "city": "Borkum",
+   "lat": 53.58059585847223,
+   "lon": 6.662115259609293,
+   "customer": "Nordseeheilbad Borkum GmbH",
+   "source": "https://cdn.livespotting.com/vpu/yoobmx27/yh6bdfty.m3u8",
+   "resolutions": [
+    "2560x1440",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "britz-chorin-oderberg/u3ggcjfc",
+   "api": 200,
+   "id": "u3ggcjfc",
+   "name": "Schiffshebewerke Niederfinow – Blick auf altes und neues Hebewerk – HD Live Webcam",
+   "city": "Niederfinow",
+   "lat": 52.849936468645645,
+   "lon": 13.942230560381159,
+   "customer": "Schiffshebewerk-Niederfinow",
+   "source": "https://cdn.livespotting.com/vpu/ngz2njfz/u3ggcjfc.m3u8",
+   "resolutions": [
+    "1920x1080",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "braunsbedra/c2qumtqb",
+   "api": 200,
+   "id": "c2qumtqb",
+   "name": "Live von der Marina Braunsbedra",
+   "city": "Braunsbedra",
+   "lat": 51.297823,
+   "lon": 11.8677189,
+   "customer": "ARS Betriebsservice GmbH",
+   "source": "https://cdn.livespotting.com/vpu/mf9kvse7/c2qumtqb.m3u8",
+   "resolutions": [
+    "1920x1080"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "brunsbuettel/LS_0aae8",
+   "api": 200,
+   "id": "proylddb",
+   "name": "Webcam am Nord-Ostsee Kanal an der Schleuse Brunsbüttel",
+   "city": "Brunsbüttel",
+   "lat": 53.892906333732,
+   "lon": 9.145131111145,
+   "customer": "UCA United Canal Agency GmbH",
+   "source": "https://cdn.livespotting.com/vpu/sttko2er/proylddb.m3u8",
+   "resolutions": [
+    "1920x1080",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "brunsbuettel/c790nxoz",
+   "api": 200,
+   "id": "c790nxoz",
+   "name": "Live-Stream: NOK in Brunsbüttel, mit Nordsee und Elbe",
+   "city": "Brunsbüttel",
+   "lat": 53.896302625856386,
+   "lon": 9.14463594,
+   "customer": "Sartori & Berger GmbH & Co. KG",
+   "source": "https://cdn.livespotting.com/vpu/cbqm5fw1/c790nxoz.m3u8",
+   "resolutions": [
+    "2560x1440",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "buesum/LS_9a44c",
+   "api": 200,
+   "id": "bc49630p",
+   "name": "Webcam in Büsum an der Familienlagune Perlebucht",
+   "city": "Büsum",
+   "lat": 54.138177457305,
+   "lon": 8.8388228416443,
+   "customer": "Tourismus Marketing Service Büsum GmbH",
+   "source": "https://cdn.livespotting.com/vpu/tw0xvqm0/bc49630p.m3u8",
+   "resolutions": [
+    "2560x1440",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "buesum/LS_e0b60",
+   "api": 200,
+   "id": "8wxtwuru",
+   "name": "Live am Hauptstrand in Büsum an der Nordseeküste",
+   "city": "Büsum",
+   "lat": 54.127884489855,
+   "lon": 8.8567265868187,
+   "customer": "Tourismus Marketing Service Büsum GmbH",
+   "source": "https://cdn.livespotting.com/vpu/tw0xvqm0/8wxtwuru.m3u8",
+   "resolutions": [
+    "2560x1440",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "buesum/LS_94c46",
+   "api": 200,
+   "id": "b2gdia30",
+   "name": "Webcam am tideabhängigen Museumshafen in Büsum",
+   "city": "Büsum",
+   "lat": 54.128071228898,
+   "lon": 8.857142329216,
+   "customer": "Tourismus Marketing Service Büsum GmbH",
+   "source": "https://cdn.livespotting.com/vpu/tw0xvqm0/b2gdia30.m3u8",
+   "resolutions": [
+    "1920x1080",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "buesumer-deichhausen/aetm7sg6",
+   "api": 200,
+   "id": "aetm7sg6",
+   "name": "Live am Wattenmeer der Nordsee an der Meldorfer Bucht",
+   "city": "Büsumer Deichhausen",
+   "lat": 54.133776,
+   "lon": 8.892367,
+   "customer": "Gemeinde Büsumer Deichhausen",
+   "source": "https://cdn.livespotting.com/vpu/9dvhd3wf/aetm7sg6.m3u8",
+   "resolutions": [
+    "2560x1440"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "carolinensiel-harlesiel/b96keym9",
+   "api": 200,
+   "id": "b96keym9",
+   "name": "Webcam am Strand und dem Wohnmobilstellplatz in Harlesiel",
+   "city": "Carolinensiel-Harlesiel",
+   "lat": 53.70928531759583,
+   "lon": 7.808849373514661,
+   "customer": "Nordseebad Carolinensiel-Harlesiel GmbH",
+   "source": "https://cdn.livespotting.com/vpu/4br14zyk/b96keym9.m3u8",
+   "resolutions": [
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "carolinensiel-harlesiel/g25n89pk",
+   "api": 200,
+   "id": "g25n89pk",
+   "name": "Webcam am Museumshafen in Carolinensiel",
+   "city": "Carolinensiel-Harlesiel",
+   "lat": 53.69149,
+   "lon": 7.80277,
+   "customer": "Nordseebad Carolinensiel-Harlesiel GmbH",
+   "source": "https://cdn.livespotting.com/vpu/4br14zyk/g25n89pk.m3u8",
+   "resolutions": [
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "cuxhaven/q1do63in",
+   "api": 200,
+   "id": "q1do63in",
+   "name": "Live-Stream Webcam an der Rettungsstation Cuxhaven-Duhnen",
+   "city": "Cuxhaven",
+   "lat": 53.884891849819105,
+   "lon": 8.635656004579541,
+   "customer": "Nordseeheilbad Cuxhaven GmbH",
+   "source": "https://cdn.livespotting.com/vpu/bzxb4ugr/q1do63in.m3u8",
+   "resolutions": [
+    "1920x1080",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "cuxhaven/3pbakjix",
+   "api": 200,
+   "id": "3pbakjix",
+   "name": "Live-Stream Webcam in Cuxhaven-Altenbruch - Beeindruckendes Elb-Panorama live erleben",
+   "city": "Cuxhaven",
+   "lat": 53.83380259582922,
+   "lon": 8.781650927295749,
+   "customer": " Nordseeheilbad Cuxhaven GmbH",
+   "source": "https://cdn.livespotting.com/vpu/bzxb4ugr/3pbakjix.m3u8",
+   "resolutions": [
+    "1920x1080",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "cuxhaven/8nt7eblv",
+   "api": 200,
+   "id": "8nt7eblv",
+   "name": "Live-Stream Webcam in Cuxhaven-Sahlenburg Nordseeküste",
+   "city": "Cuxhaven",
+   "lat": 53.863218687301924,
+   "lon": 8.596177796224126,
+   "customer": "Nordseeheilbad Cuxhaven GmbH",
+   "source": "https://cdn.livespotting.com/vpu/bzxb4ugr/8nt7eblv.m3u8",
+   "resolutions": [
+    "1920x1080",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "cuxhaven/gyya3sso",
+   "api": 200,
+   "id": "gyya3sso",
+   "name": "Live-Webcam Cuxhaven-Duhnen: Direkter Nordsee- und Strandblick aus dem Haus Hanseatic",
+   "city": "Cuxhaven",
+   "lat": 53.886114993008334,
+   "lon": 8.64323133263793,
+   "customer": "Haus Hanseatic",
+   "source": "https://cdn.livespotting.com/vpu/e4fffsqn/gyya3sso.m3u8",
+   "resolutions": [
+    "1920x1080"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "cuxhaven/skmyljf6",
+   "api": 200,
+   "id": "skmyljf6",
+   "name": "Webcam Cuxhaven-Duhnen: Haus Hanseatic – Direkter Nordsee & Wattenmeer Blick",
+   "city": "Cuxhaven",
+   "lat": 53.8858174786086,
+   "lon": 8.643037331375298,
+   "customer": "Haus Hanseatic",
+   "source": "https://cdn.livespotting.com/vpu/e4fffsqn/skmyljf6.m3u8",
+   "resolutions": [
+    "1920x1080"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "cuxhaven/e7355a67-d5f3-4dfa-b6b4-87a045597ca9",
+   "api": 404
+  },
+  {
+   "page": "cuxhaven/p3euk102",
+   "api": 200,
+   "id": "p3euk102",
+   "name": "HD Live Webcam Cuxhaven Döse – Blick auf die Kugelbake an der Elbmündung",
+   "city": "Cuxhaven",
+   "lat": 53.887474013157664,
+   "lon": 8.67514981828793,
+   "customer": "Nordseeheilbad Cuxhaven GmbH",
+   "source": "https://cdn.livespotting.com/vpu/bzxb4ugr/p3euk102.m3u8",
+   "resolutions": [
+    "1920x1080",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "damme/cntsj9tm",
+   "api": 200,
+   "id": "cntsj9tm",
+   "name": "HD Live Webcam am Dümmer See in Damme",
+   "city": "Damme",
+   "lat": 52.52952804515254,
+   "lon": 8.310651315362943,
+   "customer": "Aal- & Forellenräucherei Hoffmann GmbH",
+   "source": "https://cdn.livespotting.com/vpu/gik0bdcm/cntsj9tm.m3u8",
+   "resolutions": [
+    "1920x1080",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "damp/295frhgb",
+   "api": 200,
+   "id": "295frhgb",
+   "name": "Webcam am Campingplatz auf der Halbinsel Schwansen",
+   "city": "Damp",
+   "lat": 54.57759722497992,
+   "lon": 10.01645262,
+   "customer": "Wohnmobilpark-Damp",
+   "source": "https://cdn.livespotting.com/vpu/jkp3kgz3/295frhgb.m3u8",
+   "resolutions": [
+    "2304x1296"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "damp/3t7235vt",
+   "api": 200,
+   "id": "3t7235vt",
+   "name": "Livestream der Webcam am Hauptstrand im Ostsee-Resort-Damp",
+   "city": "Damp",
+   "lat": 54.58612404375645,
+   "lon": 10.025294348822793,
+   "customer": "Kurbetriebe Damp GmbH",
+   "source": "https://cdn.livespotting.com/vpu/860k6f9b/3t7235vt.m3u8",
+   "resolutions": [
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "dohna/1taewvfv",
+   "api": 200,
+   "id": "1taewvfv",
+   "name": "Pirna Livestream ",
+   "city": "Dohna",
+   "lat": 50.938407746479974,
+   "lon": 13.874063382768266,
+   "customer": "Pirna Wetter",
+   "source": "https://cdn.livespotting.com/vpu/6jm0o5vv/1taewvfv.m3u8",
+   "resolutions": [
+    "2560x1440",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "damp/yofb8u0q",
+   "api": 200,
+   "id": "yofb8u0q",
+   "name": "Webcam Südstrand von Damp beim Hafenmeister",
+   "city": "Damp",
+   "lat": 54.58191736492274,
+   "lon": 10.025861833510309,
+   "customer": "Kurbetriebe Damp GmbH",
+   "source": "https://cdn.livespotting.com/vpu/860k6f9b/yofb8u0q.m3u8",
+   "resolutions": [
+    "1920x1080"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "donaueschingen/wqlm4q95",
+   "api": 200,
+   "id": "wqlm4q95",
+   "name": "Webcam Donaueschingen – Live aus der Donauquellstadt",
+   "city": "Donaueschingen",
+   "lat": 47.952166420856784,
+   "lon": 8.497675761677367,
+   "customer": "Touristinformation Donaueschingen",
+   "source": "https://cdn.livespotting.com/vpu/kis8j7hy/wqlm4q95.m3u8",
+   "resolutions": [
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "duesseldorf/4xbp4z1f",
+   "api": 200,
+   "id": "4xbp4z1f",
+   "name": "Blick auf den Marktplatz",
+   "city": "Düsseldorf",
+   "lat": 51.22583897688931,
+   "lon": 6.771952677778017,
+   "customer": "Landeshauptstadt Düsseldorf",
+   "source": "https://cdn.livespotting.com/vpu/a6mam24n/4xbp4z1f.m3u8",
+   "resolutions": [
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "duesseldorf/hvasmdro",
+   "api": 200,
+   "id": "hvasmdro",
+   "name": "Blick über das Rheinufer und in Richtung Oberkassel",
+   "city": "Düsseldorf",
+   "lat": 51.225923788703824,
+   "lon": 6.770385799568558,
+   "customer": "Landeshauptstadt Düsseldorf",
+   "source": "https://cdn.livespotting.com/vpu/a6mam24n/hvasmdro.m3u8",
+   "resolutions": [
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "duesseldorf/fxmwsxp6",
+   "api": 200,
+   "id": "fxmwsxp6",
+   "name": "Blick auf den Burgplatz",
+   "city": "Düsseldorf",
+   "lat": 51.22730019888597,
+   "lon": 6.771014076515394,
+   "customer": "Landeshauptstadt Düsseldorf",
+   "source": "https://cdn.livespotting.com/vpu/a6mam24n/fxmwsxp6.m3u8",
+   "resolutions": [
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "eckernfoerde/LS_4a447",
+   "api": 200,
+   "id": "remzxs6s",
+   "name": "Webcam am Sandstrand in Eckernförde an der Ostsee",
+   "city": "Eckernförde",
+   "lat": 54.4736219006,
+   "lon": 9.8390427231789,
+   "customer": "Eckernförde Touristik & Marketing GmbH",
+   "source": "https://cdn.livespotting.com/vpu/fbwo6fqy/remzxs6s.m3u8",
+   "resolutions": [
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "eriskirch/6hqi120m",
+   "api": 200,
+   "id": "6hqi120m",
+   "name": "Webcam in Eriskirch am Bodensee",
+   "city": "Eriskirch",
+   "lat": 47.6308282281973,
+   "lon": 9.520760466203429,
+   "customer": "Gemeinde Eriskirch",
+   "source": "https://cdn.livespotting.com/vpu/gzj536t0/6hqi120m.m3u8",
+   "resolutions": [],
+   "ended": false,
+   "stream": "keine Segmente"
+  },
+  {
+   "page": "essen/9valb31i",
+   "api": 200,
+   "id": "9valb31i",
+   "name": "Dahua mit Wiper",
+   "city": "Melle",
+   "lat": 52.281828472511634,
+   "lon": 8.340090130457131,
+   "customer": "livespotting GmbH",
+   "source": "https://cdn.livespotting.com/vpu/7o4fg5g5/9valb31i.m3u8",
+   "resolutions": [],
+   "ended": false,
+   "stream": "keine Segmente"
+  },
+  {
+   "page": "friedrichskoog/LS_c4044",
+   "api": 200,
+   "id": "1u6y1f0z",
+   "name": "Webcam vom UNESCO-Welterbe Wattenmeer in Friedrichskoog",
+   "city": "Friedrichskoog",
+   "lat": 54.030067,
+   "lon": 8.838595,
+   "customer": "Amt Marne-Nordsee",
+   "source": "https://cdn.livespotting.com/vpu/qie3q9fo/1u6y1f0z.m3u8",
+   "resolutions": [
+    "1920x1080",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "gaienhofen/85gh35ta",
+   "api": 200,
+   "id": "85gh35ta",
+   "name": "Webcam über dem Bodensee mit Alpenpanorama und Seeblick",
+   "city": "Gaienhofen",
+   "lat": 47.696113,
+   "lon": 8.994269,
+   "customer": "Gasthaus Hirschen",
+   "source": "https://cdn.livespotting.com/vpu/lckeszmq/85gh35ta.m3u8",
+   "resolutions": [
+    "2560x1440",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "eckernfoerde/fswmzjk5",
+   "api": 200,
+   "id": "fswmzjk5",
+   "name": "Projekt Seegraswiese",
+   "city": "Eckernförde",
+   "lat": 54.470700637904656,
+   "lon": 9.837423028984265,
+   "customer": "Umwelt Technik Soziales e.V.",
+   "source": "https://cdn.livespotting.com/vpu/qh9djbhj/fswmzjk5.m3u8",
+   "resolutions": [
+    "1920x1080"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "graal-mueritz/3ek1mj46",
+   "api": 200,
+   "id": "3ek1mj46",
+   "name": "Live am Sandstrand mit Seebrücke von Graal-Müritz",
+   "city": "Graal-Müritz",
+   "lat": 54.258857,
+   "lon": 12.241048,
+   "customer": "Tourismus- und Kur GmbH Graal-Müritz",
+   "source": "https://cdn.livespotting.com/vpu/vbo8wthh/3ek1mj46.m3u8",
+   "resolutions": [
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "greetsiel/LS_78664",
+   "api": 200,
+   "id": "v4z1vtoe",
+   "name": "Hafen Greetsiel",
+   "city": "Greetsiel",
+   "lat": 53.501838,
+   "lon": 7.097886,
+   "customer": "Touristik GmbH Krummhörn - Greetsiel",
+   "source": "https://cdn.livespotting.com/vpu/cfibaxwe/v4z1vtoe.m3u8",
+   "resolutions": [
+    "1920x1080",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "hahnenklee-bockswiese/irs610ys",
+   "api": 200,
+   "id": "irs610ys",
+   "name": "Live aus dem Feriendorf Hahnenklee-Bockswiese im Harz",
+   "city": "Hahnenklee Bockswiese",
+   "lat": 51.85179136947249,
+   "lon": 10.333775013439293,
+   "customer": "Hahnenklee Tourismus GmbH",
+   "source": "https://cdn.livespotting.com/vpu/xbcm1uem/irs610ys.m3u8",
+   "resolutions": [],
+   "ended": false,
+   "stream": "keine Segmente"
+  },
+  {
+   "page": "hamburg/LS_20a29",
+   "api": 200,
+   "id": "8o4b2fw4",
+   "name": "Webcam am Cruise Center in Altona im Hamburger Hafen",
+   "city": "Hamburg",
+   "lat": 53.5447416,
+   "lon": 9.9499927,
+   "customer": "B&L Real Estate GmbH",
+   "source": "https://cdn.livespotting.com/vpu/snvfy5ws/8o4b2fw4.m3u8",
+   "resolutions": [
+    "1920x1080",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "hamburg/LS_b5586",
+   "api": 200,
+   "id": "l2mucuq9",
+   "name": "Webcam Hamburg – Live-Blick vom Michel aus der Hansestadt",
+   "city": "Hamburg",
+   "lat": 53.549081,
+   "lon": 9.978166,
+   "customer": "St. Michaelis Turm GmbH",
+   "source": "https://cdn.livespotting.com/vpu/8p96b3b9/l2mucuq9.m3u8",
+   "resolutions": [
+    "3840x2160",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "hamburg/LS_83e46",
+   "api": 200,
+   "id": "z44s8a8m",
+   "name": "Live von den Landungsbrücken bei Blöckbräu an der Elbe",
+   "city": "Hamburg",
+   "lat": 53.5455778,
+   "lon": 9.9678563,
+   "customer": "BLOCKBRÄU GmbH",
+   "source": "https://cdn.livespotting.com/vpu/46whfv4n/z44s8a8m.m3u8",
+   "resolutions": [],
+   "ended": false,
+   "stream": "keine Segmente"
+  },
+  {
+   "page": "hamburg/LS_b05cb",
+   "api": 200,
+   "id": "0rv6h4hx",
+   "name": "Live aus der Hansestadt Hamburg am Kontorhausviertel",
+   "city": "Hamburg",
+   "lat": 53.5485471,
+   "lon": 10.001453,
+   "customer": "Union Investment Real Estate GmbH",
+   "source": "https://cdn.livespotting.com/vpu/ae9twnah/0rv6h4hx.m3u8",
+   "resolutions": [
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "heiligenhafen/ihl42lia",
+   "api": 200,
+   "id": "ihl42lia",
+   "name": "Webcam mit Strand und Seebrücke in Heiligenhafen",
+   "city": "Heiligenhafen",
+   "lat": 54.380169106487216,
+   "lon": 10.978213588836613,
+   "customer": "Tourismus-Service Heiligenhafen",
+   "source": "https://cdn.livespotting.com/vpu/t3dylco6/ihl42lia.m3u8",
+   "resolutions": [
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "heiligenhafen/nm41s7ks",
+   "api": 200,
+   "id": "nm41s7ks",
+   "name": "HD Live Webcam im Kommunalhafen Heiligenhafen",
+   "city": "Heiligenhafen",
+   "lat": 54.37381440756101,
+   "lon": 10.98246594,
+   "customer": "Tourismus-Service Heiligenhafen",
+   "source": "https://cdn.livespotting.com/vpu/t3dylco6/nm41s7ks.m3u8",
+   "resolutions": [
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "helgoland/LS_c2586",
+   "api": 200,
+   "id": "dlwkigk3",
+   "name": "Live-Streaming von Helgoland mit Düne und Hafen",
+   "city": "Helgoland",
+   "lat": 54.181179,
+   "lon": 7.886924,
+   "customer": "Helgoland Tourismus-Service",
+   "source": "https://cdn.livespotting.com/vpu/3j4s8fqc/dlwkigk3.m3u8",
+   "resolutions": [
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "heringsdorf/cq62umwe",
+   "api": 200,
+   "id": "cq62umwe",
+   "name": " Webcam mit Blick auf die Seebrücke in Ahlbeck",
+   "city": "Heringsdorf",
+   "lat": 53.94219658836128,
+   "lon": 14.190249474726203,
+   "customer": "UsedomTravel GbR",
+   "source": "https://cdn.livespotting.com/vpu/c0i7v20r/cq62umwe.m3u8",
+   "resolutions": [
+    "1920x1080",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "hoechstadt-an-der-aisch/wlxmxs66",
+   "api": 200,
+   "id": "wlxmxs66",
+   "name": "HD Live Webcam Höchstadter Altstadt in Höchstadt an der Aisch",
+   "city": "Höchstadt",
+   "lat": 49.70309,
+   "lon": 10.80478,
+   "customer": "Storchennest-Hoechstadt",
+   "source": "https://cdn.livespotting.com/vpu/z83onwba/wlxmxs66.m3u8",
+   "resolutions": [
+    "2592x1520"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "hoernum/28eljrrx",
+   "api": 200,
+   "id": "28eljrrx",
+   "name": "Webcam am Weststrand in Hörnum auf Sylt",
+   "city": "Hörnum",
+   "lat": 54.7529359010815,
+   "lon": 8.2786923137715,
+   "customer": "Tourismus-Service Hörnum",
+   "source": "https://cdn.livespotting.com/vpu/bgh4pz4b/28eljrrx.m3u8",
+   "resolutions": [
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "juist/LS_1b5bd",
+   "api": 200,
+   "id": "kpl2gjeg",
+   "name": "Webcam auf der ostfriesischen Insel Juist in der Nordsee",
+   "city": "Juist",
+   "lat": 53.67843,
+   "lon": 6.99547,
+   "customer": "Inselgmeinde Juist",
+   "source": "https://cdn.livespotting.com/vpu/z5my1uz7/kpl2gjeg.m3u8",
+   "resolutions": [],
+   "ended": false,
+   "stream": "keine Segmente"
+  },
+  {
+   "page": "kampen/LS_8fbab",
+   "api": 200,
+   "id": "0w1w1gvh",
+   "name": "Live aus den Dünen von Kampen vom Quermarkenfeuer",
+   "city": "Kampen ",
+   "lat": 54.955315961245,
+   "lon": 8.3425498008728,
+   "customer": "Tourismus-Service Kampen",
+   "source": "https://cdn.livespotting.com/vpu/zyk6yn5g/0w1w1gvh.m3u8",
+   "resolutions": [
+    "1920x1080",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b",
+    "0xf"
+   ],
+   "audio": true,
+   "ended": false
+  },
+  {
+   "page": "kiel/LS_6862f",
+   "api": 200,
+   "id": "f1q161no",
+   "name": "Webcam am Nord-Ostsee-Kanal NOK Schleuse Kieler Förde",
+   "city": "Kiel",
+   "lat": 54.365105920714,
+   "lon": 10.142612457275,
+   "customer": "UCA United Canal Agency GmbH",
+   "source": "https://cdn.livespotting.com/vpu/sttko2er/f1q161no.m3u8",
+   "resolutions": [
+    "1920x1080",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "kiel/vgiy5566",
+   "api": 200,
+   "id": "vgiy5566",
+   "name": "Webcam in der Kieler Förde am Leuchtturm Friedrichsort",
+   "city": "Kiel",
+   "lat": 54.39028021270898,
+   "lon": 10.187749999952477,
+   "customer": " Landeshauptstadt Kiel",
+   "source": "https://cdn.livespotting.com/vpu/vjy83fee/vgiy5566.m3u8",
+   "resolutions": [
+    "1920x1080",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "konstanz/w4jwsymf",
+   "api": 200,
+   "id": "w4jwsymf",
+   "name": "Webcam vom LAGO Shopping-Center in Konstanz am Bodensee",
+   "city": "Konstanz",
+   "lat": 47.65695912459276,
+   "lon": 9.176224263503542,
+   "customer": "LAGO Shopping-Center",
+   "source": "https://cdn.livespotting.com/vpu/aojo8rm0/w4jwsymf.m3u8",
+   "resolutions": [
+    "1920x1080",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "kroeslin/LS_eef9d",
+   "api": 200,
+   "id": "8mr08amr",
+   "name": "Webcam aus der Marina Kröslin im Baltic Sea Resort",
+   "city": "Kröslin",
+   "lat": 54.1215437,
+   "lon": 13.7526659,
+   "customer": "BALTIC SEA RESORT®",
+   "source": "https://cdn.livespotting.com/vpu/xv8t34tm/8mr08amr.m3u8",
+   "resolutions": [
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "krummhoern-campen/g5xbzsym",
+   "api": 200,
+   "id": "g5xbzsym",
+   "name": "Leuchtturm Campen",
+   "city": "Krummhörn-Campen",
+   "lat": 53.405602252930485,
+   "lon": 7.01569948703614,
+   "customer": "Touristik GmbH Krummhörn - Greetsiel",
+   "source": "https://cdn.livespotting.com/vpu/cfibaxwe/g5xbzsym.m3u8",
+   "resolutions": [
+    "1920x1080",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "hohenroda/7agrtv8l",
+   "api": 200,
+   "id": "7agrtv8l",
+   "name": "Hessen Hotelpark Hohenroda mitten in Deutschland",
+   "city": "Hohenroda",
+   "lat": 50.80929242451799,
+   "lon": 9.899493587396407,
+   "customer": "Hessen Hotelpark Hohenroda",
+   "source": "https://cdn.livespotting.com/vpu/nndrala1/7agrtv8l.m3u8",
+   "resolutions": [
+    "1280x720",
+    "1920x1080"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "kuehlungsborn/LS_e6934",
+   "api": 200,
+   "id": "519srew5",
+   "name": "Live über den Dächern von Kühlungsborn mit Strand und Ostsee",
+   "city": "Kühlungsborn",
+   "lat": 54.152704167017,
+   "lon": 11.74777507782,
+   "customer": "Tourismus, Freizeit & Kultur GmbH Kühlungsborn",
+   "source": "https://cdn.livespotting.com/vpu/brgr3u26/519srew5.m3u8",
+   "resolutions": [
+    "1920x1080",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "kuehlungsborn/at3nvjov",
+   "api": 200,
+   "id": "at3nvjov",
+   "name": "Webcam mit Strand und Ostsee im Bootshafen Kühlungsborn",
+   "city": "Kühlungsborn",
+   "lat": 54.150891,
+   "lon": 11.772433,
+   "customer": "Bootshafen Kühlungsborn",
+   "source": "https://cdn.livespotting.com/vpu/rqharwuk/at3nvjov.m3u8",
+   "resolutions": [
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "laboe/LS_b5dfb",
+   "api": 200,
+   "id": "hi7flxhe",
+   "name": "Die höchste Webcam der deutschen Ostseeküste in Laboe",
+   "city": "Laboe",
+   "lat": 54.408448,
+   "lon": 10.232447,
+   "customer": "Deutscher Marinebund e. V.",
+   "source": "https://cdn.livespotting.com/vpu/nthyfwxl/hi7flxhe.m3u8",
+   "resolutions": [
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "langeness/LS_aSE5v",
+   "api": 200,
+   "id": "jgoyttva",
+   "name": "Webcam von der Hallig Langeneß aus der Nordsee",
+   "city": "Langeneß",
+   "lat": 54.635211,
+   "lon": 8.545389,
+   "customer": "Hotel Ankers Hörn",
+   "source": "https://cdn.livespotting.com/vpu/d3m224xv/jgoyttva.m3u8",
+   "resolutions": [],
+   "ended": false,
+   "stream": "keine Segmente"
+  },
+  {
+   "page": "lembruch/35tw19tq",
+   "api": 200,
+   "id": "35tw19tq",
+   "name": "Webcam mit maritimen Charme am Dümmer See in Lembruch",
+   "city": "Lembruch",
+   "lat": 52.521814,
+   "lon": 8.361342,
+   "customer": "Dümmerhotel Strandlust Finke GmbH",
+   "source": "https://cdn.livespotting.com/vpu/roa1g3r5/35tw19tq.m3u8",
+   "resolutions": [
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "lindau/LS_66975",
+   "api": 404
+  },
+  {
+   "page": "letschin/v444kee7",
+   "api": 200,
+   "id": "v444kee7",
+   "name": "Webcam der Gemeinde Letschin im Oderbruch",
+   "city": "Letschin",
+   "lat": 52.64535253270286,
+   "lon": 14.36048822,
+   "customer": "Gemeinde Letschin",
+   "source": "https://cdn.livespotting.com/vpu/pdi51ojm/v444kee7.m3u8",
+   "resolutions": [
+    "2560x1440",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "lindau-bodensee/vqwdkk04",
+   "api": 200,
+   "id": "vqwdkk04",
+   "name": "Webcam Park-Camping Lindau",
+   "city": "Lindau (Bodensee)",
+   "lat": 47.53632628131108,
+   "lon": 9.728848164200745,
+   "customer": "Lindau Tourismus und Kongress GmbH",
+   "source": "https://cdn.livespotting.com/vpu/hmepsu74/vqwdkk04.m3u8",
+   "resolutions": [
+    "1920x1080",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "lossburg/0xjgsqyw",
+   "api": 200,
+   "id": "0xjgsqyw",
+   "name": "HD Live Webcam Loßburg – Blick vom Kinzighaus im Schwarzwald",
+   "city": "Loßburg",
+   "lat": 48.414679075433845,
+   "lon": 8.44963185360013,
+   "customer": "Gemeinde Loßburg",
+   "source": "https://cdn.livespotting.com/vpu/qzlr74we/0xjgsqyw.m3u8",
+   "resolutions": [
+    "2688x1520"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "ludwigsburg/9qp6s1tl",
+   "api": 200,
+   "id": "9qp6s1tl",
+   "name": "Webcam der Regionale Kliniken aus Ludwigsburg",
+   "city": "Ludwigsburg",
+   "lat": 48.88978014289927,
+   "lon": 9.20500747039351,
+   "customer": "RKH Regionale Kliniken Holding und Services GmbH",
+   "source": "https://cdn.livespotting.com/vpu/8dm5nqqa/9qp6s1tl.m3u8",
+   "resolutions": [
+    "2560x1440",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "lutherstadt-eisleben/paxsubp4",
+   "api": 200,
+   "id": "paxsubp4",
+   "name": "HD Live Webcam in der Lutherstadt Eisleben – Blick auf den historischen Marktplatz",
+   "city": "Lutherstadt Eisleben",
+   "lat": 51.5281915909268,
+   "lon": 11.545866794754591,
+   "customer": "Lutherstadt Eisleben",
+   "source": "https://cdn.livespotting.com/vpu/bjanq64x/paxsubp4.m3u8",
+   "resolutions": [
+    "1920x1080",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "markgrafenheide/i96ff7e1",
+   "api": 200,
+   "id": "i96ff7e1",
+   "name": "Live vom Sandstrand an der Ostsee in Markgrafenheide",
+   "city": "Markgrafenheide",
+   "lat": 54.203592,
+   "lon": 12.152631,
+   "customer": "StrandResort Markgrafenheide Betriebsgesellschaft mbH",
+   "source": "https://cdn.livespotting.com/vpu/r40g1a4o/i96ff7e1.m3u8",
+   "resolutions": [
+    "1920x1080",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "meersburg/dklf7joy",
+   "api": 200,
+   "id": "dklf7joy",
+   "name": "Webcam am Bodensee mit Alpenpanorama",
+   "city": "Meersburg",
+   "lat": 47.692803,
+   "lon": 9.273455,
+   "customer": "Staatsweingut Meersburg",
+   "source": "https://cdn.livespotting.com/vpu/tb930ow2/dklf7joy.m3u8",
+   "resolutions": [
+    "2560x1440",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "neuharlingersiel/LS_44eee",
+   "api": 200,
+   "id": "92q9gnt6",
+   "name": "Live-Streaming im Fischereihafen Neuharlingersiel",
+   "city": "Neuharlingersiel",
+   "lat": 53.699474,
+   "lon": 7.703794,
+   "customer": "Kurverein Neuharlingersiel e.V.",
+   "source": "https://cdn.livespotting.com/vpu/ialdzk0q/92q9gnt6.m3u8",
+   "resolutions": [
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "melle/LS_4Ycs8",
+   "api": 200,
+   "id": "597ws9p8",
+   "name": "Live im Teutoburger Wald mit Grönegau aus Niedersachsen",
+   "city": "Melle",
+   "lat": 52.212,
+   "lon": 8.339389,
+   "customer": "pulmedix GmbH",
+   "source": "https://cdn.livespotting.com/vpu/3wun1esc/597ws9p8.m3u8",
+   "resolutions": [
+    "1920x1080"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "neuharlingersiel/LS_a81f3",
+   "api": 200,
+   "id": "dvq95dxh",
+   "name": "Webcam im Hafen von Neuharlingersiel",
+   "city": "Neuharlingersiel",
+   "lat": 53.70005,
+   "lon": 7.70277,
+   "customer": "Kurverein Neuharlingersiel e.V.",
+   "source": "https://cdn.livespotting.com/vpu/ialdzk0q/dvq95dxh.m3u8",
+   "resolutions": [
+    "1280x720",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "neuharlingersiel/LS_35351",
+   "api": 200,
+   "id": "ahvwem2t",
+   "name": "Live vom Nordsee-Strand in Neuharlingersiel",
+   "city": "Neuharlingersiel",
+   "lat": 53.70047,
+   "lon": 7.704408,
+   "customer": "Kurverein Neuharlingersiel e.V.",
+   "source": "https://cdn.livespotting.com/vpu/ialdzk0q/ahvwem2t.m3u8",
+   "resolutions": [
+    "1920x1080",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "neukirchen-beim-hl-blut/ht1kqlpg",
+   "api": 200,
+   "id": "ht1kqlpg",
+   "name": "Neukirchen beim Hl. Blut vom Wallfahrtsmuseum mit Storchennest",
+   "city": "Neukirchen beim Hl. Blut",
+   "lat": 49.25816,
+   "lon": 12.97042,
+   "customer": "Neukirchen beim Heiligen Blut",
+   "source": "https://cdn.livespotting.com/vpu/4je8zz93/ht1kqlpg.m3u8",
+   "resolutions": [
+    "1920x1080"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "nonnenhorn/r6dzr0zt",
+   "api": 200,
+   "id": "r6dzr0zt",
+   "name": "Webcam vom Bodensee aus dem Luftkurort Nonnenhorn",
+   "city": "Nonnenhorn",
+   "lat": 47.575018,
+   "lon": 9.606907,
+   "customer": "Nonnenhorner Segelverein e.V.",
+   "source": "https://cdn.livespotting.com/vpu/vignjhn1/r6dzr0zt.m3u8",
+   "resolutions": [
+    "3840x2160",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "norden/6e4zjw99",
+   "api": 200,
+   "id": "6e4zjw99",
+   "name": "4K Webcam am Flugplatz Norden-Norddeich",
+   "city": "Norden",
+   "lat": 53.63270972594651,
+   "lon": 7.191313495941921,
+   "customer": "AG Reederei Norden-Frisia",
+   "source": "https://cdn.livespotting.com/vpu/unbebi63/6e4zjw99.m3u8",
+   "resolutions": [
+    "2560x1440",
+    "704x576"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "norden/rw68y3y2",
+   "api": 200,
+   "id": "rw68y3y2",
+   "name": "Inselfähre nach Norderney mit der MS Frisia III ",
+   "city": "Norden",
+   "lat": 53.67758793159382,
+   "lon": 7.136964156,
+   "customer": "AG Reederei Norden-Frisia",
+   "source": "https://cdn.livespotting.com/vpu/unbebi63/rw68y3y2.m3u8",
+   "resolutions": [
+    "1920x1080",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "norden-norddeich/pyb3snyw",
+   "api": 200,
+   "id": "pyb3snyw",
+   "name": "Live vom Fähranleger und Hafen in Norddeich Mole",
+   "city": "Norden-Norddeich",
+   "lat": 53.621989,
+   "lon": 7.159059,
+   "customer": "Tourismus-Service Norden-Norddeich",
+   "source": "https://cdn.livespotting.com/vpu/8h9zgq58/pyb3snyw.m3u8",
+   "resolutions": [
+    "2560x1440",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "norderney/vd4z3mnn",
+   "api": 200,
+   "id": "vd4z3mnn",
+   "name": "Livecam im Norderneyer Hafen mit Blick auf die Nordsee",
+   "city": "Norderney",
+   "lat": 53.69797843968384,
+   "lon": 7.164579914642108,
+   "customer": "AG Reederei Norden-Frisia",
+   "source": "https://cdn.livespotting.com/vpu/unbebi63/vd4z3mnn.m3u8",
+   "resolutions": [
+    "1920x1080"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "ostseebad-sellin/3ubm6t46",
+   "api": 200,
+   "id": "3ubm6t46",
+   "name": "Webcam mit Blick auf die Seebrücke Sellin",
+   "city": "Ostseebad Sellin",
+   "lat": 54.381625307546834,
+   "lon": 13.700083256176544,
+   "customer": "Hotel Bernstein GmbH & Co.KG",
+   "source": "https://cdn.livespotting.com/vpu/9lq3iun1/3ubm6t46.m3u8",
+   "resolutions": [
+    "1920x1080",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "norderney/9q7kps45",
+   "api": 200,
+   "id": "9q7kps45",
+   "name": "Webcam vom Hotel Stranddistel auf Norderney",
+   "city": "Norderney",
+   "lat": 53.705911078617625,
+   "lon": 7.140019171073655,
+   "customer": "Hotel Stranddistel",
+   "source": "https://cdn.livespotting.com/vpu/unbebi63/9q7kps45.m3u8",
+   "resolutions": [
+    "1920x1080",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "ostseekai/5c093bca-8053-4dd6-be6d-e7a5efdb8101",
+   "api": 404
+  },
+  {
+   "page": "oy-mittelberg/rjliph8b",
+   "api": 200,
+   "id": "rjliph8b",
+   "name": "Alpen-Kamera PRIMAVERA Naturparadies",
+   "city": "Oy-Mittelberg",
+   "lat": 47.65046790271427,
+   "lon": 10.447590286098348,
+   "customer": "PRIMAVERA LIFE GMBH",
+   "source": "https://cdn.livespotting.com/vpu/4lq184s3/rjliph8b.m3u8",
+   "resolutions": [
+    "1920x1080",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "owingen/se71tzda",
+   "api": 200,
+   "id": "se71tzda",
+   "name": "Webcam mit Livestream aus Owingen am Bodensee",
+   "city": "Owingen",
+   "lat": 47.80736395199671,
+   "lon": 9.169471421299997,
+   "customer": "Gemeinde Owingen",
+   "source": "https://cdn.livespotting.com/vpu/hhktf8da/se71tzda.m3u8",
+   "resolutions": [
+    "1920x1080",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "probstei/4fivce7f",
+   "api": 200,
+   "id": "4fivce7f",
+   "name": "HD Live Webcam Ostsee – Tatort Hawaii an der Kieler Förde",
+   "city": "Stein",
+   "lat": 54.41774740784676,
+   "lon": 10.266871654468602,
+   "customer": "Tatort Hawaii",
+   "source": "https://cdn.livespotting.com/vpu/vdvsrt9v/4fivce7f.m3u8",
+   "resolutions": [
+    "2560x1440",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "pyrmont/gw3zezs3",
+   "api": 200,
+   "id": "gw3zezs3",
+   "name": "HD Live Webcam am Parkhotel Bad Pyrmont",
+   "city": "Bad Pyrmont",
+   "lat": 51.99269958146141,
+   "lon": 9.252880232808872,
+   "customer": "Parkhotel Pyrmont",
+   "source": "https://cdn.livespotting.com/vpu/xxurpmsp/gw3zezs3.m3u8",
+   "resolutions": [
+    "2560x1440",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "ribnitz-damgarten/7lhuy3p7",
+   "api": 200,
+   "id": "7lhuy3p7",
+   "name": "Webcam live Stadt Ribnitz-Damgarten",
+   "city": "Ribnitz-Damgarten",
+   "lat": 54.24323419032803,
+   "lon": 12.432675040415358,
+   "customer": "Stadt Ribnitz-Damgarten",
+   "source": "https://cdn.livespotting.com/vpu/gil6ujj9/7lhuy3p7.m3u8",
+   "resolutions": [
+    "1920x1080",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "rathenow-ot-steckelsdorf/3j3wr1ua",
+   "api": 200,
+   "id": "3j3wr1ua",
+   "name": "Webcam am Campingplatz Rathenow am Steckelsdorfer See",
+   "city": "Rathenow OT Steckelsdorf",
+   "lat": 52.605602,
+   "lon": 12.295568,
+   "customer": "Campingplatz Rathenow",
+   "source": "https://cdn.livespotting.com/vpu/ojj7axtx/3j3wr1ua.m3u8",
+   "resolutions": [
+    "1920x1080",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "rostock/LS_35e49",
+   "api": 200,
+   "id": "mciwlhsf",
+   "name": "Live aus dem Seebad Warnemünde am Alten Strom",
+   "city": "Rostock",
+   "lat": 54.17793,
+   "lon": 12.08735,
+   "customer": "Ferienresidenz am Strom",
+   "source": "https://cdn.livespotting.com/vpu/oq57fxnt/mciwlhsf.m3u8",
+   "resolutions": [
+    "1920x1080",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "rostock/x0etac6e",
+   "api": 200,
+   "id": "x0etac6e",
+   "name": "Webcam vom breitesten Sandstrand der deutschen Ostsee",
+   "city": "Rostock",
+   "lat": 54.180276,
+   "lon": 12.08285,
+   "customer": "Hotel Hübner GmbH",
+   "source": "https://cdn.livespotting.com/vpu/2g1v2qai/x0etac6e.m3u8",
+   "resolutions": [
+    "2560x1440",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "rottweil/m4mz0o8n",
+   "api": 200,
+   "id": "m4mz0o8n",
+   "name": "Webcam aus der ältesten Stadt in Baden-Württemberg",
+   "city": "Rottweil",
+   "lat": 48.167983,
+   "lon": 8.627265,
+   "customer": "Stadt Rottweil",
+   "source": "https://cdn.livespotting.com/vpu/78ki4ctv/m4mz0o8n.m3u8",
+   "resolutions": [
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "rostock/4vd3itwp",
+   "api": 200,
+   "id": "4vd3itwp",
+   "name": "Webcam mit Live-Stream in Warnemünde am Strand und der Hafeneinfahrt",
+   "city": "Rostock",
+   "lat": 54.18146972856675,
+   "lon": 12.08632601618003,
+   "customer": "Than und Müller",
+   "source": "https://cdn.livespotting.com/vpu/444xb5g3/4vd3itwp.m3u8",
+   "resolutions": [
+    "1920x1080",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "sassnitz/LS_LWl0h",
+   "api": 404
+  },
+  {
+   "page": "rottweil/ok0rn3i4",
+   "api": 200,
+   "id": "ok0rn3i4",
+   "name": "Webcam vom Wasserturm in Rottweil, Baden-Württemberg",
+   "city": "Rottweil",
+   "lat": 48.1597754031122,
+   "lon": 8.61245304486974,
+   "customer": "Mawa Solutions GmbH",
+   "source": "https://cdn.livespotting.com/vpu/opqd6ojg/ok0rn3i4.m3u8",
+   "resolutions": [
+    "1280x720",
+    "1280x720",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "sassnitz/1bue65pk",
+   "api": 200,
+   "id": "1bue65pk",
+   "name": "Live vom Königsstuhl der Kreidefelsformation auf Rügen",
+   "city": "Sassnitz",
+   "lat": 54.57304675206572,
+   "lon": 13.66000584,
+   "customer": "Nationalpark-Zentrum KÖNIGSSTUHL",
+   "source": "https://cdn.livespotting.com/vpu/6s4tsv0s/1bue65pk.m3u8",
+   "resolutions": [
+    "2560x1440",
+    "2560x1440",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "scharbeutz/LS_8c006",
+   "api": 200,
+   "id": "u8lepbke",
+   "name": "Webcam aus Scharbeutz, Seebrücke an der Lübecker Bucht",
+   "city": "Scharbeutz",
+   "lat": 54.028008,
+   "lon": 10.756882,
+   "customer": "Tourismus-Agentur Lübecker Bucht",
+   "source": "https://cdn.livespotting.com/vpu/y2irrmnv/u8lepbke.m3u8",
+   "resolutions": [
+    "2560x1440",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "scharbeutz/LS_uxrj9",
+   "api": 200,
+   "id": "qovrg03j",
+   "name": "Live vom Seebrückenvorplatz in Scharbeutz an der Ostsee",
+   "city": "Scharbeutz",
+   "lat": 54.0224961,
+   "lon": 10.7544158,
+   "customer": "Ferienwohnung Meersehen",
+   "source": "https://cdn.livespotting.com/vpu/azcqykit/qovrg03j.m3u8",
+   "resolutions": [
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "scharbeutz/LS_j9yxv",
+   "api": 200,
+   "id": "mjpzkih7",
+   "name": "Webcam mit Ostsee und Strand aus der Lübecker Bucht ",
+   "city": "Scharbeutz",
+   "lat": 54.0293231,
+   "lon": 10.752876,
+   "customer": "CAPOLINO",
+   "source": "https://cdn.livespotting.com/vpu/qosnn7zz/mjpzkih7.m3u8",
+   "resolutions": [
+    "1920x1080",
+    "320x180"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "scharbeutz/LS_wfuf3",
+   "api": 200,
+   "id": "9paq1se4",
+   "name": "Webcam an der Ostsee am Strand von Scharbeutz",
+   "city": "Scharbeutz",
+   "lat": 54.0274986,
+   "lon": 10.7543225,
+   "customer": "Holm Immobilien",
+   "source": "https://cdn.livespotting.com/vpu/3tdus7wu/9paq1se4.m3u8",
+   "resolutions": [
+    "320x180",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "scharbeutz/mvqnoovw",
+   "api": 200,
+   "id": "mvqnoovw",
+   "name": "Webcam aus Haffkrug mit Blick auf Ostsee und Seebrücke",
+   "city": "Scharbeutz",
+   "lat": 54.051639183195,
+   "lon": 10.752096176147,
+   "customer": "Tourismus-Agentur Lübecker Bucht",
+   "source": "https://cdn.livespotting.com/vpu/y2irrmnv/mvqnoovw.m3u8",
+   "resolutions": [
+    "2560x1440",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "seebad-bansin/eiop43kz",
+   "api": 200,
+   "id": "eiop43kz",
+   "name": "Webcam aus Bansin auf der Insel Usedom mit Meerblick",
+   "city": "Seebad Bansin",
+   "lat": 53.97300398026374,
+   "lon": 14.144938305208898,
+   "customer": "UsedomTravel GbR",
+   "source": "https://cdn.livespotting.com/vpu/c0i7v20r/eiop43kz.m3u8",
+   "resolutions": [
+    "1920x1080",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "scharbeutz/1z7st2j5",
+   "api": 200,
+   "id": "1z7st2j5",
+   "name": "Webcam aus Scharbeutz, Blick auf die Seebrücke",
+   "city": "Scharbeutz",
+   "customer": "Tourismus-Agentur Lübecker Bucht",
+   "source": "https://cdn.livespotting.com/vpu/y2irrmnv/1z7st2j5.m3u8",
+   "resolutions": [
+    "1920x1080"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "seeshaupt-vgem/n532s7os",
+   "api": 200,
+   "id": "n532s7os",
+   "name": "St. Eurach Live – HD Webcam Golfplatz mit Alpenpanorama",
+   "city": "Iffeldorf",
+   "lat": 47.78633633527005,
+   "lon": 11.345633680080564,
+   "customer": "St. Eurach Land- und Golfclub e.V.",
+   "source": "https://cdn.livespotting.com/vpu/o99ba1t9/n532s7os.m3u8",
+   "resolutions": [
+    "1920x1080",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "sipplingen/w4gnqsqx",
+   "api": 200,
+   "id": "w4gnqsqx",
+   "name": "Webcam aus Sipplingen am Bodensee",
+   "city": "Sipplingen",
+   "lat": 47.79469558058448,
+   "lon": 9.097984021,
+   "customer": "Gemeinde Sipplingen",
+   "source": "https://cdn.livespotting.com/vpu/7lbxz75q/w4gnqsqx.m3u8",
+   "resolutions": [
+    "1920x1080",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "stade/3h4he01n",
+   "api": 200,
+   "id": "3h4he01n",
+   "name": "Webcam mit dem Stadthafen in Stade an der Elbe",
+   "city": "Stade",
+   "lat": 53.604872,
+   "lon": 9.477207,
+   "customer": "Stadtwerke Stade GmbH",
+   "source": "https://cdn.livespotting.com/vpu/pc00u42u/3h4he01n.m3u8",
+   "resolutions": [
+    "1920x1080",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "stechlin/6b7jjop7",
+   "api": 200,
+   "id": "6b7jjop7",
+   "name": "Live vom Stechlinsee im Neustrelitzer Kleinseenland",
+   "city": "Stechlin",
+   "lat": 53.147754,
+   "lon": 13.041272,
+   "customer": "Bootsverleih-Stechlin",
+   "source": "https://cdn.livespotting.com/vpu/vl4lrq79/6b7jjop7.m3u8",
+   "resolutions": [
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "strasslach/l2d6q1bz",
+   "api": 200,
+   "id": "l2d6q1bz",
+   "name": "Livestream vom Münchener Golf Club e.V",
+   "city": "Straßlach",
+   "lat": 47.9848881465,
+   "lon": 11.50703230447279,
+   "customer": "Münchener Golf Club e.V.",
+   "source": "https://cdn.livespotting.com/vpu/mtolnnc3/l2d6q1bz.m3u8",
+   "resolutions": [
+    "2560x1440",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "stralsund/3nis26zn",
+   "api": 200,
+   "id": "3nis26zn",
+   "name": "Webcam aus Stralsund mit Segelschulschiff Gorch Fock",
+   "city": "Stralsund",
+   "lat": 54.316252,
+   "lon": 13.097298,
+   "customer": "SWS Stadtwerke Stralsund GmbH",
+   "source": "https://cdn.livespotting.com/vpu/tcnhc5fw/3nis26zn.m3u8",
+   "resolutions": [
+    "1920x1080"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "sylt-tinnum/ssu52skh",
+   "api": 200,
+   "id": "ssu52skh",
+   "name": "Webcam vom Golfplatz des Marine Golf Club auf SYLT",
+   "city": "Sylt, Tinnum",
+   "lat": 54.92309691739428,
+   "lon": 8.33798338,
+   "customer": "Marine Golf Club Sylt eG",
+   "source": "https://cdn.livespotting.com/vpu/i1o4wihi/ssu52skh.m3u8",
+   "resolutions": [
+    "1920x1080",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "stuttgart/LS_3rugt",
+   "api": 200,
+   "id": "y7g742o6",
+   "name": "Live mit der Webcam am Stuttgarter Fernsehturm",
+   "city": "Stuttgart",
+   "lat": 48.75582550536671,
+   "lon": 9.190341631803545,
+   "customer": "Stuttgart-Marketing GmbH",
+   "source": "https://cdn.livespotting.com/vpu/drgf25ku/y7g742o6.m3u8",
+   "resolutions": [
+    "1920x1080",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "sylt-hoernum/LS_94cc4",
+   "api": 200,
+   "id": "2ux5cw8z",
+   "name": "Live aus Hörnum auf SYLT mit Sicht bis zur Insel Föhr",
+   "city": "Sylt/Hörnum",
+   "lat": 54.7538948995,
+   "lon": 8.2920169830322,
+   "customer": "Tourismus-Service Hörnum",
+   "source": "https://cdn.livespotting.com/vpu/bgh4pz4b/2ux5cw8z.m3u8",
+   "resolutions": [
+    "1920x1080",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "sylt-rantum/LS_8ae47",
+   "api": 200,
+   "id": "3phv8zc6",
+   "name": "HD Live Webcam Rantum auf Sylt – Strand & Nordsee live erleben",
+   "city": "Sylt/Rantum",
+   "lat": 54.84802,
+   "lon": 8.286947,
+   "customer": "Insel Sylt Tourismus-Service GmbH",
+   "source": "https://cdn.livespotting.com/vpu/4b7r3v86/3phv8zc6.m3u8",
+   "resolutions": [
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "sylt-westerland/LS_3f855",
+   "api": 200,
+   "id": "xhn7c8l2",
+   "name": "Webcam mit Promenade und Strand in Westerland auf SYLT ",
+   "city": "Sylt/Westerland",
+   "lat": 54.90927429561,
+   "lon": 8.2991302013397,
+   "customer": "Insel Sylt Tourismus-Service GmbH",
+   "source": "https://cdn.livespotting.com/vpu/4b7r3v86/xhn7c8l2.m3u8",
+   "resolutions": [
+    "1920x1080",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "templin/m55n7ph4",
+   "api": 200,
+   "id": "m55n7ph4",
+   "name": "Templin Live – HD Webcam vom Kirchturm",
+   "city": "Templin",
+   "lat": 53.11525322973476,
+   "lon": 13.505548613061833,
+   "customer": "Templin – das familienfreundliche Thermalsoleheilbad",
+   "source": "https://cdn.livespotting.com/vpu/1uw5hdnh/m55n7ph4.m3u8",
+   "resolutions": [
+    "1920x1080",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "torfhaus-harz/LS_21256",
+   "api": 200,
+   "id": "4ctm3g1a",
+   "name": "Webcam am Torhaus Harzresort mit Blick auf den Brocken im Nationalpark HARZ",
+   "city": "Torfhaus/Harz",
+   "lat": 51.800516137273,
+   "lon": 10.536661148071,
+   "customer": "Torfhaus Harzresort GmbH",
+   "source": "https://cdn.livespotting.com/vpu/qjkdtjva/4ctm3g1a.m3u8",
+   "resolutions": [
+    "2560x1440",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "uhldingen-muehlhofen/kz3gcwmh",
+   "api": 200,
+   "id": "kz3gcwmh",
+   "name": "Webcam in der Seeferiengemeinde Uhldingen-Mühlhofen",
+   "city": "Uhldingen-Mühlhofen",
+   "lat": 47.72247422894024,
+   "lon": 9.226275358093307,
+   "customer": "Tourist-Information Uhldingen-Mühlhofen",
+   "source": "https://cdn.livespotting.com/vpu/6w5928fd/kz3gcwmh.m3u8",
+   "resolutions": [
+    "1920x1080",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "varel-dangast/LS_dnuvw",
+   "api": 200,
+   "id": "1v82v5h3",
+   "name": "Live vom Weltnaturerbe Wattenmeer und dem Jadebusen",
+   "city": "Varel-Dangast",
+   "lat": 53.450691,
+   "lon": 8.120924,
+   "customer": "Tourismus-Service des Nordseebades Dangast",
+   "source": "https://cdn.livespotting.com/vpu/ruzhjc51/1v82v5h3.m3u8",
+   "resolutions": [
+    "2560x1440",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "waren/jg5qb2v1",
+   "api": 200,
+   "id": "jg5qb2v1",
+   "name": "Webcam am Seeufer der Müritz in Mecklenburg-Vorpommern",
+   "city": "Waren",
+   "lat": 53.514229,
+   "lon": 12.677308,
+   "customer": "Müritzpalais GmbH",
+   "source": "https://cdn.livespotting.com/vpu/1as4m9t6/jg5qb2v1.m3u8",
+   "resolutions": [
+    "1920x1080",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "wasserburg-am-bodensee/dxjxvmnt",
+   "api": 200,
+   "id": "dxjxvmnt",
+   "name": "Webcam von der Wasserburger Halbinsel am Bodensee",
+   "city": "Wasserburg am Bodensee",
+   "lat": 47.56767903338229,
+   "lon": 9.631320477,
+   "customer": "Wasserburg",
+   "source": "https://cdn.livespotting.com/vpu/v6azyavs/dxjxvmnt.m3u8",
+   "resolutions": [
+    "1920x1080",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "wernigerode-ot-schierke/zq3x8ea9",
+   "api": 200,
+   "id": "zq3x8ea9",
+   "name": "HD Live Webcam Schierke – Blick über das Schierke Harzresort und die Harzer Bergwelt",
+   "city": "Wernigerode OT Schierke",
+   "lat": 51.76162937175493,
+   "lon": 10.672533647057179,
+   "customer": "DAS SCHIERKE HARZRESORT GMBH",
+   "source": "https://cdn.livespotting.com/vpu/14tn97i7/zq3x8ea9.m3u8",
+   "resolutions": [
+    "2560x1440",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "weitnau/fmeleqnm",
+   "api": 200,
+   "id": "fmeleqnm",
+   "name": "HD Live Webcam vom Skilift Weitnau im Oberallgäu",
+   "city": "Weitnau",
+   "lat": 47.63699089110185,
+   "lon": 10.127903212037952,
+   "customer": "Bergsportverein Weitnau e.V.",
+   "source": "https://cdn.livespotting.com/vpu/nsuxqicc/fmeleqnm.m3u8",
+   "resolutions": [
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "wiek/LS_51314",
+   "api": 200,
+   "id": "xf8ypbfa",
+   "name": "Live-Webcam im Hafendorf Wiek | Panoramablick mit Ostsee",
+   "city": "Wiek",
+   "lat": 54.622600782015,
+   "lon": 13.284187316895,
+   "customer": "Wieker Hotel & Gastronomie GmbH & Co.KG",
+   "source": "https://cdn.livespotting.com/vpu/zqqmmlcf/xf8ypbfa.m3u8",
+   "resolutions": [],
+   "ended": false,
+   "stream": "keine Segmente"
+  },
+  {
+   "page": "wilhelmshaven/h2lqrt85",
+   "api": 200,
+   "id": "h2lqrt85",
+   "name": "Webcam am ATLANTIC Hotel in Wilhelmshaven",
+   "city": "Wilhelmshaven",
+   "lat": 53.51178921865665,
+   "lon": 8.1155167323325,
+   "customer": "Wilhelmshaven Touristik & Freizeit GmbH",
+   "source": "https://cdn.livespotting.com/vpu/bdq34tj2/h2lqrt85.m3u8",
+   "resolutions": [],
+   "ended": false,
+   "stream": "keine Segmente"
+  },
+  {
+   "page": "wilhelmshaven/ppr25iti",
+   "api": 200,
+   "id": "ppr25iti",
+   "name": "Live aus dem JadeWeserPort",
+   "city": "Wilhelmshaven",
+   "lat": 53.592312908375156,
+   "lon": 8.141468902131809,
+   "customer": "Wilhelmshaven Touristik & Freizeit GmbH",
+   "source": "https://cdn.livespotting.com/vpu/bdq34tj2/ppr25iti.m3u8",
+   "resolutions": [],
+   "ended": false,
+   "stream": "keine Segmente"
+  },
+  {
+   "page": "wittmund/yhj2mrd8",
+   "api": 200,
+   "id": "yhj2mrd8",
+   "name": "Webcam am Flughafen in Harlesiel",
+   "city": "Wittmund",
+   "lat": 53.70627904784866,
+   "lon": 7.81681550673508,
+   "customer": "FLN FRISIA-Luftverkehr GmbH",
+   "source": "https://cdn.livespotting.com/vpu/unbebi63/yhj2mrd8.m3u8",
+   "resolutions": [
+    "1920x1080",
+    "1280x720"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  },
+  {
+   "page": "west-ruegen/4egsy980",
+   "api": 200,
+   "id": "4egsy980",
+   "name": "HD Livestream aus dem Seebad Altefähr auf Rügen",
+   "city": "Altefähr",
+   "lat": 54.3296068152023,
+   "lon": 13.124127320552903,
+   "customer": "Hafen- und Tourismuswirtschaft Altefähr",
+   "source": "https://cdn.livespotting.com/vpu/elgcq5ks/4egsy980.m3u8",
+   "resolutions": [
+    "1920x1080",
+    "1920x1080"
+   ],
+   "segStatus": 200,
+   "segKind": "ts",
+   "streamTypes": [
+    "0x1b"
+   ],
+   "audio": false,
+   "ended": false
+  }
+ ],
+ "skipped": [
+  {
+   "page": "bad-hindelang-oberjoch/LS_56d19",
+   "name": "Webcam aus den Allgäuer Alpen in Bad Hindelang Oberjoch",
+   "why": "Strom: Master 502"
+  },
+  {
+   "page": "berlin/w6wqy7il",
+   "name": "KPM Hotel & Residences Dachterrasse mit Blick über Berlin",
+   "why": "Strom: keine Segmente"
+  },
+  {
+   "page": "cuxhaven/e7355a67-d5f3-4dfa-b6b4-87a045597ca9",
+   "why": "Schnittstelle 404"
+  },
+  {
+   "page": "eriskirch/6hqi120m",
+   "name": "Webcam in Eriskirch am Bodensee",
+   "why": "Strom: keine Segmente"
+  },
+  {
+   "page": "essen/9valb31i",
+   "name": "Dahua mit Wiper",
+   "why": "Strom: keine Segmente"
+  },
+  {
+   "page": "hahnenklee-bockswiese/irs610ys",
+   "name": "Live aus dem Feriendorf Hahnenklee-Bockswiese im Harz",
+   "why": "Strom: keine Segmente"
+  },
+  {
+   "page": "hamburg/LS_83e46",
+   "name": "Live von den Landungsbrücken bei Blöckbräu an der Elbe",
+   "why": "Strom: keine Segmente"
+  },
+  {
+   "page": "juist/LS_1b5bd",
+   "name": "Webcam auf der ostfriesischen Insel Juist in der Nordsee",
+   "why": "Strom: keine Segmente"
+  },
+  {
+   "page": "langeness/LS_aSE5v",
+   "name": "Webcam von der Hallig Langeneß aus der Nordsee",
+   "why": "Strom: keine Segmente"
+  },
+  {
+   "page": "lindau/LS_66975",
+   "why": "Schnittstelle 404"
+  },
+  {
+   "page": "ostseekai/5c093bca-8053-4dd6-be6d-e7a5efdb8101",
+   "why": "Schnittstelle 404"
+  },
+  {
+   "page": "sassnitz/LS_LWl0h",
+   "why": "Schnittstelle 404"
+  },
+  {
+   "page": "scharbeutz/1z7st2j5",
+   "name": "Webcam aus Scharbeutz, Blick auf die Seebrücke",
+   "why": "Koordinate außerhalb Deutschlands"
+  },
+  {
+   "page": "wiek/LS_51314",
+   "name": "Live-Webcam im Hafendorf Wiek | Panoramablick mit Ostsee",
+   "why": "Strom: keine Segmente"
+  },
+  {
+   "page": "wilhelmshaven/h2lqrt85",
+   "name": "Webcam am ATLANTIC Hotel in Wilhelmshaven",
+   "why": "Strom: keine Segmente"
+  },
+  {
+   "page": "wilhelmshaven/ppr25iti",
+   "name": "Live aus dem JadeWeserPort",
+   "why": "Strom: keine Segmente"
+  }
+ ]
+}

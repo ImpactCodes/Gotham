@@ -1,0 +1,48 @@
+<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:media="http://search.yahoo.com/mrss/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:gml="http://www.opengis.net/gml" xmlns:taxo="http://purl.org/rss/1.0/modules/taxonomy/" xmlns:geo="http://www.w3.org/2003/01/geo/wgs84_pos#" xmlns:georss="http://www.georss.org/georss" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+<channel>
+    <title>ZDFheute</title>
+    <link>https://www.zdfheute.de/rss/zdf/nachrichten</link>
+    <atom:link href="https://www.zdfheute.de/rss/zdf/nachrichten" rel="self" type="application/rss+xml" />
+    <description>News aus Deutschland sowie aktuelle Nachrichten aus Europa und aller Welt. Videos, Livestreams, Kommentare und Analysen von Politik bis Sport bei ZDFheute.</description>
+    <pubDate>Thu, 17 Dec 2026 21:02:00 +0100</pubDate>
+		
+<item>
+        <title>US-Kongress kippt Trumps Veto gegen Epstein-Gesetz</title>
+        <category>Senat und Repr&#228;sentantenhaus</category>
+        <link>https://www.zdfheute.de/politik/ausland/epstein-akten-trump-veto-100.html</link>
+        <description>Schlappe f&#252;r den US-Pr&#228;sidenten: Nach dem Repr&#228;sentantenhaus hat auch der Senat das Veto von Trump gegen ein Gesetz zur weiteren Aufarbeitung des Epstein-Skandals &#252;berstimmt.</description>...
+                    <enclosure
+                    url="https://www.zdfheute.de/assets/kapitol-usa-100~384x216?cb=1793551080796"
+                    type="image/jpeg"
+                    length="15769"
+            />
+                <pubDate>Thu, 17 Dec 2026 20:05:00 +0100</pubDate>
+        <guid isPermaLink="false">SCMS_2aaf1a22-5973-4683-abef-8792bda086e0</guid>
+    </item>
+<item>
+        <title>&#220;lle Madise: &quot;Russland m&#246;chte ganz Europa&quot;</title>
+        <category>Estlands Pr&#228;sidentin warnt vor Moskau</category>
+        <link>https://www.zdfheute.de/politik/ausland/estland-praesidentin-russland-bedrohung-nato-europa-100.html</link>
+        <description>Dass Russland Europa angreifen werde, h&#228;lt Estlands Pr&#228;sidentin f&#252;r unwahrscheinlich, wenn Nato und Europa stark bleiben. &#220;lle Madise &#252;ber die Bedrohungslage durch Moskau.</description>...
+                    <enclosure
+                    url="https://www.zdfheute.de/assets/uelle-madise-100~384x216?cb=1797527658374"
+                    type="image/jpeg"
+                    length="11739"
+            />
+                <pubDate>Thu, 17 Dec 2026 18:36:00 +0100</pubDate>
+        <guid isPermaLink="false">SCMS_2d2315b1-4c42-4fbb-b3c9-9cacfde4d49a</guid>
+    </item>
+<item>
+        <title>Von den Jusos zur AfD: Wer ist Martin Reichardt?</title>
+        <category>Bundeswehr, Bahngleis, Bildungsminister</category>
+        <link>https://www.zdfheute.de/politik/deutschland/martin-reichardt-sachsen-anhalt-bildungsminister-portrait-100.html</link>
+        <description>Seine politische Karriere beginnt Martin Reichardt bei den Jusos. Nun ist er der erste Bildungsminister der AfD. Wof&#252;r steht er - und was will er in Sachsen-Anhalt erreichen?</description>...
+                    <enclosure
+                    url="https://www.zdfheute.de/assets/martin-reichardt-100~384x216?cb=1797521667410"
+                    type="image/jpeg"
+                    length="10114"
+            />
+                <pubDate>Thu, 17 Dec 2026 14:58:00 +0100</pubDate>
+        <guid isPermaLink="false">SCMS_b6be11a0-8d9e-4217-98a3-0d987807cbad</guid>
+    </item>
+[trimmed]

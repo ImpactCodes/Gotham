@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:georss="http://www.georss.org/georss" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <title>Deutsche Welle: DW.com - Top Stories</title>
+  <link>https://www.dw.com/english/?maca=en-rss-en-top-1022-xml-mrss</link>
+  <description>Deutsche Welle: DW.com - Top Stories</description>
+  <language>en</language>
+  <copyright>2026 DW</copyright>
+  <pubDate>Thu, 17 Dec 2026 20:54:42 GMT</pubDate>
+  <lastBuildDate>Thu, 17 Dec 2026 20:54:42 GMT</lastBuildDate>
+  <atom:link href="https://rss.dw.com/xml/rss-en-top" rel="self"/>
+  <image>
+   <url>https://rss.dw.com/images/DW-L-RGB_whitebg.png</url>
+   <title>Deutsche Welle: DW.com - Top Stories</title>
+   <link>https://www.dw.com/english/?maca=en-rss-en-top-1022-xml-mrss</link>
+   <description>News, Analysis and Service from Germany and Europe - in 30 Languages</description>
+   <width>98</width>
+   <height>64</height>
+  </image>
+  <ttl>10</ttl>
+  
+<item>
+   <guid isPermaLink="false">80260027</guid>
+   <pubDate>Thu, 17 Dec 2026 20:35:00 GMT</pubDate>
+   <title>US sees more departures than arrivals amid immigration crackdown</title>
+   <link>https://www.dw.com/en/us-sees-more-departures-than-arrivals-amid-immigration-crackdown/a-80260027?maca=en-rss-en-top-1022-xml-mrss</link>
+   <description>For the first time in 72 years, the United States has recorded its first net migration loss. Donald Trump&#039;s immigration crackdown has seen a surge of deportations and deterred immigrants from coming to the US.</description>...
+   <category>News</category>
+  </item>
+<item>
+   <guid isPermaLink="false">80256898</guid>
+   <pubDate>Thu, 17 Dec 2026 19:32:00 GMT</pubDate>
+   <title>Israel-Syria security deal in high demand, but details still unclear</title>
+   <link>https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898?maca=en-rss-en-top-1022-xml-mrss</link>
+   <description>This week&#039;s killing of UN peacekeepers by Israeli troops highlights the need for an Israel-Syria security deal. It is likely high on the agenda for Israel&#039;s new government, even though obstacles remain.</description>...
+   <category>World</category>
+  </item>
+<item>
+   <guid isPermaLink="false">80257955</guid>
+   <pubDate>Thu, 17 Dec 2026 19:15:00 GMT</pubDate>
+   <title>US Congress overrides Trump&#039;s veto of Epstein files bill</title>
+   <link>https://www.dw.com/en/us-congress-overrides-trump-s-veto-of-epstein-files-bill/a-80257955?maca=en-rss-en-top-1022-xml-mrss</link>
+   <description>The vote in the Senate completes the bipartisan congressional rebuke of Donald Trump, after the House had overridden his veto. The votes are a clear sign of Trump&#039;s diminished influence in Washington.</description>...
+   <category>News</category>
+  </item>
+[trimmed]

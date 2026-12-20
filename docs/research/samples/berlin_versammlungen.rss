@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:georss="http://www.georss.org/georss">
+<channel>
+  <title>Versammlungen im Land Berlin</title>
+  <description>Hier finden Sie die angezeigten Versammlungen und Aufzüge im Land Berlin. Diese Seite wird zweimal täglich aktualisiert.&#10;Ende des Berichts</description>
+  <link>https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php</link>
+  <managingEditor>onlineredaktion@polizei.berlin.de (Berlin.de - Versammlungen im Land Berlin)</managingEditor>
+  <language>de</language>
+  <atom:link href="/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index/all.rss?q=" rel="self" type="application/rss+xml" />
+  <atom:link href="/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/static.opensearch" rel="search" type="application/opensearchdescription+xml"/>
+  <opensearch:itemsPerPage>99999</opensearch:itemsPerPage>
+  <opensearch:startIndex>1</opensearch:startIndex>
+  <opensearch:Query role="request" searchTerms="" startPage="1" />
+  <opensearch:totalResults>1228</opensearch:totalResults>
+  <item>
+    <guid isPermaLink="false">/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/detail/3683</guid>
+    <title>17.08.2034</title>
+    <link>/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index.html?id=3683&#38;q=</link>
+    <description><![CDATA[
+          ]]></description>
+  </item>
+  <item>
+    <guid isPermaLink="false">/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/detail/3680</guid>
+    <title>17.08.2033</title>
+    <link>/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index.html?id=3680&#38;q=</link>
+    <description><![CDATA[
+          ]]></description>
+  </item>
+  <item>
+    <guid isPermaLink="false">/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/detail/3677</guid>
+    <title>18.09.2032</title>
+    <link>/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/index.php/index.html?id=3677&#38;q=</link>
+    <description><![CDATA[

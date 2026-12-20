@@ -1,0 +1,79 @@
+{
+ "title": "EONET Events",
+ "description": "Natural events from EONET.",
+ "link": "https://eonet.gsfc.nasa.gov/api/v3/events",
+ "events": [
+  {
+   "id": "EONET_27088",
+   "title": "Tropical Cyclone Yani",
+   "description": null,
+   "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088",
+   "closed": null,
+   "categories": [
+    {
+     "id": "severeStorms",
+     "title": "Severe Storms"
+    }
+   ],
+   "sources": [
+    {
+     "id": "JTWC",
+     "url": "https://www.metoc.navy.mil/jtwc/products/sh0727.tcw"
+    }
+   ],
+   "geometry": [
+    {
+     "magnitudeValue": 35,
+     "magnitudeUnit": "kts",
+     "date": "2026-12-11T18:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -171.5,
+      -7.7
+     ]
+    },
+    {
+     "magnitudeValue": 40,
+     "magnitudeUnit": "kts",
+     "date": "2026-12-12T00:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -171.1,
+      -7.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EONET_27140",
+   "title": "Wildfire Marsh 2, Yuma, Arizona",
+   "description": "17 Miles N from Yuma, AZ",
+   "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140",
+   "closed": null,
+   "categories": [
+    {
+     "id": "wildfires",
+     "title": "Wildfires"
+    }
+   ],
+   "sources": [
+    {
+     "id": "IRWIN",
+     "url": "https://irwin.doi.gov/observer/incidents/2026-AZCRD-001093"
+    }
+   ],
+   "geometry": [
+    {
+     "magnitudeValue": 908,
+     "magnitudeUnit": "acres",
+     "date": "2026-12-11T07:03:00Z",
+     "type": "Point",
+     "coordinates": [
+      -114.455283,
+      32.871133
+     ]
+    }
+   ]
+  }
+ ]
+}

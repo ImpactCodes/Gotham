@@ -1,0 +1,6 @@
+yolox_s.onnx: YOLOX-S, trainiert auf COCO.
+Copyright (c) 2021-2022 Megvii Inc. All rights reserved. Apache License 2.0, siehe LICENSE-YOLOX.txt
+Quelle: https://github.com/Megvii-BaseDetection/YOLOX, Release 0.1.1rc0
+
+Änderung gegenüber dem Original: Die deklarierten Maße von Eingabe (Höhe, Breite) und Ausgabe (Anzahl) sind
+symbolisch statt fest 640 und 8400, vorberechnete Zwischenmaße sind entfernt. Gewichte und Operatoren sind unverändert (scripts/fetch-model.mjs).

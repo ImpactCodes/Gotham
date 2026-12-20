@@ -1,0 +1,393 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "portvesselsbytype.67306",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.57209739,
+     53.54089672
+    ]
+   },
+   "geometry_name": "the_geom",
+   "properties": {
+    "id": 30,
+    "port": "Bremerhaven",
+    "port_id": "DEBRV",
+    "country": "DE",
+    "year": 2025,
+    "nofvessels": 944,
+    "gross_tonnage__gt_thousand": 46488
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "portvesselsbytype.67124",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.57209739,
+     53.54089672
+    ]
+   },
+   "geometry_name": "the_geom",
+   "properties": {
+    "id": 30,
+    "port": "Bremerhaven",
+    "port_id": "DEBRV",
+    "country": "DE",
+    "year": 2024,
+    "nofvessels": 3562,
+    "gross_tonnage__gt_thousand": 181325
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "portvesselsbytype.66942",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.57209739,
+     53.54089672
+    ]
+   },
+   "geometry_name": "the_geom",
+   "properties": {
+    "id": 30,
+    "port": "Bremerhaven",
+    "port_id": "DEBRV",
+    "country": "DE",
+    "year": 2023,
+    "nofvessels": 3854,
+    "gross_tonnage__gt_thousand": 182109
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "portvesselsbytype.84978",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.43811035,
+     54.80310059
+    ]
+   },
+   "geometry_name": "the_geom",
+   "properties": {
+    "id": 47,
+    "port": "Flensburg",
+    "port_id": "DEFLF",
+    "country": "DE",
+    "year": 2025,
+    "nofvessels": 11,
+    "gross_tonnage__gt_thousand": 40
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "portvesselsbytype.84902",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.43811035,
+     54.80310059
+    ]
+   },
+   "geometry_name": "the_geom",
+   "properties": {
+    "id": 47,
+    "port": "Flensburg",
+    "port_id": "DEFLF",
+    "country": "DE",
+    "year": 2024,
+    "nofvessels": 35,
+    "gross_tonnage__gt_thousand": 111
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "portvesselsbytype.84826",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.43811035,
+     54.80310059
+    ]
+   },
+   "geometry_name": "the_geom",
+   "properties": {
+    "id": 47,
+    "port": "Flensburg",
+    "port_id": "DEFLF",
+    "country": "DE",
+    "year": 2023,
+    "nofvessels": 50,
+    "gross_tonnage__gt_thousand": 196
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "portvesselsbytype.92784",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.98052979,
+     53.54150391
+    ]
+   },
+   "geometry_name": "the_geom",
+   "properties": {
+    "id": 54,
+    "port": "Hamburg",
+    "port_id": "DEHAM",
+    "country": "DE",
+    "year": 2025,
+    "nofvessels": 1622,
+    "gross_tonnage__gt_thousand": 61054
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "portvesselsbytype.92595",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.98052979,
+     53.54150391
+    ]
+   },
+   "geometry_name": "the_geom",
+   "properties": {
+    "id": 54,
+    "port": "Hamburg",
+    "port_id": "DEHAM",
+    "country": "DE",
+    "year": 2024,
+    "nofvessels": 6785,
+    "gross_tonnage__gt_thousand": 233686
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "portvesselsbytype.92406",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.98052979,
+     53.54150391
+    ]
+   },
+   "geometry_name": "the_geom",
+   "properties": {
+    "id": 54,
+    "port": "Hamburg",
+    "port_id": "DEHAM",
+    "country": "DE",
+    "year": 2023,
+    "nofvessels": 6901,
+    "gross_tonnage__gt_thousand": 256048
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "portvesselsbytype.103190",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.15393066,
+     54.32409668
+    ]
+   },
+   "geometry_name": "the_geom",
+   "properties": {
+    "id": 67,
+    "port": "Kiel",
+    "port_id": "DEKEL",
+    "country": "DE",
+    "year": 2025,
+    "nofvessels": 300,
+    "gross_tonnage__gt_thousand": 14684
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "portvesselsbytype.103044",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.15393066,
+     54.32409668
+    ]
+   },
+   "geometry_name": "the_geom",
+   "properties": {
+    "id": 67,
+    "port": "Kiel",
+    "port_id": "DEKEL",
+    "country": "DE",
+    "year": 2024,
+    "nofvessels": 1277,
+    "gross_tonnage__gt_thousand": 76415
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "portvesselsbytype.102898",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.15393066,
+     54.32409668
+    ]
+   },
+   "geometry_name": "the_geom",
+   "properties": {
+    "id": 67,
+    "port": "Kiel",
+    "port_id": "DEKEL",
+    "country": "DE",
+    "year": 2023,
+    "nofvessels": 1233,
+    "gross_tonnage__gt_thousand": 69160
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "portvesselsbytype.127895",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.137799,
+     54.093063
+    ]
+   },
+   "geometry_name": "the_geom",
+   "properties": {
+    "id": 103,
+    "port": "Rostock",
+    "port_id": "DERSK",
+    "country": "DE",
+    "year": 2025,
+    "nofvessels": 1829,
+    "gross_tonnage__gt_thousand": 39473
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "portvesselsbytype.127727",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.137799,
+     54.093063
+    ]
+   },
+   "geometry_name": "the_geom",
+   "properties": {
+    "id": 103,
+    "port": "Rostock",
+    "port_id": "DERSK",
+    "country": "DE",
+    "year": 2024,
+    "nofvessels": 7783,
+    "gross_tonnage__gt_thousand": 175085
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "portvesselsbytype.127559",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.137799,
+     54.093063
+    ]
+   },
+   "geometry_name": "the_geom",
+   "properties": {
+    "id": 103,
+    "port": "Rostock",
+    "port_id": "DERSK",
+    "country": "DE",
+    "year": 2023,
+    "nofvessels": 7661,
+    "gross_tonnage__gt_thousand": 168954
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "portvesselsbytype.155126",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.22221062,
+     56.14686094
+    ]
+   },
+   "geometry_name": "the_geom",
+   "properties": {
+    "id": 127,
+    "port": "Århus",
+    "port_id": "DKAAR",
+    "country": "DK",
+    "year": 2025,
+    "nofvessels": 4703,
+    "gross_tonnage__gt_thousand": 56089
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "portvesselsbytype.154990",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.22221062,
+     56.14686094
+    ]
+   },
+   "geometry_name": "the_geom",
+   "properties": {
+    "id": 127,
+    "port": "Århus",
+    "port_id": "DKAAR",
+    "country": "DK",
+    "year": 2024,
+    "nofvessels": 6467,
+    "gross_tonnage__gt_thousand": 71509
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "portvesselsbytype.154854",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.22221062,
+     56.14686094
+    ]
+   },
+   "geometry_name": "the_geom",
+   "properties": {
+    "id": 127,
+    "port": "Århus",
+    "port_id": "DKAAR",
+    "country": "DK",
+    "year": 2023,
+    "nofvessels": 6714,
+    "gross_tonnage__gt_thousand": 74117
+   }
+  }
+ ],
+ "totalFeatures": 2691,
+ "numberMatched": 2691,
+ "numberReturned": 18,
+ "timeStamp": "2026-12-18T22:23:18.746Z",
+ "crs": {
+  "type": "name",
+  "properties": {
+   "name": "urn:ogc:def:crs:EPSG::4326"
+  }
+ }
+}

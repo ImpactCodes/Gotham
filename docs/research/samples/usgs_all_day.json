@@ -1,0 +1,141 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "generated": 1797540877000,
+  "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson",
+  "title": "USGS All Earthquakes, Past Day",
+  "status": 200,
+  "api": "2.8.2",
+  "count": 224
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 2.2,
+    "place": "34 km NNE of Chase, Alaska",
+    "time": 1797539957253,
+    "updated": 1797540132791,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yyazar",
+    "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026yyazar.geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "automatic",
+    "tsunami": 0,
+    "sig": 74,
+    "net": "ak",
+    "code": "a2026yyazar",
+    "ids": ",aka2026yyazar,",
+    "sources": ",ak,",
+    "types": ",origin,phase-data,",
+    "nst": 27,
+    "dmin": 0.4,
+    "rms": 0.9,
+    "gap": 126,
+    "magType": "ml",
+    "type": "earthquake",
+    "title": "M 2.2 - 34 km NNE of Chase, Alaska"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -149.734,
+     62.71,
+     56.7
+    ]
+   },
+   "id": "aka2026yyazar"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 1.3,
+    "place": "99 km N of Karluk, Alaska",
+    "time": 1797539461170,
+    "updated": 1797539512919,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yyashd",
+    "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026yyashd.geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "automatic",
+    "tsunami": 0,
+    "sig": 26,
+    "net": "ak",
+    "code": "a2026yyashd",
+    "ids": ",aka2026yyashd,",
+    "sources": ",ak,",
+    "types": ",origin,phase-data,",
+    "nst": 6,
+    "dmin": 0,
+    "rms": 0.3,
+    "gap": 172,
+    "magType": "ml",
+    "type": "earthquake",
+    "title": "M 1.3 - 99 km N of Karluk, Alaska"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -154.619,
+     58.462,
+     5
+    ]
+   },
+   "id": "aka2026yyashd"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 1.1,
+    "place": "53 km E of Anderson, Alaska",
+    "time": 1797538932546,
+    "updated": 1797539002059,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yyakqq",
+    "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026yyakqq.geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "automatic",
+    "tsunami": 0,
+    "sig": 19,
+    "net": "ak",
+    "code": "a2026yyakqq",
+    "ids": ",aka2026yyakqq,",
+    "sources": ",ak,",
+    "types": ",origin,phase-data,",
+    "nst": 6,
+    "dmin": 0.2,
+    "rms": 0.3,
+    "gap": 142,
+    "magType": "ml",
+    "type": "earthquake",
+    "title": "M 1.1 - 53 km E of Anderson, Alaska"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -148.088,
+     64.319,
+     15.8
+    ]
+   },
+   "id": "aka2026yyakqq"
+  }
+ ],
+ "bbox": [
+  -177.5108,
+  -58.9473,
+  -1.4,
+  178.2484,
+  64.612,
+  511.107
+ ]
+}

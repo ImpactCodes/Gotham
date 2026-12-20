@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="de" data-theme="gotham" data-density="compact">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <title>GOTHAM Hülle – Prüfseite</title>
+    <style>
+      html, body { margin: 0; height: 100%; background: #090b0d; }
+      #boot { position: fixed; inset: 0; z-index: 6000; background: #000; }
+      #boot img { position: absolute; top: 34vh; left: 50%; width: auto; height: 76px; transform: translate(-50%, -50%); }
+    </style>
+  </head>
+  <body>
+    <!-- Prüfseite der Hülle: registriert Prüfansichten und Prüfpanels nur in dieser Seite. Nicht Teil der Anwendung. -->
+    <div id="boot" aria-hidden="true"><img src="/brand/symbol.svg" alt="" /></div>
+    <div id="root"></div>
+    <script type="module" src="./main.tsx"></script>
+  </body>
+</html>

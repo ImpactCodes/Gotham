@@ -1,0 +1,296 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "windfarmspoly.177",
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        6.43666727,
+        53.6925
+       ],
+       [
+        6.51,
+        53.70283327
+       ],
+       [
+        6.51433255,
+        53.69233291
+       ],
+       [
+        6.44083273,
+        53.68199964
+       ],
+       [
+        6.43666727,
+        53.6925
+       ]
+      ]
+     ]
+    ]
+   },
+   "geometry_name": "the_geom",
+   "properties": {
+    "country": "Germany",
+    "name": "Riffgat",
+    "n_turbines": 30,
+    "power_mw": 113.4,
+    "status": "Production",
+    "type_inst": "Grounded",
+    "updateyear": "2026",
+    "year": "2014",
+    "dist_coast": 14365.9512163,
+    "area_sqkm": 5.99060934899,
+    "notes": null,
+    "shape_leng": 0.170935298327,
+    "shape_area": 0.000814803483371
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "windfarmspoly.168",
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        6.623278,
+        54
+       ],
+       [
+        6.619837,
+        54.000342
+       ],
+       [
+        6.594488,
+        54.000337
+       ],
+       [
+        6.593498,
+        54.02166
+       ],
+       [
+        6.618342,
+        54.021681
+       ],
+       [
+        6.619318,
+        54.007498
+       ],
+       [
+        6.623278,
+        54
+       ]
+      ]
+     ]
+    ]
+   },
+   "geometry_name": "the_geom",
+   "properties": {
+    "country": "Germany",
+    "name": "Alpha Ventus",
+    "n_turbines": 6,
+    "power_mw": 30,
+    "status": "Production",
+    "type_inst": "Grounded",
+    "updateyear": "2026",
+    "year": "2009",
+    "dist_coast": 40516.418946,
+    "area_sqkm": 3.99427913833,
+    "notes": null,
+    "shape_leng": 0.0976929558718,
+    "shape_area": 0.000547384379743
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "windfarmspoly.594",
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        5.76073246,
+        54.64499909
+       ],
+       [
+        5.76040859,
+        54.64479712
+       ],
+       [
+        5.76010675,
+        54.64458398
+       ],
+       [
+        5.75982861,
+        54.64436094
+       ],
+       [
+        5.75957408,
+        54.64412794
+       ],
+       [
+        5.64512125,
+        54.53124063
+       ],
+       [
+        5.53175149,
+        54.58249422
+       ],
+       [
+        5.65763,
+        54.7059
+       ],
+       [
+        5.76073246,
+        54.64499909
+       ]
+      ]
+     ]
+    ]
+   },
+   "geometry_name": "the_geom",
+   "properties": {
+    "country": "Germany",
+    "name": "N-9.4",
+    "n_turbines": null,
+    "power_mw": 1000,
+    "status": "Planned",
+    "type_inst": null,
+    "updateyear": "2026",
+    "year": "2032",
+    "dist_coast": 118811.890748,
+    "area_sqkm": 140.898151403,
+    "notes": null,
+    "shape_leng": 0.58265253474,
+    "shape_area": 0.0195903363137
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "windfarmspoly.176",
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        6.13333273,
+        54.3777776
+       ],
+       [
+        6.1333327,
+        54.4369439
+       ],
+       [
+        6.22222242,
+        54.3777776
+       ],
+       [
+        6.29166637,
+        54.32916637
+       ],
+       [
+        6.1334001,
+        54.3289696
+       ],
+       [
+        6.13333273,
+        54.3777776
+       ]
+      ]
+     ]
+    ]
+   },
+   "geometry_name": "the_geom",
+   "properties": {
+    "country": "Germany",
+    "name": "EnBW He Dreiht",
+    "n_turbines": 64,
+    "power_mw": 960,
+    "status": "Approved",
+    "type_inst": "Grounded",
+    "updateyear": "2026",
+    "year": null,
+    "dist_coast": 82993.6474815,
+    "area_sqkm": 62.6028113856,
+    "notes": null,
+    "shape_leng": 0.457788450596,
+    "shape_area": 0.00865249219363
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "windfarmspoly.442",
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        13.92148616,
+        54.78922142
+       ],
+       [
+        13.8267623,
+        54.8079391
+       ],
+       [
+        13.801401,
+        54.813941
+       ],
+       [
+        13.801403,
+        54.850604
+       ],
+       [
+        13.81517647,
+        54.85651158
+       ],
+       [
+        13.8972405,
+        54.8606225
+       ],
+       [
+        13.92148616,
+        54.78922142
+       ]
+      ]
+     ]
+    ]
+   },
+   "geometry_name": "the_geom",
+   "properties": {
+    "country": "Germany",
+    "name": "Baltic Eagle",
+    "n_turbines": 83,
+    "power_mw": 476,
+    "status": "Construction",
+    "type_inst": "Grounded",
+    "updateyear": "2026",
+    "year": null,
+    "dist_coast": 27642.9587777,
+    "area_sqkm": 42.9643005919,
+    "notes": null,
+    "shape_leng": 0.331839500119,
+    "shape_area": 0.00600526723091
+   }
+  }
+ ],
+ "totalFeatures": 93,
+ "numberMatched": 93,
+ "numberReturned": 5,
+ "timeStamp": "2026-12-18T22:22:52.641Z",
+ "crs": {
+  "type": "name",
+  "properties": {
+   "name": "urn:ogc:def:crs:EPSG::4326"
+  }
+ }
+}

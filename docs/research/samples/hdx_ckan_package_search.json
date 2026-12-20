@@ -1,0 +1,31 @@
+{
+ "name": "ucdp-data-for-burundi",
+ "title": "Burundi - Data on Conflict Events",
+ "license_id": "cc-by-igo",
+ "dataset_date": "[1990-08-13T00:00:00 TO 2024-12-28T23:59:59]",
+ "last_modified": "2026-03-01T20:33:06.508820",
+ "organization": {
+  "id": "hdx",
+  "name": "hdx",
+  "title": "HDX",
+  "type": "organization",
+  "description": "The Humanitarian Data Exchange (HDX) is an open data sharing platform managed by the United Nations Office for the Coordination of Humanitarian Affairs. The HDX organization is managed by the HDX data team and is used to share data on behalf of a number of partners",
+  "image_url": "http://labs.reliefweb.int/img/rw-thumbnail-hdx.png",
+  "created": "2014-04-02T12:19:44.486326",
+  "is_organization": true,
+  "approval_status": "approved",
+  "state": "active"
+ }
+}
+[
+ {
+  "alt_url": "https://data.humdata.org/dataset/fa63c060-d52a-4165-bd92-02d59cb37707/resource/aee3a96d-d17f-42d1-944f-04e52cdea69d/download/",
+  "cache_last_updated": null,
+  "cache_url": null,
+  "created": "2019-09-16T10:14:51.506248",
+  "dataset_preview_enabled": false,
+  "datastore_active": false,
+  "description": "UCDP Georeferenced Event Data",
+  "download_url": "https://data.humdata.org/dataset/fa63c060-d52a-4165-bd92-02d59cb37707/resource/aee3a96d-d17f-42d1-944f-04e52cdea69d/download/conflict_data_bdi.csv",
+  "format": "CSV",
+  "fs_check_info": "[{\"state\": \"processing\", \"message\": \"The processing of the file structure check has started\", \"timestamp\": \"2025-10-20T02:21:18.671459\"}, {\"state\": \"success\", \"message\": \"File structure check completed\", \"timestamp\": \"2025-10-20T02:21:21.101004\", \"sheet_changes\": [], \"hxl_proxy_response\": {\"url_or_filename\": \"https://data.humdata.org/dataset/fa63c060-d52a-4165-bd92-02d59cb37707/resource/aee3a96d-d17f-42d1-944f-04e52cdea69d/download/conflict_data_bdi.csv\", \"format\": \"CSV\", \"sheets\": [{\"name\": \"__DEFAULT__\", \"nrows\": 3093, \"ncols\": 50, \"is_hidden\": false, \"has_merged_cells\": false, \"is_hxlated\": true, \"header_hash\": \"2d38381d9c95e151512936ba983ccfa6\", \"hxl_header_hash\": \"4c7f2bfb189344615b47e9f8cd295dae\", \"headers\": [\"id\", \"relid\", \"year\", \"active_year\", \"code_status\", \"type_of_violence\", \"conflict_dset_id\", \"conflict_new_id\", \"conflict_name\", \"d

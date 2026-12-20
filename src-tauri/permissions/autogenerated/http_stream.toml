@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-http-stream"
+description = "Enables the http_stream command without any pre-configured scope."
+commands.allow = ["http_stream"]
+
+[[permission]]
+identifier = "deny-http-stream"
+description = "Denies the http_stream command without any pre-configured scope."
+commands.deny = ["http_stream"]

@@ -1,0 +1,134 @@
+{
+ "fields": [
+  {
+   "id": "_id",
+   "type": "int"
+  },
+  {
+   "id": "REC_ID",
+   "type": "int4"
+  },
+  {
+   "id": "IMAGEURL",
+   "type": "text"
+  },
+  {
+   "id": "REFURL1",
+   "type": "text"
+  },
+  {
+   "id": "DIRECTION1",
+   "type": "text"
+  },
+  {
+   "id": "REFURL2",
+   "type": "text"
+  },
+  {
+   "id": "DIRECTION2",
+   "type": "text"
+  },
+  {
+   "id": "MAINROAD",
+   "type": "text"
+  },
+  {
+   "id": "CROSSROAD",
+   "type": "text"
+  },
+  {
+   "id": "OBJECTID",
+   "type": "text"
+  },
+  {
+   "id": "REFURL3",
+   "type": "text"
+  },
+  {
+   "id": "DIRECTION3",
+   "type": "text"
+  },
+  {
+   "id": "REFURL4",
+   "type": "text"
+  },
+  {
+   "id": "DIRECTION4",
+   "type": "text"
+  },
+  {
+   "id": "geometry",
+   "type": "text"
+  }
+ ],
+ "records": [
+  [
+   1,
+   8001,
+   "https://opendata.toronto.ca/transportation/tmc/rescucameraimages/CameraImages/loc8001.jpg",
+   "http://opendata.toronto.ca/transportation/tmc/rescucameraimages/ComparisonImages/loc8001n.jpg",
+   "North",
+   "http://opendata.toronto.ca/transportation/tmc/rescucameraimages/ComparisonImages/loc8001e.jpg",
+   "East",
+   "YORK ST",
+   "BREMNER BLVD / RAPTORS WAY",
+   "1",
+   "http://opendata.toronto.ca/transportation/tmc/rescucameraimages/ComparisonImages/loc8001s.jpg",
+   "South",
+   "http://opendata.toronto.ca/transportation/tmc/rescucameraimages/ComparisonImages/loc8001w.jpg",
+   "West",
+   "{\"type\": \"Point\", \"coordinates\": [-79.3813860009273, 43.6431200069527]}"
+  ],
+  [
+   2,
+   8002,
+   "https://opendata.toronto.ca/transportation/tmc/rescucameraimages/CameraImages/loc8002.jpg",
+   "http://opendata.toronto.ca/transportation/tmc/rescucameraimages/ComparisonImages/loc8002n.jpg",
+   "North",
+   "http://opendata.toronto.ca/transportation/tmc/rescucameraimages/ComparisonImages/loc8002e.jpg",
+   "East",
+   "LOWER SIMCOE ST",
+   "BREMNER BLVD",
+   "2",
+   "http://opendata.toronto.ca/transportation/tmc/rescucameraimages/ComparisonImages/loc8002s.jpg",
+   "South",
+   "http://opendata.toronto.ca/transportation/tmc/rescucameraimages/ComparisonImages/loc8002w.jpg",
+   "West",
+   "{\"type\": \"Point\", \"coordinates\": [-79.3840680012892, 43.6422200016549]}"
+  ],
+  [
+   3,
+   8003,
+   "https://opendata.toronto.ca/transportation/tmc/rescucameraimages/CameraImages/loc8003.jpg",
+   "http://opendata.toronto.ca/transportation/tmc/rescucameraimages/ComparisonImages/loc8003n.jpg",
+   "North",
+   "http://opendata.toronto.ca/transportation/tmc/rescucameraimages/ComparisonImages/loc8003e.jpg",
+   "East",
+   "JARVIS ST",
+   "FRONT ST E / LOWER JARVIS ST",
+   "3",
+   "http://opendata.toronto.ca/transportation/tmc/rescucameraimages/ComparisonImages/loc8003s.jpg",
+   "South",
+   "http://opendata.toronto.ca/transportation/tmc/rescucameraimages/ComparisonImages/loc8003w.jpg",
+   "West",
+   "{\"type\": \"Point\", \"coordinates\": [-79.3712669943727, 43.6494610001075]}"
+  ],
+  [
+   4,
+   8004,
+   "https://opendata.toronto.ca/transportation/tmc/rescucameraimages/CameraImages/loc8004.jpg",
+   "http://opendata.toronto.ca/transportation/tmc/rescucameraimages/ComparisonImages/loc8004n.jpg",
+   "North",
+   "http://opendata.toronto.ca/transportation/tmc/rescucameraimages/ComparisonImages/loc8004e.jpg",
+   "East",
+   "UNIVERSITY AVE",
+   "FRONT ST W / YORK ST",
+   "4",
+   "http://opendata.toronto.ca/transportation/tmc/rescucameraimages/ComparisonImages/loc8004s.jpg",
+   "South",
+   "http://opendata.toronto.ca/transportation/tmc/rescucameraimages/ComparisonImages/loc8004w.jpg",
+   "West",
+   "{\"type\": \"Point\", \"coordinates\": [-79.3825739992347, 43.6451529957272]}"
+  ]
+ ]
+}

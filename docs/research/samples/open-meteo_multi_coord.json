@@ -1,0 +1,45 @@
+[
+ {
+  "latitude": 52.512604,
+  "longitude": 13.419517,
+  "generationtime_ms": 0.0795125961303711,
+  "utc_offset_seconds": 3600,
+  "timezone": "Europe/Berlin",
+  "timezone_abbreviation": "GMT+1",
+  "elevation": 38,
+  "current_units": {
+   "time": "iso8601",
+   "interval": "seconds",
+   "temperature_2m": "°C",
+   "wind_speed_10m": "km/h"
+  },
+  "current": {
+   "time": "2026-12-17T21:45",
+   "interval": 900,
+   "temperature_2m": 7.8,
+   "wind_speed_10m": 5.9
+  }
+ },
+ {
+  "latitude": 48.12743,
+  "longitude": 11.576928,
+  "generationtime_ms": 0.05602836608886719,
+  "utc_offset_seconds": 3600,
+  "timezone": "Europe/Berlin",
+  "timezone_abbreviation": "GMT+1",
+  "elevation": 524,
+  "location_id": 1,
+  "current_units": {
+   "time": "iso8601",
+   "interval": "seconds",
+   "temperature_2m": "°C",
+   "wind_speed_10m": "km/h"
+  },
+  "current": {
+   "time": "2026-12-17T21:45",
+   "interval": 900,
+   "temperature_2m": 3.9,
+   "wind_speed_10m": 4.4
+  }
+ }
+]

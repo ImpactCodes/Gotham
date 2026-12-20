@@ -1,0 +1,522 @@
+{
+ "note": "Echte Einträge aus GET /webcams/api/v3/webcams?countries=DE&sortKey=popularity (19.12.2026), Auswahl für Dublettentests; die ersten vier sind Dubletten, die letzten vier verschiedene Kameras am selben Ort",
+ "total": 8,
+ "webcams": [
+  {
+   "categories": [
+    {
+     "id": "port",
+     "name": "Hafen"
+    },
+    {
+     "id": "meteo",
+     "name": "Wetter"
+    }
+   ],
+   "images": {
+    "current": {
+     "icon": "https://imgproxy.windy.com/_/icon/plain/current/1575671540/original.jpg?v=2",
+     "preview": "https://imgproxy.windy.com/_/preview/plain/current/1575671540/original.jpg?v=2",
+     "thumbnail": "https://imgproxy.windy.com/_/thumbnail/plain/current/1575671540/original.jpg?v=2"
+    },
+    "daylight": {
+     "icon": "https://imgproxy.windy.com/_/icon/plain/daylight/1575671540/original.jpg?v=2",
+     "preview": "https://imgproxy.windy.com/_/preview/plain/daylight/1575671540/original.jpg?v=2",
+     "thumbnail": "https://imgproxy.windy.com/_/thumbnail/plain/daylight/1575671540/original.jpg?v=2"
+    },
+    "sizes": {
+     "icon": {
+      "height": 48,
+      "width": 48
+     },
+     "preview": {
+      "height": 224,
+      "width": 400
+     },
+     "thumbnail": {
+      "height": 112,
+      "width": 200
+     }
+    }
+   },
+   "lastUpdatedOn": "2026-12-19T00:35:06.000Z",
+   "location": {
+    "city": "Brunsbüttel",
+    "continent": "Europa",
+    "continent_code": "EU",
+    "country": "Deutschland",
+    "country_code": "DE",
+    "latitude": 53.89291,
+    "longitude": 9.14513,
+    "region": "Schleswig-Holstein",
+    "region_code": "DE.10"
+   },
+   "player": {
+    "day": "https://webcams.windy.com/webcams/public/embed/player/1575671540/day",
+    "lifetime": "https://webcams.windy.com/webcams/public/embed/player/1575671540/lifetime",
+    "month": "https://webcams.windy.com/webcams/public/embed/player/1575671540/month",
+    "year": "https://webcams.windy.com/webcams/public/embed/player/1575671540/year"
+   },
+   "status": "active",
+   "title": "Brunsbüttel: Brunsbüttel-Süd: Livespotting - Webcam am Nord-Ostsee Kanal an der Schleuse Brunsbüttel",
+   "urls": {
+    "detail": "https://windy.com/webcams/1575671540",
+    "edit": "https://webcams-admin.windy.com/webcams/1575671540",
+    "provider": "http://www.kiel-canal.de/webcam"
+   },
+   "viewCount": 108293,
+   "webcamId": 1575671540
+  },
+  {
+   "categories": [
+    {
+     "id": "city",
+     "name": "Stadt"
+    },
+    {
+     "id": "meteo",
+     "name": "Wetter"
+    }
+   ],
+   "images": {
+    "current": {
+     "icon": "https://imgproxy.windy.com/_/icon/plain/current/1545427557/original.jpg?v=2",
+     "preview": "https://imgproxy.windy.com/_/preview/plain/current/1545427557/original.jpg?v=2",
+     "thumbnail": "https://imgproxy.windy.com/_/thumbnail/plain/current/1545427557/original.jpg?v=2"
+    },
+    "daylight": {
+     "icon": "https://imgproxy.windy.com/_/icon/plain/daylight/1545427557/original.jpg?v=2",
+     "preview": "https://imgproxy.windy.com/_/preview/plain/daylight/1545427557/original.jpg?v=2",
+     "thumbnail": "https://imgproxy.windy.com/_/thumbnail/plain/daylight/1545427557/original.jpg?v=2"
+    },
+    "sizes": {
+     "icon": {
+      "height": 48,
+      "width": 48
+     },
+     "preview": {
+      "height": 224,
+      "width": 400
+     },
+     "thumbnail": {
+      "height": 112,
+      "width": 200
+     }
+    }
+   },
+   "lastUpdatedOn": "2026-12-19T00:32:06.000Z",
+   "location": {
+    "city": "Osterby",
+    "continent": "Europa",
+    "continent_code": "EU",
+    "country": "Deutschland",
+    "country_code": "DE",
+    "latitude": 54.78129,
+    "longitude": 9.434,
+    "region": "Schleswig-Holstein",
+    "region_code": "DE.10"
+   },
+   "player": {
+    "day": "https://webcams.windy.com/webcams/public/embed/player/1545427557/day",
+    "lifetime": "https://webcams.windy.com/webcams/public/embed/player/1545427557/lifetime",
+    "month": "https://webcams.windy.com/webcams/public/embed/player/1545427557/month",
+    "year": "https://webcams.windy.com/webcams/public/embed/player/1545427557/year"
+   },
+   "status": "active",
+   "title": "Osterby › Nordosten: St. Nikolai Kirche zu Flensburg der Ev.-Luth. St. Nikolai-Kirchengemeinde Flensburg",
+   "urls": {
+    "detail": "https://windy.com/webcams/1545427557",
+    "edit": "https://webcams-admin.windy.com/webcams/1545427557",
+    "provider": "https://www.foto-webcam.eu/webcam/flensburg/"
+   },
+   "viewCount": 115817,
+   "webcamId": 1545427557
+  },
+  {
+   "categories": [
+    {
+     "id": "coast",
+     "name": "Küste"
+    },
+    {
+     "id": "meteo",
+     "name": "Wetter"
+    }
+   ],
+   "images": {
+    "current": {
+     "icon": "https://imgproxy.windy.com/_/icon/plain/current/1330251610/original.jpg?v=2",
+     "preview": "https://imgproxy.windy.com/_/preview/plain/current/1330251610/original.jpg?v=2",
+     "thumbnail": "https://imgproxy.windy.com/_/thumbnail/plain/current/1330251610/original.jpg?v=2"
+    },
+    "daylight": {
+     "icon": "https://imgproxy.windy.com/_/icon/plain/daylight/1330251610/original.jpg?v=2",
+     "preview": "https://imgproxy.windy.com/_/preview/plain/daylight/1330251610/original.jpg?v=2",
+     "thumbnail": "https://imgproxy.windy.com/_/thumbnail/plain/daylight/1330251610/original.jpg?v=2"
+    },
+    "sizes": {
+     "icon": {
+      "height": 48,
+      "width": 48
+     },
+     "preview": {
+      "height": 224,
+      "width": 400
+     },
+     "thumbnail": {
+      "height": 112,
+      "width": 200
+     }
+    }
+   },
+   "lastUpdatedOn": "2026-12-19T00:10:21.000Z",
+   "location": {
+    "city": "Norderney",
+    "continent": "Europa",
+    "continent_code": "EU",
+    "country": "Deutschland",
+    "country_code": "DE",
+    "latitude": 53.70964,
+    "longitude": 7.14266,
+    "region": "Niedersachsen",
+    "region_code": "DE.06"
+   },
+   "player": {
+    "day": "https://webcams.windy.com/webcams/public/embed/player/1330251610/day",
+    "lifetime": "https://webcams.windy.com/webcams/public/embed/player/1330251610/lifetime",
+    "month": "https://webcams.windy.com/webcams/public/embed/player/1330251610/month",
+    "year": "https://webcams.windy.com/webcams/public/embed/player/1330251610/year"
+   },
+   "status": "active",
+   "title": "Norderney › Nordwesten: Busetief - Strandpromenade",
+   "urls": {
+    "detail": "https://windy.com/webcams/1330251610",
+    "edit": "https://webcams-admin.windy.com/webcams/1330251610",
+    "provider": "https://www.foto-webcam.eu/webcam/norderney/"
+   },
+   "viewCount": 265222,
+   "webcamId": 1330251610
+  },
+  {
+   "categories": [
+    {
+     "id": "meteo",
+     "name": "Wetter"
+    },
+    {
+     "id": "building",
+     "name": "Gebäude"
+    }
+   ],
+   "images": {
+    "current": {
+     "icon": "https://imgproxy.windy.com/_/icon/plain/current/1184405183/original.jpg?v=2",
+     "preview": "https://imgproxy.windy.com/_/preview/plain/current/1184405183/original.jpg?v=2",
+     "thumbnail": "https://imgproxy.windy.com/_/thumbnail/plain/current/1184405183/original.jpg?v=2"
+    },
+    "daylight": {
+     "icon": "https://imgproxy.windy.com/_/icon/plain/daylight/1184405183/original.jpg?v=2",
+     "preview": "https://imgproxy.windy.com/_/preview/plain/daylight/1184405183/original.jpg?v=2",
+     "thumbnail": "https://imgproxy.windy.com/_/thumbnail/plain/daylight/1184405183/original.jpg?v=2"
+    },
+    "sizes": {
+     "icon": {
+      "height": 48,
+      "width": 48
+     },
+     "preview": {
+      "height": 224,
+      "width": 400
+     },
+     "thumbnail": {
+      "height": 112,
+      "width": 200
+     }
+    }
+   },
+   "lastUpdatedOn": "2026-12-19T00:31:50.000Z",
+   "location": {
+    "city": "Fürstenfeldbruck",
+    "continent": "Europa",
+    "continent_code": "EU",
+    "country": "Deutschland",
+    "country_code": "DE",
+    "latitude": 48.1703,
+    "longitude": 11.24704,
+    "region": "Bayern",
+    "region_code": "DE.02"
+   },
+   "player": {
+    "day": "https://webcams.windy.com/webcams/public/embed/player/1184405183/day",
+    "lifetime": "https://webcams.windy.com/webcams/public/embed/player/1184405183/lifetime",
+    "month": "https://webcams.windy.com/webcams/public/embed/player/1184405183/month",
+    "year": "https://webcams.windy.com/webcams/public/embed/player/1184405183/year"
+   },
+   "status": "active",
+   "title": "Fürstenfeldbruck › Osten: Kulturwerkstatt House 10 - Kloster Fürstenfeld - Church of the Assumption of the Virgin Mary",
+   "urls": {
+    "detail": "https://windy.com/webcams/1184405183",
+    "edit": "https://webcams-admin.windy.com/webcams/1184405183",
+    "provider": "https://www.foto-webcam.eu/webcam/fuerstenfeld/"
+   },
+   "viewCount": 145017,
+   "webcamId": 1184405183
+  },
+  {
+   "categories": [
+    {
+     "id": "city",
+     "name": "Stadt"
+    },
+    {
+     "id": "building",
+     "name": "Gebäude"
+    }
+   ],
+   "images": {
+    "current": {
+     "icon": "https://imgproxy.windy.com/_/icon/plain/current/1171306955/original.jpg?v=2",
+     "preview": "https://imgproxy.windy.com/_/preview/plain/current/1171306955/original.jpg?v=2",
+     "thumbnail": "https://imgproxy.windy.com/_/thumbnail/plain/current/1171306955/original.jpg?v=2"
+    },
+    "daylight": {
+     "icon": "https://imgproxy.windy.com/_/icon/plain/daylight/1171306955/original.jpg?v=2",
+     "preview": "https://imgproxy.windy.com/_/preview/plain/daylight/1171306955/original.jpg?v=2",
+     "thumbnail": "https://imgproxy.windy.com/_/thumbnail/plain/daylight/1171306955/original.jpg?v=2"
+    },
+    "sizes": {
+     "icon": {
+      "height": 48,
+      "width": 48
+     },
+     "preview": {
+      "height": 224,
+      "width": 400
+     },
+     "thumbnail": {
+      "height": 112,
+      "width": 200
+     }
+    }
+   },
+   "lastUpdatedOn": "2026-12-19T00:34:42.000Z",
+   "location": {
+    "city": "Köln",
+    "continent": "Europa",
+    "continent_code": "EU",
+    "country": "Deutschland",
+    "country_code": "DE",
+    "latitude": 50.93848,
+    "longitude": 6.95237,
+    "region": "Nordrhein-Westfalen",
+    "region_code": "DE.07"
+   },
+   "player": {
+    "day": "https://webcams.windy.com/webcams/public/embed/player/1171306955/day",
+    "lifetime": "https://webcams.windy.com/webcams/public/embed/player/1171306955/lifetime",
+    "month": "https://webcams.windy.com/webcams/public/embed/player/1171306955/month",
+    "year": "https://webcams.windy.com/webcams/public/embed/player/1171306955/year"
+   },
+   "status": "active",
+   "title": "Köln: Kölner Dom",
+   "urls": {
+    "detail": "https://windy.com/webcams/1171306955",
+    "edit": "https://webcams-admin.windy.com/webcams/1171306955",
+    "provider": "https://www1.wdr.de/archiv/domcam102.html"
+   },
+   "viewCount": 1173501,
+   "webcamId": 1171306955
+  },
+  {
+   "categories": [
+    {
+     "id": "port",
+     "name": "Hafen"
+    },
+    {
+     "id": "meteo",
+     "name": "Wetter"
+    }
+   ],
+   "images": {
+    "current": {
+     "icon": "https://imgproxy.windy.com/_/icon/plain/current/1210608049/original.jpg?v=2",
+     "preview": "https://imgproxy.windy.com/_/preview/plain/current/1210608049/original.jpg?v=2",
+     "thumbnail": "https://imgproxy.windy.com/_/thumbnail/plain/current/1210608049/original.jpg?v=2"
+    },
+    "daylight": {
+     "icon": "https://imgproxy.windy.com/_/icon/plain/daylight/1210608049/original.jpg?v=2",
+     "preview": "https://imgproxy.windy.com/_/preview/plain/daylight/1210608049/original.jpg?v=2",
+     "thumbnail": "https://imgproxy.windy.com/_/thumbnail/plain/daylight/1210608049/original.jpg?v=2"
+    },
+    "sizes": {
+     "icon": {
+      "height": 48,
+      "width": 48
+     },
+     "preview": {
+      "height": 224,
+      "width": 400
+     },
+     "thumbnail": {
+      "height": 112,
+      "width": 200
+     }
+    }
+   },
+   "lastUpdatedOn": "2026-12-19T00:34:36.000Z",
+   "location": {
+    "city": "unknown",
+    "continent": "Europa",
+    "continent_code": "EU",
+    "country": "Deutschland",
+    "country_code": "DE",
+    "latitude": 54.1764,
+    "longitude": 12.0932,
+    "region": "Mecklenburg-Vorpommern",
+    "region_code": "DE.12"
+   },
+   "player": {
+    "day": "https://webcams.windy.com/webcams/public/embed/player/1210608049/day",
+    "lifetime": "https://webcams.windy.com/webcams/public/embed/player/1210608049/lifetime",
+    "month": "https://webcams.windy.com/webcams/public/embed/player/1210608049/month",
+    "year": "https://webcams.windy.com/webcams/public/embed/player/1210608049/year"
+   },
+   "status": "active",
+   "title": "Ortsbeirat 1 : Diedrichshagen, Seebad Warnemünde: Warnemünde - Kreuzfahrtterminal",
+   "urls": {
+    "detail": "https://windy.com/webcams/1210608049",
+    "edit": "https://webcams-admin.windy.com/webcams/1210608049",
+    "provider": "https://www.rostock-port.de/livecam/webcam.html"
+   },
+   "viewCount": 149710,
+   "webcamId": 1210608049
+  },
+  {
+   "categories": [
+    {
+     "id": "port",
+     "name": "Hafen"
+    },
+    {
+     "id": "building",
+     "name": "Gebäude"
+    }
+   ],
+   "images": {
+    "current": {
+     "icon": "https://imgproxy.windy.com/_/icon/plain/current/1268565865/original.jpg?v=2",
+     "preview": "https://imgproxy.windy.com/_/preview/plain/current/1268565865/original.jpg?v=2",
+     "thumbnail": "https://imgproxy.windy.com/_/thumbnail/plain/current/1268565865/original.jpg?v=2"
+    },
+    "daylight": {
+     "icon": "https://imgproxy.windy.com/_/icon/plain/daylight/1268565865/original.jpg?v=2",
+     "preview": "https://imgproxy.windy.com/_/preview/plain/daylight/1268565865/original.jpg?v=2",
+     "thumbnail": "https://imgproxy.windy.com/_/thumbnail/plain/daylight/1268565865/original.jpg?v=2"
+    },
+    "sizes": {
+     "icon": {
+      "height": 48,
+      "width": 48
+     },
+     "preview": {
+      "height": 224,
+      "width": 400
+     },
+     "thumbnail": {
+      "height": 112,
+      "width": 200
+     }
+    }
+   },
+   "lastUpdatedOn": "2026-12-19T00:30:43.000Z",
+   "location": {
+    "city": "unknown",
+    "continent": "Europa",
+    "continent_code": "EU",
+    "country": "Deutschland",
+    "country_code": "DE",
+    "latitude": 54.1809,
+    "longitude": 12.09569,
+    "region": "Mecklenburg-Vorpommern",
+    "region_code": "DE.12"
+   },
+   "player": {
+    "day": "https://webcams.windy.com/webcams/public/embed/player/1268565865/day",
+    "lifetime": "https://webcams.windy.com/webcams/public/embed/player/1268565865/lifetime",
+    "month": "https://webcams.windy.com/webcams/public/embed/player/1268565865/month",
+    "year": "https://webcams.windy.com/webcams/public/embed/player/1268565865/year"
+   },
+   "status": "active",
+   "title": "Ortsbeirat 2 : Hinrichshagen, Hohe Düne, Markgrafenheide, Torfbrücke, Wiethagen: Warnemünde - Hohe Düne - Hafeneinfahrt",
+   "urls": {
+    "detail": "https://windy.com/webcams/1268565865",
+    "edit": "https://webcams-admin.windy.com/webcams/1268565865",
+    "provider": "https://hotel.hohe-duene.de/webcam/full/640x480_pier_osten.jpg"
+   },
+   "viewCount": 149665,
+   "webcamId": 1268565865
+  },
+  {
+   "categories": [
+    {
+     "id": "meteo",
+     "name": "Wetter"
+    }
+   ],
+   "images": {
+    "current": {
+     "icon": "https://imgproxy.windy.com/_/icon/plain/current/1195330772/original.jpg?v=2",
+     "preview": "https://imgproxy.windy.com/_/preview/plain/current/1195330772/original.jpg?v=2",
+     "thumbnail": "https://imgproxy.windy.com/_/thumbnail/plain/current/1195330772/original.jpg?v=2"
+    },
+    "daylight": {
+     "icon": "https://imgproxy.windy.com/_/icon/plain/daylight/1195330772/original.jpg?v=2",
+     "preview": "https://imgproxy.windy.com/_/preview/plain/daylight/1195330772/original.jpg?v=2",
+     "thumbnail": "https://imgproxy.windy.com/_/thumbnail/plain/daylight/1195330772/original.jpg?v=2"
+    },
+    "sizes": {
+     "icon": {
+      "height": 48,
+      "width": 48
+     },
+     "preview": {
+      "height": 224,
+      "width": 400
+     },
+     "thumbnail": {
+      "height": 112,
+      "width": 200
+     }
+    }
+   },
+   "lastUpdatedOn": "2026-12-19T00:34:18.000Z",
+   "location": {
+    "city": "Schmitten im Taunus",
+    "continent": "Europa",
+    "continent_code": "EU",
+    "country": "Deutschland",
+    "country_code": "DE",
+    "latitude": 50.23125,
+    "longitude": 8.45608,
+    "region": "Hessen",
+    "region_code": "DE.05"
+   },
+   "player": {
+    "day": "https://webcams.windy.com/webcams/public/embed/player/1195330772/day",
+    "lifetime": "https://webcams.windy.com/webcams/public/embed/player/1195330772/lifetime",
+    "month": "https://webcams.windy.com/webcams/public/embed/player/1195330772/month",
+    "year": "https://webcams.windy.com/webcams/public/embed/player/1195330772/year"
+   },
+   "status": "active",
+   "title": "Schmitten im Taunus › Nordosten: Großer Feldberg - Taunus",
+   "urls": {
+    "detail": "https://windy.com/webcams/1195330772",
+    "edit": "https://webcams-admin.windy.com/webcams/1195330772",
+    "provider": "https://www.taunus.info/webcam/webcam-grosser-feldberg"
+   },
+   "viewCount": 1175932,
+   "webcamId": 1195330772
+  }
+ ]
+}

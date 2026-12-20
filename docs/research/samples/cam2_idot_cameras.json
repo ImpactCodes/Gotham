@@ -1,0 +1,140 @@
+{
+ "objectIdFieldName": "OBJECTID",
+ "uniqueIdField": {
+  "name": "OBJECTID",
+  "isSystemMaintained": true
+ },
+ "globalIdFieldName": "",
+ "geometryType": "esriGeometryPoint",
+ "spatialReference": {
+  "wkid": 4326,
+  "latestWkid": 4326
+ },
+ "fields": [
+  {
+   "name": "OBJECTID",
+   "type": "esriFieldTypeOID",
+   "alias": "OBJECTID",
+   "sqlType": "sqlTypeOther",
+   "domain": null,
+   "defaultValue": null
+  },
+  {
+   "name": "ImgPath",
+   "type": "esriFieldTypeString",
+   "alias": "ImgPath",
+   "sqlType": "sqlTypeOther",
+   "length": 300,
+   "domain": null,
+   "defaultValue": null
+  },
+  {
+   "name": "CameraLocation",
+   "type": "esriFieldTypeString",
+   "alias": "CameraLocation",
+   "sqlType": "sqlTypeOther",
+   "length": 150,
+   "domain": null,
+   "defaultValue": null
+  },
+  {
+   "name": "CameraDirection",
+   "type": "esriFieldTypeString",
+   "alias": "CameraDirection",
+   "sqlType": "sqlTypeOther",
+   "length": 50,
+   "domain": null,
+   "defaultValue": null
+  },
+  {
+   "name": "SnapShot",
+   "type": "esriFieldTypeString",
+   "alias": "SnapShot",
+   "sqlType": "sqlTypeOther",
+   "length": 300,
+   "domain": null,
+   "defaultValue": null
+  },
+  {
+   "name": "TooOld",
+   "type": "esriFieldTypeString",
+   "alias": "TooOld",
+   "sqlType": "sqlTypeOther",
+   "length": 50,
+   "domain": null,
+   "defaultValue": null
+  },
+  {
+   "name": "AgeInMinutes",
+   "type": "esriFieldTypeString",
+   "alias": "AgeInMinutes",
+   "sqlType": "sqlTypeOther",
+   "length": 10,
+   "domain": null,
+   "defaultValue": null
+  }
+ ],
+ "exceededTransferLimit": true,
+ "features": [
+  {
+   "attributes": {
+    "OBJECTID": 1,
+    "ImgPath": "https://travelmidwest.com/showCamera?id=IL-IDOTD1-FS12B&direction=NONE",
+    "CameraLocation": "173rd St.",
+    "CameraDirection": "NONE",
+    "SnapShot": "https://cctv.travelmidwest.com/snapshots/IL-IDOTD1_1_Cook_NEB_I-57_4157651_-8774081_1_NONE.jpg",
+    "TooOld": "false",
+    "AgeInMinutes": "3"
+   },
+   "geometry": {
+    "x": -87.74081575268946,
+    "y": 41.57651779558778
+   }
+  },
+  {
+   "attributes": {
+    "OBJECTID": 2,
+    "ImgPath": "https://travelmidwest.com/showCamera?id=IL-IDOTD1-FS13&direction=NONE",
+    "CameraLocation": "175th St.",
+    "CameraDirection": "NONE",
+    "SnapShot": "https://cctv.travelmidwest.com/snapshots/IL-IDOTD1_1_Cook_NB_I-57_4157157_-8774312_1_NONE.jpg",
+    "TooOld": "false",
+    "AgeInMinutes": "2"
+   },
+   "geometry": {
+    "x": -87.7431257528842,
+    "y": 41.57157779460751
+   }
+  },
+  {
+   "attributes": {
+    "OBJECTID": 3,
+    "ImgPath": "https://travelmidwest.com/showCamera?id=IL-IDOTD1-BF02A&direction=NONE",
+    "CameraLocation": "103rd St.",
+    "CameraDirection": "NONE",
+    "SnapShot": "https://cctv.travelmidwest.com/snapshots/IL-IDOTD1_1_Cook_NB_I-94_4170725_-8759171_1_NONE.jpg",
+    "TooOld": "false",
+    "AgeInMinutes": "12"
+   },
+   "geometry": {
+    "x": -87.5917157216899,
+    "y": 41.70725782636696
+   }
+  },
+  {
+   "attributes": {
+    "OBJECTID": 4,
+    "ImgPath": "https://travelmidwest.com/showCamera?id=IL-IDOTD3-3078&direction=E",
+    "CameraLocation": "US 45/52 at 8000S",
+    "CameraDirection": "E",
+    "SnapShot": "https://cctv.travelmidwest.com/snapshots/IL-IDOTD3_3_Iroquois_SB_US-52_4100381_-8786771_1_E.jpg",
+    "TooOld": "false",
+    "AgeInMinutes": "2"
+   },
+   "geometry": {
+    "x": -87.86771673474406,
+    "y": 41.003814689086255
+   }
+  }
+ ]
+}

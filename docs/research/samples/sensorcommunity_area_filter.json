@@ -1,0 +1,72 @@
+[
+ {
+  "sampling_rate": null,
+  "id": 31731954979,
+  "sensor": {
+   "id": 73127,
+   "pin": "1",
+   "sensor_type": {
+    "id": 14,
+    "manufacturer": "Nova Fitness",
+    "name": "SDS011"
+   }
+  },
+  "location": {
+   "latitude": "52.49982540000",
+   "id": 61317,
+   "indoor": 0,
+   "longitude": "13.30467900000",
+   "exact_location": 1,
+   "country": "DE",
+   "altitude": "36.2"
+  },
+  "sensordatavalues": [
+   {
+    "id": 74383096323,
+    "value": "10.30",
+    "value_type": "P1"
+   },
+   {
+    "id": 74383096324,
+    "value": "4.20",
+    "value_type": "P2"
+   }
+  ],
+  "timestamp": "2026-12-17 20:55:01"
+ },
+ {
+  "sampling_rate": null,
+  "id": 31731954809,
+  "sensor": {
+   "id": 64413,
+   "pin": "1",
+   "sensor_type": {
+    "id": 14,
+    "manufacturer": "Nova Fitness",
+    "name": "SDS011"
+   }
+  },
+  "location": {
+   "latitude": "52.47797570000",
+   "id": 50736,
+   "indoor": 0,
+   "longitude": "13.38548270000",
+   "exact_location": 1,
+   "country": "DE",
+   "altitude": "46.7"
+  },
+  "sensordatavalues": [
+   {
+    "id": 74383095890,
+    "value": "721.70",
+    "value_type": "P1"
+   },
+   {
+    "id": 74383095892,
+    "value": "660.30",
+    "value_type": "P2"
+   }
+  ],
+  "timestamp": "2026-12-17 20:55:00"
+ }
+]

@@ -1,0 +1,51 @@
+{
+ "dataUpdatedTime": "2022-08-12T09:31:21.299259Z",
+ "ssnLocations": {
+  "type": "FeatureCollection",
+  "features": [
+   {
+    "locode": "DEHEI",
+    "type": "Feature",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      8.7,
+      49.41667
+     ]
+    },
+    "properties": {
+     "locode": "DEHEI",
+     "locationName": "Heidelberg",
+     "country": "Germany"
+    }
+   },
+   {
+    "locode": "DEHEN",
+    "type": "Feature",
+    "geometry": null,
+    "properties": {
+     "locode": "DEHEN",
+     "locationName": "Heilbronn",
+     "country": "Germany"
+    }
+   },
+   {
+    "locode": "DEHGE",
+    "type": "Feature",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      8.55,
+      54.56667
+     ]
+    },
+    "properties": {
+     "locode": "DEHGE",
+     "locationName": "Hooge",
+     "country": "Germany"
+    }
+   }
+  ],
+  "dataUpdatedTime": "2022-08-12T09:31:21.299259Z"
+ }
+}

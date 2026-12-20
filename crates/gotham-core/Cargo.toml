@@ -1,0 +1,42 @@
+[package]
+name = "gotham-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+tokio.workspace = true
+tokio-util.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+base64.workspace = true
+futures-util.workspace = true
+bytes.workspace = true
+rusqlite = { version = "0.44", default-features = false, features = ["bundled", "backup", "cache", "functions"] }
+reqwest = { version = "0.13", default-features = false, features = ["rustls-no-provider", "charset", "http2", "system-proxy", "gzip", "brotli"] }
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12", "logging"] }
+uuid = { version = "1", features = ["v4"] }
+sha2 = "0.11"
+sha1 = "0.11"
+hex = "0.4"
+zip = { version = "9", default-features = false, features = ["deflate-flate2-zlib-rs"] }
+keyring = "4"
+argon2 = "0.6"
+chacha20poly1305 = "0.11"
+strsim = "0.11"
+unicode-normalization = "0.1"
+dirs = "7"
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+getrandom = "0.4"
+parking_lot = "0.13"
+regex = "1"
+url = "2"
+open = "5"
+encoding_rs = "0.8"
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_Storage_FileSystem", "Win32_System_SystemInformation", "Win32_System_ProcessStatus", "Win32_System_Threading"] }
+
+[dev-dependencies]
+tempfile = "3"

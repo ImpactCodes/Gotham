@@ -1,0 +1,318 @@
+/* Webcams: Panel, Kachel, Fenster, Kamerawand, Ansicht. Präfix cam-. Nur Tokens, Maße über --u. */
+
+/* ── Gemeinsames ──────────────────────────────────────────────────────── */
+.cam-dot { display: inline-block; flex: none; width: calc(7 * var(--u)); height: calc(7 * var(--u)); border-radius: 50%; box-shadow: 0 0 0 1px var(--overlay); }
+.cam-status { display: inline-flex; align-items: center; gap: calc(6 * var(--u)); min-width: 0; color: var(--text); font: var(--fw-medium) var(--fs-xs) / 1.4 var(--font-mono); text-transform: uppercase; letter-spacing: 0.03em; white-space: nowrap; }
+.cam-kind {
+  position: absolute; top: calc(3 * var(--u)); left: calc(3 * var(--u)); z-index: 2; display: inline-flex; align-items: center; height: calc(14 * var(--u)); padding: 0 calc(4 * var(--u));
+  background: var(--overlay); border: 1px solid var(--line); border-radius: var(--radius-sm); color: var(--text-2);
+  font: var(--fw-strong) var(--fs-2xs) / 1 var(--font-mono); text-transform: uppercase; letter-spacing: 0.04em; white-space: nowrap; pointer-events: none;
+}
+.cam-kind.is-inline { position: static; }
+.cam-kind.is-live { color: var(--live); border-color: var(--accent-line); }
+.cam-kind.is-still { color: var(--info-text); border-color: var(--info-line); }
+.cam-kind.is-timelapse { color: var(--series-5); }
+.cam-raw { font-size: var(--fs-xs); color: var(--text-3); }
+.cam-meta { display: inline-flex; align-items: center; color: var(--text-3); }
+.cam-fav-on.ui-iconbtn, .cam-fav-on.ui-iconbtn.is-active { border-color: transparent; background: transparent; color: var(--warn); }
+.cam-fav-on.ui-iconbtn:hover { background: var(--hover); }
+.cam-fav-on .ui-icon { fill: currentColor; }
+.cam-city.ui-select { flex: none; width: calc(132 * var(--u)); }
+
+/* Platzhalter einer Kachel ohne Bild */
+.cam-ph { position: absolute; inset: 0; display: grid; place-items: center; background: var(--panel-2); color: var(--text-3); }
+.cam-ph.is-warn { color: var(--warn-text); }
+.cam-ph.is-info { color: var(--info-text); }
+/* Player ohne Vorschaubild (BlickFix, YouTube, Windy-Player): Anbieter und was zum Abspielen nötig ist; nichts wird geladen */
+.cam-ph.is-player {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: calc(2 * var(--u)); padding: calc(4 * var(--u)) calc(6 * var(--u));
+  background: repeating-linear-gradient(135deg, var(--panel-2) 0 calc(6 * var(--u)), var(--panel) calc(6 * var(--u)) calc(12 * var(--u))); text-align: center;
+}
+.cam-ph.is-player > .ui-icon { flex: none; color: var(--live); }
+.cam-ph.is-player.is-consent > .ui-icon { color: var(--info-text); }
+.cam-ph-src {
+  max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--text);
+  font: var(--fw-strong) var(--fs-2xs) / 1.25 var(--font-mono); text-transform: uppercase; letter-spacing: 0.04em;
+}
+.cam-ph-what { max-width: 100%; overflow: hidden; color: var(--text-2); font: var(--fs-2xs) / 1.25 var(--font-ui); overflow-wrap: anywhere; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+/* Sehr flache Kacheln: zuerst das Symbol weg, Anbieter und Hinweis bleiben lesbar */
+@container media (max-height: 72px) { .cam-ph.is-player > .ui-icon { display: none; } }
+
+/* Auflage des Anbieters: Das Bild selbst ist der Link auf die Kameraseite (unsichtbare Fläche über dem Bild, kein Inhalt darauf) */
+.cam-media-link { position: absolute; inset: 0; z-index: 1; cursor: pointer; }
+.cam-media-link:hover { box-shadow: inset 0 0 0 1px var(--accent-line); }
+
+/* Pflichtangabe der Quelle als Link, immer außerhalb des Bildes */
+.cam-credit { display: inline-flex; align-items: baseline; gap: var(--sp-3); min-width: 0; color: var(--text-2); font: var(--fs-sm) / 1.4 var(--font-ui); }
+.cam-credit-k { flex: none; color: var(--text-3); font: var(--fs-xs) / 1.4 var(--font-mono); text-transform: uppercase; letter-spacing: 0.03em; }
+.cam-credit-v { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cam-credit-link.ui-link { display: inline; font: inherit; text-transform: none; letter-spacing: 0; }
+.cam-courtesy { color: var(--text-3); font-size: var(--fs-xs); }
+/* Urheber und Lizenz (CC BY-SA) in einer Zeile: Der Name kürzt sich, die Lizenz bleibt immer ganz zu sehen */
+.cam-credit-v.has-license { display: inline-flex; align-items: baseline; max-width: 100%; }
+.cam-credit-v.has-license > * { flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cam-credit-v.has-license > .cam-credit-sep { flex: none; white-space: pre; }
+.cam-credit-v.has-license > .is-license { flex: none; }
+/* Im Fenster darf die Angabe umbrechen; die Lizenz bleibt ein Stück */
+.cam-win-credit .cam-credit-v.has-license { display: inline; }
+.cam-win-credit .cam-credit-v.has-license > * { white-space: normal; }
+.cam-win-credit .cam-credit-v.has-license > .is-license { white-space: nowrap; }
+
+/* Tonzeichen: gesichert (Ton laut Quelle) durchgezogen, vermutet („Ton möglich“, YouTube) leiser mit Fragezeichen bzw. gestrichelt */
+.cam-audio { display: inline-flex; align-items: center; flex: none; gap: calc(1 * var(--u)); color: var(--text-2); }
+.cam-audio .ui-icon { width: calc(11 * var(--u)); height: calc(11 * var(--u)); }
+.cam-audio.is-maybe { color: var(--text-3); }
+.cam-audio-q { font: var(--fw-strong) var(--fs-2xs) / 1 var(--font-mono); }
+.cam-audio.has-text {
+  gap: calc(4 * var(--u)); height: calc(14 * var(--u)); padding: 0 calc(4 * var(--u)); border: 1px solid var(--line-strong); border-radius: var(--radius-sm);
+  color: var(--text); font: var(--fw-strong) var(--fs-2xs) / 1 var(--font-mono); text-transform: uppercase; letter-spacing: 0.04em; white-space: nowrap;
+}
+.cam-audio.has-text.is-maybe { border-style: dashed; border-color: var(--line-control); color: var(--text-2); }
+
+/* ── Bildfläche und Leisten ───────────────────────────────────────────── */
+/* CameraMedia: oben die Bildfläche (`cam-stage`, `data-cam-view`) mit Bild, Player, Hinweisen und Erkennungsrahmen, darunter
+   Leisten (YouTube, Objekterkennung). Die Live-Erkennung erfasst nur die Bildfläche; die Leisten analysiert sie nicht mit. */
+.md-surface.cam-media { display: flex; flex-direction: column; container: cam-media / inline-size; --cv-strip-h: calc(20 * var(--u)); }
+.cam-stage { position: relative; flex: 1 1 0; min-height: 0; overflow: hidden; background: var(--overlay); container: media / size; }
+.md-surface.cam-media:fullscreen { --cv-strip-h: calc(30 * var(--u)); }
+/* Im Vollbild liegt die Leiste des Fensters über dem Bild, nicht über der Leiste der Erkennung */
+.cam-media.has-strip:fullscreen > .md-fsbar { bottom: var(--cv-strip-h); }
+
+/* ── YouTube im GOTHAM-Rahmen ─────────────────────────────────────────── */
+/* Bildfläche und eigene Leiste untereinander. Die Leiste liegt nie über dem Video: Logo, Wasserzeichen und Einblendungen des
+   Players bleiben frei, das Bild wird weder beschnitten noch vergrößert (der Player zeigt es selbst vollständig). */
+.md-surface.cam-media.is-yt { container: cam-yt cam-media / inline-size; }
+.cam-yt-video { position: absolute; inset: 0; }
+/* Der Player nimmt keine Zeigereingaben an; bedient wird er über die Leiste */
+.cam-yt-video > .md-frame { pointer-events: none; }
+/* Kachel und Fenster: das Bild in 16:9, die Leisten kommen darunter hinzu (im Fenster auch die Leiste der Objekterkennung) */
+.cam-tile > .cam-media.is-yt:not(:fullscreen), .cam-win-media:not(:fullscreen) { aspect-ratio: auto; }
+.cam-tile > .cam-media.is-yt:not(:fullscreen) > .cam-stage, .cam-win-media:not(:fullscreen) > .cam-stage { flex: none; aspect-ratio: 16 / 9; }
+/* Die Vollbildleiste des Fensters läge über dem Video; bei YouTube übernimmt die eigene Leiste */
+.cam-media.is-yt > .md-fsbar, .cam-media.is-yt:fullscreen > .md-fsbar { display: none; }
+
+.cam-yt-bar {
+  display: flex; align-items: center; gap: calc(3 * var(--u)); flex: none; min-width: 0; height: calc(24 * var(--u)); padding: 0 var(--sp-1) 0 var(--sp-3);
+  background: var(--toolbar); border-top: 1px solid var(--line-soft); color: var(--text-2); font-size: var(--fs-xs);
+  transition: opacity var(--dur-slow);
+}
+.cam-yt-bar .ui-iconbtn { width: calc(20 * var(--u)); height: calc(20 * var(--u)); }
+.cam-yt-name { display: none; }
+.cam-yt-state {
+  display: inline-flex; align-items: center; gap: calc(5 * var(--u)); flex: none; min-width: 0; margin-right: var(--sp-2); color: var(--text-2);
+  font: var(--fw-medium) var(--fs-xs) / 1.4 var(--font-mono); text-transform: uppercase; letter-spacing: 0.03em; white-space: nowrap;
+}
+.cam-yt-state .ui-dot { background: var(--text-3); }
+.cam-yt-state.is-live { color: var(--live); }
+.cam-yt-state.is-live .ui-dot { background: var(--live); }
+.cam-yt-state.is-info { color: var(--info-text); }
+.cam-yt-state.is-warn { color: var(--warn-text); }
+.cam-yt-state.is-warn .ui-dot { background: var(--warn); }
+.cam-yt-state.is-critical { color: var(--critical-text); }
+.cam-yt-state.is-critical .ui-dot { background: var(--critical); }
+.cam-yt-vol { flex: 0 1 calc(88 * var(--u)); min-width: calc(56 * var(--u)); }
+.cam-yt-vol .ui-slider { gap: 0; }
+.cam-yt-vol .ui-slider input { min-width: 0; }
+.cam-yt-vol .ui-slider output { display: none; }
+.cam-yt-gap { flex: 1 1 0; min-width: var(--sp-2); }
+.cam-yt-flag {
+  display: inline-flex; align-items: center; gap: calc(3 * var(--u)); flex: none; height: calc(14 * var(--u)); padding: 0 calc(4 * var(--u));
+  border: 1px solid var(--warn-line); border-radius: var(--radius-sm); color: var(--warn-text);
+  font: var(--fw-strong) var(--fs-2xs) / 1 var(--font-mono); text-transform: uppercase; letter-spacing: 0.04em;
+}
+.cam-yt-src.cam-credit { flex: 0 1 auto; font-size: var(--fs-xs); }
+.cam-yt-src .cam-credit-k { display: none; font-size: var(--fs-2xs); }
+.cam-yt-open { flex: none; gap: calc(4 * var(--u)); height: calc(20 * var(--u)); padding: 0 calc(4 * var(--u)); border-radius: var(--radius-sm); font-size: var(--fs-xs); }
+.cam-yt-open:hover { background: var(--hover); text-decoration: none; }
+.cam-yt-open-t { display: none; }
+/* Schmale Flächen: zuerst Wörter, dann der Lautstärkeregler */
+@container cam-yt (min-width: 40em) { .cam-yt-src .cam-credit-k { display: inline; } }
+@container cam-yt (max-width: 24em) { .cam-yt-vol { display: none; } }
+/* In der Kachel steht die Quelle schon in der Zeile unter dem Bild; dort trägt der Link das Wort „YouTube“ */
+.cam-tile > .cam-media.is-yt:not(:fullscreen) .cam-yt-src { display: none; }
+.cam-tile > .cam-media.is-yt:not(:fullscreen) .cam-yt-open-t { display: inline; }
+/* Vollbild: Name dazu, Leiste höher; im Fenster verschwindet sie, solange der Zeiger ruht */
+.cam-media.is-yt:fullscreen > .cam-yt-bar { height: calc(40 * var(--u)); gap: var(--sp-2); padding: 0 var(--pad); }
+.cam-media.is-yt:fullscreen .cam-yt-bar .ui-iconbtn { width: var(--control-h); height: var(--control-h); }
+.cam-media.is-yt:fullscreen .cam-yt-state, .cam-media.is-yt:fullscreen .cam-yt-src.cam-credit { font-size: var(--fs-sm); }
+.cam-media.is-yt:fullscreen .cam-yt-vol { flex-basis: calc(140 * var(--u)); }
+.cam-media.is-yt:fullscreen .cam-yt-name {
+  display: block; flex: 0 1 auto; min-width: 0; max-width: 32%; margin-right: var(--sp-4); overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  color: var(--text); font: var(--fw-strong) var(--fs-md) / 1.3 var(--font-mono); text-transform: uppercase; letter-spacing: var(--track-caps);
+}
+.cam-media.is-yt.is-idle:fullscreen > .cam-yt-bar { opacity: 0; pointer-events: none; }
+
+/* ── Panel im Dashboard ───────────────────────────────────────────────── */
+.cam-panel { display: flex; flex-direction: column; width: 100%; height: 100%; min-width: 0; min-height: 0; background: var(--panel); }
+.cam-strip { padding: var(--sp-2) var(--sp-3); border-bottom: 1px solid var(--line-soft); }
+.cam-notice { display: flex; align-items: center; gap: var(--sp-3); flex: none; min-height: calc(22 * var(--u)); padding: 0 var(--sp-1) 0 var(--pad); background: var(--warn-bg); border-bottom: 1px solid var(--warn-line); color: var(--text-2); font-size: var(--fs-sm); }
+.cam-notice > .ui-icon { flex: none; color: var(--warn-text); }
+.cam-notice-text { flex: 1 1 0; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cam-notice-text b { color: var(--warn-text); font-weight: var(--fw-medium); }
+.cam-scroll { flex: 1 1 0; min-height: 0; overflow-y: auto; background: var(--bg); }
+.cam-grid { display: grid; gap: calc(2 * var(--u)); padding: calc(2 * var(--u)); }
+.cam-grid.is-grid { grid-template-columns: repeat(auto-fill, minmax(calc(116 * var(--u)), 1fr)); }
+/* 360 breit ergibt bei 16:9 gut 200 hoch: die Mindestgröße des YouTube-Players */
+.cam-grid.is-live { grid-template-columns: repeat(auto-fill, minmax(min(100%, calc(360 * var(--u))), 1fr)); }
+.cam-panel-foot { display: flex; align-items: center; flex: none; min-width: 0; min-height: calc(20 * var(--u)); padding: 0 var(--pad); background: var(--toolbar); border-top: 1px solid var(--line-soft); }
+.cam-more { padding: var(--sp-4); color: var(--text-3); font: var(--fs-xs) / 1 var(--font-mono); text-transform: uppercase; letter-spacing: 0.03em; text-align: center; }
+
+/* Kachel: Bild oben (16:9), Beschriftung und Quelle darunter. Nichts liegt über dem Bild (Auflagen der Anbieter, 08.4). */
+.cam-tile { position: relative; display: flex; flex-direction: column; overflow: hidden; background: var(--toolbar); border: 1px solid var(--line-soft); border-radius: var(--radius-sm); cursor: pointer; transition: border-color var(--dur-fast); }
+.cam-tile:hover { border-color: var(--line-control); }
+.cam-tile:focus-visible { outline-offset: -2px; border-color: var(--focus); }
+.cam-tile > .cam-media { position: relative; flex: none; aspect-ratio: 16 / 9; }
+.cam-tile-cap {
+  display: flex; align-items: center; gap: calc(5 * var(--u)); flex: none; min-width: 0; height: calc(18 * var(--u)); padding: 0 var(--sp-3);
+  border-top: 1px solid var(--line-soft); color: var(--text);
+  font: var(--fw-medium) var(--fs-2xs) / 1 var(--font-mono); text-transform: uppercase; letter-spacing: 0.02em;
+}
+.cam-tile-name { flex: 1 1 auto; min-width: 0; line-height: 1.5; }
+.cam-tile-city { flex: 0 1 auto; min-width: 0; max-width: 45%; color: var(--text-2); line-height: 1.5; }
+.cam-tile-src { display: flex; align-items: center; gap: calc(5 * var(--u)); flex: none; min-width: 0; height: calc(16 * var(--u)); padding: 0 var(--sp-3) calc(1 * var(--u)); color: var(--text-3); font: var(--fs-2xs) / 1.3 var(--font-ui); }
+.cam-tile-src .cam-kind { height: calc(12 * var(--u)); padding: 0 calc(3 * var(--u)); }
+.cam-tile-src .cam-credit { flex: 0 1 auto; font-size: var(--fs-2xs); }
+/* Lange Quellen (etwa „YouTube · Kanal“) enden mit „…“ statt hart abgeschnitten; der volle Name steht im Tooltip des Links */
+.cam-tile-src .cam-credit-link.ui-link, .cam-yt-src .cam-credit-link.ui-link { display: block; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cam-tile-op { flex: 1 1 auto; min-width: 0; }
+.cam-tile-fav { display: inline-flex; flex: none; color: var(--warn); }
+.cam-tile-fav .ui-icon, .cam-tile-fav.ui-icon { fill: currentColor; }
+.cam-tile-fav.is-inline { position: static; flex: none; }
+/* Große Kachel: Livevideo läuft im Bild; die Bedienung des Players bleibt frei, geöffnet wird über die Beschriftung */
+.cam-tile.is-live { cursor: default; }
+.cam-tile.is-live > .cam-tile-cap { height: calc(22 * var(--u)); cursor: pointer; }
+.cam-tile-open { display: grid; flex: none; place-items: center; width: calc(18 * var(--u)); height: calc(18 * var(--u)); margin-right: calc(-4 * var(--u)); border-radius: var(--radius-sm); color: var(--text-2); }
+.cam-tile-open:hover { color: var(--text); background: var(--hover); }
+
+/* ── Kamerafenster ────────────────────────────────────────────────────── */
+.cam-win { display: flex; flex-direction: column; min-width: 0; }
+.cam-win-media { flex: none; width: 100%; aspect-ratio: 16 / 9; }
+.cam-win-media:fullscreen { aspect-ratio: auto; }
+.cam-win-bar { display: flex; align-items: center; gap: var(--sp-1); flex: none; min-width: 0; padding: var(--sp-1) var(--sp-2) var(--sp-1) var(--pad); background: var(--toolbar); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.cam-win-bar > .cam-status { flex: 0 1 auto; margin-right: var(--sp-3); overflow: hidden; text-overflow: ellipsis; }
+.cam-win-presets { display: flex; align-items: center; gap: var(--sp-4); flex: none; padding: var(--sp-2) var(--pad); border-bottom: 1px solid var(--line-soft); }
+.cam-win .ui-telemetry dd { font-size: var(--fs-md); }
+.cam-win .ui-telemetry > div { background: var(--panel); }
+.cam-win-source { display: flex; align-items: center; gap: var(--sp-4); flex: none; min-width: 0; padding: var(--sp-1) var(--sp-2) var(--sp-1) var(--pad); border-top: 1px solid var(--line-soft); font-size: var(--fs-sm); }
+.cam-win-license { flex: 1 1 0; min-width: 0; color: var(--text-2); overflow-wrap: anywhere; line-height: 1.35; }
+/* Pflichtangabe direkt unter dem Bild */
+.cam-win-credit { display: flex; flex-wrap: wrap; align-items: baseline; gap: calc(2 * var(--u)) var(--sp-5); flex: none; min-width: 0; padding: var(--sp-2) var(--pad); background: var(--panel); border-top: 1px solid var(--line); }
+.cam-win-credit .cam-credit-v { white-space: normal; overflow-wrap: anywhere; }
+.cam-win-credit-hint { color: var(--text-3); font-size: var(--fs-sm); }
+.cam-win-dupe { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-2) var(--sp-4); flex: none; padding: var(--sp-2) var(--pad); background: var(--info-bg); border-top: 1px solid var(--info-line); color: var(--text-2); font-size: var(--fs-sm); line-height: 1.4; }
+.cam-win-alts { flex: none; padding: var(--sp-3) var(--sp-2) var(--sp-3) var(--pad); border-top: 1px solid var(--line-soft); }
+.cam-win-alts h3 { margin-bottom: var(--sp-2); font-size: var(--fs-xs); }
+.cam-win-alt { display: flex; align-items: center; gap: var(--sp-2); min-width: 0; padding: var(--sp-2) 0; border-top: 1px solid var(--line-soft); }
+.cam-win-alt:first-child { border-top: 0; }
+.cam-win-alt-main { display: flex; flex-direction: column; gap: calc(1 * var(--u)); flex: 1 1 0; min-width: 0; font-size: var(--fs-sm); line-height: 1.35; }
+.cam-win-alt-name { color: var(--text); font-size: var(--fs-md); }
+.cam-win-alt-meta { color: var(--text-2); }
+.cam-win-alt-why { color: var(--text-3); overflow-wrap: anywhere; }
+
+/* ── Kamerawand ───────────────────────────────────────────────────────── */
+.cam-wall { display: flex; flex-direction: column; width: 100%; height: 100%; min-width: 0; min-height: 0; background: var(--panel); }
+.cam-wall-bar { display: flex; align-items: center; gap: var(--gap-sm); flex: none; min-width: 0; min-height: calc(28 * var(--u)); padding: var(--sp-1) var(--pad); border-bottom: 1px solid var(--line-soft); }
+.cam-wall-bar.is-view { height: var(--toolbar-h); padding-right: var(--sp-3); background: var(--toolbar); border-bottom-color: var(--line); }
+.cam-wall-bar h2 { flex: none; margin-right: var(--sp-4); font: var(--fw-strong) var(--fs-md) / 1.4 var(--font-mono); text-transform: uppercase; letter-spacing: var(--track-caps); }
+.cam-wall-select.ui-select { flex: 0 1 calc(176 * var(--u)); width: auto; min-width: calc(96 * var(--u)); }
+.cam-wall-sum { min-width: 0; overflow: hidden; text-overflow: ellipsis; color: var(--text-2); font: var(--fs-xs) / 1.4 var(--font-mono); text-transform: uppercase; letter-spacing: 0.03em; white-space: nowrap; }
+.cam-wall-bar.is-view .cam-wall-sum { margin-left: var(--sp-4); }
+.cam-wall-err { color: var(--critical-text); }
+.cam-dirty { display: inline-block; width: calc(6 * var(--u)); height: calc(6 * var(--u)); margin-left: calc(6 * var(--u)); border-radius: 50%; background: var(--warn); vertical-align: middle; }
+.cam-wall-grid { position: relative; display: grid; flex: 1 1 0; gap: calc(2 * var(--u)); min-height: 0; padding: calc(2 * var(--u)); background: var(--bg); }
+.cam-wall-grid:fullscreen { padding: 0; }
+.cam-wall-exit { position: absolute; top: calc(6 * var(--u)); right: calc(6 * var(--u)); z-index: 5; opacity: 0.35; }
+.cam-wall-exit:hover, .cam-wall-exit:focus-visible { opacity: 1; }
+
+.cam-cell { position: relative; display: flex; flex-direction: column; min-width: 0; min-height: 0; overflow: hidden; background: var(--overlay); border: 1px solid var(--line-soft); }
+.cam-cell:focus-visible { outline-offset: -2px; }
+.cam-cell > .cam-media { flex: 1 1 0; min-height: 0; order: 2; }
+.cam-cell-bar {
+  order: 1; display: flex; align-items: center; gap: calc(5 * var(--u)); flex: none; min-width: 0; height: calc(22 * var(--u)); padding: 0 var(--sp-1) 0 var(--sp-3);
+  background: var(--toolbar); border-bottom: 1px solid var(--line-soft); cursor: grab; touch-action: none;
+  font: var(--fw-medium) var(--fs-xs) / 1 var(--font-mono); text-transform: uppercase; letter-spacing: 0.02em;
+}
+.cam-cell-name { flex: 0 1 auto; min-width: 0; line-height: 1.5; }
+/* Pflichtangabe unter dem Bild des Platzes */
+.cam-cell-credit { order: 3; display: flex; align-items: center; flex: none; min-width: 0; height: calc(18 * var(--u)); padding: 0 var(--sp-3); background: var(--toolbar); border-top: 1px solid var(--line-soft); }
+.cam-cell-credit .cam-credit { font-size: var(--fs-xs); }
+.cam-cell-city { flex: 0 2 auto; min-width: 0; color: var(--text-2); line-height: 1.5; }
+.cam-cell-bar .ui-iconbtn { width: calc(18 * var(--u)); height: calc(18 * var(--u)); opacity: 0.6; }
+.cam-cell:hover .cam-cell-bar .ui-iconbtn, .cam-cell-bar .ui-iconbtn:focus-visible, .cam-cell-bar .ui-iconbtn.is-active { opacity: 1; }
+.cam-cell.is-over { outline: 2px solid var(--accent); outline-offset: -2px; }
+.cam-cell.is-empty, .cam-cell.is-missing { align-items: center; justify-content: center; background: var(--panel); border-style: dashed; border-color: var(--line); }
+.cam-wall-grid.is-dragging .cam-cell.is-empty { border-color: var(--accent-line); }
+.cam-cell-add { display: flex; flex-direction: column; align-items: center; gap: calc(2 * var(--u)); max-width: 100%; padding: var(--sp-4); color: var(--text-2); font-size: var(--fs-md); text-align: center; }
+button.cam-cell-add:hover { color: var(--text); }
+.cam-cell-add small { color: var(--text-3); font-size: var(--fs-xs); overflow-wrap: anywhere; }
+.cam-cell-add .ui-btn { margin-top: var(--sp-3); }
+.cam-cell-no { position: absolute; top: calc(4 * var(--u)); left: calc(6 * var(--u)); color: var(--text-3); font: var(--fs-xs) / 1 var(--font-mono); }
+
+.cam-drag-ghost {
+  position: fixed; top: 0; left: 0; z-index: var(--z-popover); max-width: calc(260 * var(--u)); padding: var(--sp-2) var(--sp-4); overflow: hidden; text-overflow: ellipsis; pointer-events: none;
+  background: var(--raised); border: 1px solid var(--accent); border-radius: var(--radius); box-shadow: var(--shadow-menu);
+  font: var(--fw-strong) var(--fs-xs) / 1.4 var(--font-mono); letter-spacing: var(--track-caps); text-transform: uppercase; white-space: nowrap;
+}
+.cam-dragging, .cam-dragging * { cursor: grabbing !important; }
+
+.cam-pick.ui-popover { width: calc(330 * var(--u)); padding: var(--sp-3); }
+.cam-pick-list { max-height: calc(270 * var(--u)); margin-top: var(--sp-3); overflow-y: auto; }
+.cam-pick-row { display: flex; align-items: center; gap: calc(7 * var(--u)); width: 100%; min-width: 0; height: var(--item-h); padding: 0 var(--sp-3); font-size: var(--fs-md); text-align: left; border-radius: var(--radius-sm); }
+.cam-pick-row:hover, .cam-pick-row:focus-visible { background: var(--press); outline: none; box-shadow: inset 2px 0 0 var(--accent); }
+.cam-pick-row > .ui-truncate:first-of-type { flex: 1 1 auto; min-width: 0; }
+.cam-pick-city { flex: 0 1 auto; max-width: 45%; color: var(--text-3); font-size: var(--fs-sm); }
+.cam-pick-none, .cam-pick-more { padding: var(--sp-3); color: var(--text-2); font-size: var(--fs-sm); line-height: 1.4; }
+
+/* ── Ansicht LIVE CAMERAS ─────────────────────────────────────────────── */
+.cams-view { position: absolute; inset: 0; background: var(--bg); }
+.cam-browser { display: flex; flex-direction: column; width: 100%; height: 100%; min-width: 0; min-height: 0; background: var(--panel); border-right: 1px solid var(--line); }
+.cam-browser-head { display: flex; align-items: center; gap: var(--sp-3); flex: none; min-width: 0; height: var(--toolbar-h); padding: 0 var(--sp-3) 0 var(--pad); background: var(--toolbar); border-bottom: 1px solid var(--line); }
+.cam-browser-head > .ui-icon { flex: none; color: var(--text-2); }
+.cam-browser-head h1 { flex: none; font: var(--fw-strong) var(--fs-md) / 1.4 var(--font-mono); text-transform: uppercase; letter-spacing: var(--track-caps); }
+.cam-browser-head .cam-strip { flex: 1 1 0; min-width: 0; margin-left: var(--sp-4); padding: 0; border: 0; }
+.cam-browser-table { position: relative; flex: 1 1 0; min-height: 0; }
+.cam-star { display: inline-grid; place-items: center; width: calc(20 * var(--u)); height: calc(20 * var(--u)); color: var(--text-3); border-radius: var(--radius-sm); }
+.cam-star:hover { color: var(--text); background: var(--hover); }
+.cam-star.is-on { color: var(--warn); }
+.cam-star.is-on .ui-icon { fill: currentColor; }
+.cam-sources { display: flex; flex-wrap: wrap; align-items: baseline; gap: calc(2 * var(--u)) var(--sp-5); color: var(--text-2); font-size: var(--fs-sm); }
+.cam-source b { color: var(--text); font-family: var(--font-mono); font-weight: var(--fw-medium); }
+.cam-source.is-error { color: var(--warn-text); }
+.cam-source .ui-link { font-size: var(--fs-sm); }
+.cam-sources .cam-courtesy { font-size: var(--fs-xs); }
+.cam-lists-pop.ui-popover { width: min(calc(560 * var(--u)), calc(100vw - 24px)); max-height: min(calc(460 * var(--u)), calc(100vh - 80px)); padding: var(--sp-3); overflow-y: auto; }
+.cam-lists { width: 100%; border-collapse: collapse; font-size: var(--fs-sm); }
+.cam-lists th { padding: var(--sp-1) var(--sp-2); color: var(--text-3); font: var(--fw-medium) var(--fs-xs) / 1.3 var(--font-mono); text-transform: uppercase; letter-spacing: 0.03em; text-align: left; border-bottom: 1px solid var(--line); }
+.cam-lists td { padding: calc(2 * var(--u)) var(--sp-2); color: var(--text-2); border-bottom: 1px solid var(--line-soft); vertical-align: middle; }
+.cam-lists td:first-child { color: var(--text); }
+.cam-lists .is-num { text-align: right; white-space: nowrap; }
+.cam-lists tr.is-error td:nth-child(3) { color: var(--warn-text); }
+.cam-lists-note { margin-top: var(--sp-3); color: var(--text-3); font-size: var(--fs-sm); line-height: 1.4; }
+
+/* ── Formular „Eigene Kamera" ─────────────────────────────────────────── */
+.cam-form { display: flex; flex-direction: column; gap: var(--sp-5); }
+.cam-form-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--sp-5); }
+.cam-form-hint { margin-top: calc(-1 * var(--sp-4)); color: var(--text-3); font-size: var(--fs-sm); }
+.cam-form-error { padding: var(--sp-3) var(--pad); border: 1px solid var(--critical-line); border-radius: var(--radius); background: var(--critical-bg); color: var(--critical-text); font-size: var(--fs-md); }
+
+/* ── Status mit Begründung, Live beim Anbieter, weitere Quellen (U21) ─── */
+/* Offener Punkt: Bild erreichbar, Aktualität nicht belegt (keine Aufnahmezeit des Anbieters) */
+.cam-dot.is-open { background: transparent; box-shadow: inset 0 0 0 calc(1.5 * var(--u)) currentColor, 0 0 0 1px var(--overlay); }
+/* „Live bei SkylineWebcams ansehen“: gut sichtbar in Livefarbe, öffnet die Kameraseite im Browser */
+.cam-live-link {
+  display: inline-flex; align-items: center; gap: calc(5 * var(--u)); flex: none; height: calc(24 * var(--u)); padding: 0 var(--sp-3);
+  border: 1px solid var(--accent-line); border-radius: var(--radius-sm); background: var(--accent-bg); color: var(--live);
+  font: var(--fw-strong) var(--fs-xs) / 1 var(--font-mono); text-transform: uppercase; letter-spacing: 0.04em; white-space: nowrap; cursor: pointer;
+}
+.cam-live-link:hover { border-color: var(--accent); background: var(--hover); color: var(--text); }
+.cam-live-link:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }
+.cam-live-link .ui-icon { width: calc(12 * var(--u)); height: calc(12 * var(--u)); }
+.cam-live-link.is-compact { gap: calc(2 * var(--u)); height: calc(14 * var(--u)); margin-left: auto; padding: 0 calc(4 * var(--u)); font-size: var(--fs-2xs); letter-spacing: 0.03em; }
+.cam-live-link.is-compact .ui-icon { width: calc(10 * var(--u)); height: calc(10 * var(--u)); }
+.cam-tile-src .cam-live-link.is-compact { height: calc(13 * var(--u)); }
+.cam-cell-credit { gap: var(--sp-3); }
+.cam-win-credit.has-live { align-items: center; }
+.cam-win-none { color: var(--text-2); font-weight: var(--fw-normal); }
+.cam-win-note { flex: 1 1 100%; color: var(--text-2); }
+.cam-win-note b { color: var(--text); font-weight: var(--fw-medium); }
+.cam-win-alt-note { color: var(--text-2); overflow-wrap: anywhere; }

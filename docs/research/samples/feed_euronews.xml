@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+ <channel>
+  <title>Latest News From Euronews | Euronews RSS</title>
+  <link>https://www.euronews.com</link>
+  <language>en</language>
+  <description>Latest news from Euronews</description>
+  <copyright>Euronews 2026</copyright>
+  <lastBuildDate>Thu, 17 Dec 2026 20:19:06 +0100</lastBuildDate>
+  <pubDate>Thu, 17 Dec 2026 20:19:06 +0100</pubDate>
+  <ttl>30</ttl>
+  <atom:link href="https://www.euronews.com/rss?format=mrss" rel="self" type="application/rss+xml"/>
+  <image>
+   <url>https://www.euronews.com/images/logos/euronews_flatblue.png</url>
+   <title>Latest News From Euronews | Euronews RSS</title>
+   <link>https://www.euronews.com</link>
+  </image>
+  
+<item>
+   <title>EU offers Serbia €60 million in emergency support after explosives factory disaster</title>
+   <link>https://www.euronews.com/2026/12/17/eu-offers-serbia-60-million-in-emergency-support-after-explosives-factory-disaster</link>
+   <guid>https://www.euronews.com/2026/12/17/eu-offers-serbia-60-million-in-emergency-support-after-explosives-factory-disaster</guid>
+   <pubDate>Thu, 17 Dec 2026 20:19:06 +0100</pubDate>
+   <description>The European Commission president announced the recovery package during her first visit to Serbia since the country's political upheaval in October.</description>...
+   <media:content url="https://images.euronews.com/articles/stories/10/03/98/14/696x392_cmsv2_408a9d87-e8f9-5c4d-b334-fb1e643cb94a-10039814.jpg" type="image/jpeg" medium="image" height="696" width="392"/>
+  </item>
+<item>
+   <title>ICC unseals arrest warrants for Venezuelan officials over alleged crimes against humanity</title>
+   <link>https://www.euronews.com/2026/12/17/icc-unseals-arrest-warrants-for-venezuelan-officials-over-alleged-crimes-against-humanity</link>
+   <guid>https://www.euronews.com/2026/12/17/icc-unseals-arrest-warrants-for-venezuelan-officials-over-alleged-crimes-against-humanity</guid>
+   <pubDate>Thu, 17 Dec 2026 19:46:39 +0100</pubDate>
+   <description>The two officials are accused of alleged crimes against humanity including torture, rape and political persecution.</description>...
+   <media:content url="https://images.euronews.com/articles/stories/10/03/93/22/696x392_cmsv2_11785152-ee63-5093-99cb-186e50e024e7-10039322.jpg" type="image/jpeg" medium="image" height="696" width="392"/>
+  </item>
+<item>
+   <title>Tanzania: Dar es Salaam neighbourhoods submerged as flood death toll reaches five</title>
+   <link>https://www.euronews.com/video/2026/12/17/tanzania-dar-es-salaam-neighbourhoods-submerged-as-flood-death-toll-reaches-five</link>
+   <guid>https://www.euronews.com/video/2026/12/17/tanzania-dar-es-salaam-neighbourhoods-submerged-as-flood-death-toll-reaches-five</guid>
+   <pubDate>Thu, 17 Dec 2026 19:35:37 +0100</pubDate>
+   <description>Heavy rains have submerged residential neighbourhoods in Dar es Salaam, the country's largest city, leaving hundreds of people homeless and disrupting major transport routes. Authorities have confirmed fatalities but have yet to release a death toll.</description>...
+   <media:content url="https://images.euronews.com/articles/stories/10/03/97/11/696x392_cmsv2_ea9242df-4fd4-5627-94a7-35346cfb2ec0-10039711.jpg" type="image/jpeg" medium="image" height="696" width="392"/>
+  </item>
+[trimmed]

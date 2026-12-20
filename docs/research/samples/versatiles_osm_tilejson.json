@@ -1,0 +1,7 @@
+{
+ "tiles": [
+  "/tiles/osm-vector/{z}/{x}/{y}"
+ ],
+ "maxzoom": 14,
+ "attribution": "<a href='https://www.openstreetmap.org/copyright' target='_blank'>&copy; OpenStreetMap contributors</a>"
+}

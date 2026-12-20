@@ -1,0 +1,170 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "platforms.21",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.74882821,
+     55.71545852
+    ]
+   },
+   "geometry_name": "the_geom",
+   "properties": {
+    "country": "Denmark",
+    "platformid": "DK35",
+    "current_status": "Operational",
+    "name": "Tyra WC",
+    "category": "Fixed steel",
+    "function": "Above water production",
+    "operator": "Mærsk",
+    "location_blocks": "5504/11",
+    "primary_production": "Natural Gas",
+    "weight_sub": 1499,
+    "weight_top": 815,
+    "production_start": null,
+    "valid_from": "19840101",
+    "valid_to": null,
+    "water_depth": 41,
+    "coast_dist": 210002.399704,
+    "remarks": "Wellhead"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "platforms.23",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.75903245,
+     55.57920354
+    ]
+   },
+   "geometry_name": "the_geom",
+   "properties": {
+    "country": "Denmark",
+    "platformid": "DK14",
+    "current_status": "Operational",
+    "name": "Gorm B",
+    "category": "Fixed steel",
+    "function": "Above water production",
+    "operator": "Mærsk",
+    "location_blocks": "5504/16",
+    "primary_production": "Crude Oil",
+    "weight_sub": 1080,
+    "weight_top": 945,
+    "production_start": null,
+    "valid_from": "19810101",
+    "valid_to": null,
+    "water_depth": 38,
+    "coast_dist": 209016.128718,
+    "remarks": "Wellhead"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "platforms.88",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.98639,
+     55.822222
+    ]
+   },
+   "geometry_name": "the_geom",
+   "properties": {
+    "country": "Germany",
+    "platformid": "DE05",
+    "current_status": "Operational",
+    "name": "A6-A",
+    "category": "Fixed steel",
+    "function": "Above water production",
+    "operator": "Wintershall",
+    "location_blocks": "A6",
+    "primary_production": "Natural Gas",
+    "weight_sub": 1191,
+    "weight_top": 3366,
+    "production_start": null,
+    "valid_from": "20000101",
+    "valid_to": null,
+    "water_depth": 48,
+    "coast_dist": 258194.61097,
+    "remarks": null
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "platforms.89",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.99433375,
+     55.79136497
+    ]
+   },
+   "geometry_name": "the_geom",
+   "properties": {
+    "country": "Germany",
+    "platformid": "389761120",
+    "current_status": "Operational",
+    "name": "A6-A",
+    "category": "Fixed steel",
+    "function": "Production",
+    "operator": "WIN",
+    "location_blocks": "A6",
+    "primary_production": "Natural Gas",
+    "weight_sub": 1191,
+    "weight_top": 3366,
+    "production_start": null,
+    "valid_from": "20000101",
+    "valid_to": null,
+    "water_depth": 48,
+    "coast_dist": 257865.730736,
+    "remarks": null
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "platforms.90",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.73111,
+     54.025833
+    ]
+   },
+   "geometry_name": "the_geom",
+   "properties": {
+    "country": "Germany",
+    "platformid": "DE03",
+    "current_status": "Operational",
+    "name": "Mittelplate A",
+    "category": "Other",
+    "function": "Above water production",
+    "operator": "RWE-DEA",
+    "location_blocks": "Coastal Waters",
+    "primary_production": "Crude Oil",
+    "weight_sub": 75400,
+    "weight_top": 4500,
+    "production_start": null,
+    "valid_from": "19870101",
+    "valid_to": null,
+    "water_depth": 2,
+    "coast_dist": 3074.93777951,
+    "remarks": "Artificial island; weight substructure incl, 72000 t sand"
+   }
+  }
+ ],
+ "totalFeatures": 1617,
+ "numberMatched": 1617,
+ "numberReturned": 5,
+ "timeStamp": "2026-12-18T22:22:53.098Z",
+ "crs": {
+  "type": "name",
+  "properties": {
+   "name": "urn:ogc:def:crs:EPSG::4326"
+  }
+ }
+}

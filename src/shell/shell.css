@@ -1,0 +1,204 @@
+/*
+ * Hülle der Anwendung. Nur Tokens aus src/ui/tokens.css, Maße als calc(N * var(--u)).
+ * Einzige feste Farbe: der schwarze Grund des Startbildschirms (03.4), der in jedem Theme schwarz sein muss.
+ */
+.sh-root { display: flex; flex-direction: column; height: 100%; min-width: 0; overflow: hidden; background: var(--bg); }
+.sh-slot { display: contents; }
+
+/* ── Hauptnavigation, 44 px ───────────────────────────────────────────── */
+.sh-nav { position: relative; display: flex; align-items: center; flex: none; height: var(--nav-h); min-width: 0; background: var(--panel); border-bottom: 1px solid var(--line); }
+.sh-brand { display: flex; align-items: center; gap: calc(9 * var(--u)); flex: none; height: 100%; padding: 0 calc(14 * var(--u)) 0 calc(12 * var(--u)); border-right: 1px solid var(--line-soft); }
+.sh-brand:hover { background: var(--hover); }
+.sh-brand img { display: block; width: auto; height: calc(24 * var(--u)); }
+.sh-wordmark { color: var(--text); font: var(--fw-normal) var(--fs-base) / 1 var(--font-ui); letter-spacing: 0.01em; white-space: nowrap; }
+.sh-wordmark b { margin-left: 0.12em; font-weight: 700; letter-spacing: 0.13em; }
+
+.sh-nav-list { display: flex; align-items: center; gap: var(--u); flex: 1 1 0; min-width: 0; height: 100%; padding: 0 0 0 calc(6 * var(--u)); overflow: hidden; }
+.sh-nav-item {
+  display: inline-flex; align-items: center; gap: calc(5 * var(--u)); flex: none; height: calc(26 * var(--u)); padding: 0 calc(7 * var(--u));
+  border: 1px solid transparent; border-radius: var(--radius); color: var(--text-2);
+  font: var(--fw-medium) var(--fs-xs) / 1 var(--font-mono); letter-spacing: 0.03em; text-transform: uppercase; white-space: nowrap;
+  transition: color var(--dur-fast), background var(--dur-fast), border-color var(--dur-fast);
+}
+.sh-nav-item:hover { color: var(--text); background: var(--hover); }
+.sh-nav-item.is-on { border-color: var(--accent); background: var(--accent-bg); color: var(--accent-text); }
+.sh-nav-sep { flex: none; align-self: center; width: 1px; height: calc(16 * var(--u)); margin: 0 calc(4 * var(--u)); background: var(--line); }
+.sh-nav-probe { position: absolute; top: 0; left: 0; height: 0; overflow: hidden; visibility: hidden; pointer-events: none; }
+.sh-nav-probe > div { position: absolute; top: 0; left: 0; display: inline-flex; align-items: center; gap: var(--u); }
+.sh-nav-more { flex: none; padding: 0 calc(4 * var(--u)); }
+.sh-nav-more .ui-btn, .sh-tabs .ui-btn { color: var(--text-2); font: var(--fw-medium) var(--fs-xs) / 1 var(--font-mono); letter-spacing: 0.03em; }
+.sh-nav-more .ui-btn:hover, .sh-tabs .ui-btn:hover { color: var(--text); }
+.sh-nav-search {
+  display: inline-flex; align-items: center; justify-content: center; gap: calc(7 * var(--u)); flex: none; width: calc(26 * var(--u)); height: calc(26 * var(--u)); margin-right: calc(8 * var(--u));
+  border: 1px solid transparent; border-radius: var(--radius); color: var(--text-2); font-size: var(--fs-sm); white-space: nowrap;
+}
+.sh-nav-search:hover { color: var(--text); background: var(--hover); }
+.sh-nav-search.is-wide { justify-content: flex-start; width: calc(186 * var(--u)); padding: 0 calc(5 * var(--u)) 0 calc(8 * var(--u)); background: var(--sunken); border-color: var(--line); }
+.sh-nav-search.is-wide:hover { border-color: var(--line-strong); background: var(--sunken); }
+.sh-nav-search.is-wide > span { flex: 1; text-align: left; color: var(--text-3); }
+
+.sh-stats { display: flex; align-items: center; gap: calc(14 * var(--u)); flex: none; height: 100%; padding: 0 calc(12 * var(--u)); border-left: 1px solid var(--line-soft); }
+.sh-stats .sh-nav-sep { margin: 0 calc(-3 * var(--u)); height: calc(22 * var(--u)); }
+.sh-stat { display: flex; flex-direction: column; justify-content: center; gap: calc(4 * var(--u)); flex: none; height: calc(34 * var(--u)); min-width: 0; padding: 0; text-align: left; white-space: nowrap; border-radius: var(--radius-sm); }
+button.sh-stat { cursor: pointer; }
+button.sh-stat:hover .sh-stat-k { color: var(--text-2); }
+.sh-stat-k { color: var(--text-3); font: var(--fw-medium) var(--fs-2xs) / 1 var(--font-mono); letter-spacing: var(--track-caps); text-transform: uppercase; }
+.sh-stat-v { display: flex; align-items: center; gap: calc(5 * var(--u)); color: var(--text); font: var(--fw-medium) var(--fs-sm) / 1 var(--font-mono); }
+.sh-stat-dim { color: var(--text-3); }
+.sh-stat-model { max-width: calc(104 * var(--u)); overflow: hidden; text-overflow: ellipsis; }
+.sh-stat.is-warn .sh-stat-v { color: var(--warn-text); }
+.sh-stat.is-critical .sh-stat-v { color: var(--critical-text); }
+.sh-nav.is-compact .sh-stats { gap: calc(10 * var(--u)); padding: 0 calc(9 * var(--u)); }
+.sh-nav.is-compact .sh-stat-model { max-width: calc(62 * var(--u)); }
+.sh-nav.is-compact .sh-brand { gap: calc(7 * var(--u)); padding: 0 calc(10 * var(--u)) 0 calc(9 * var(--u)); }
+.sh-nav.is-compact .sh-nav-search { margin-right: calc(4 * var(--u)); }
+.sh-nav.is-compact .sh-nav-item { padding: 0 calc(5 * var(--u)); }
+.sh-nav.is-compact .sh-nav-sep { margin: 0 calc(2 * var(--u)); }
+.sh-nav.is-compact .sh-nav-more { padding: 0 calc(2 * var(--u)); }
+/* Bereiche nur als Symbole (Entscheidung des Nutzers, 19.12.): quadratische Knöpfe, Name im Tooltip darunter */
+.sh-nav .sh-nav-item.is-icon { justify-content: center; width: calc(30 * var(--u)); padding: 0; }
+/* Unter 1560 px etwas schmaler, damit bei 1366 px alle 21 Symbole passen (U18: Adresssuche in der Leiste) */
+.sh-nav.is-compact .sh-nav-item.is-icon { width: calc(28 * var(--u)); }
+
+.sh-dot { background: var(--text-3); }
+.sh-dot.t-live { background: var(--live); }
+.sh-dot.t-accent { background: var(--accent); }
+.sh-dot.t-info { background: var(--info); }
+.sh-dot.t-warn { background: var(--warn); }
+.sh-dot.t-critical { background: var(--critical); }
+.sh-dot.t-ai { background: var(--ai); }
+
+/* ── Workspace-Tabs, 32 px ────────────────────────────────────────────── */
+.sh-tabs { flex: none; min-width: 0; }
+.sh-tabs .ui-tabs { padding-right: var(--sp-3); }
+.sh-tabs .ui-tabs > .ui-btn, .sh-tabs .ui-tabs > .ui-iconbtn, .sh-tabs-ws { flex: none; margin-bottom: var(--sp-2); }
+.sh-tabs-ws { display: inline-flex; align-items: center; padding-left: var(--sp-3); border-left: 1px solid var(--line); }
+.sh-tabs-ws .ui-btn-label { max-width: calc(180 * var(--u)); overflow: hidden; text-overflow: ellipsis; color: var(--text); }
+
+/* ── Arbeitsfläche ────────────────────────────────────────────────────── */
+.sh-main { position: relative; flex: 1 1 0; min-height: 0; min-width: 0; }
+.sh-workspace { width: 100%; height: 100%; min-width: 0; min-height: 0; }
+.sh-grid { width: 100%; height: 100%; padding: var(--sp-2); }
+.sh-full, .sh-side { position: relative; width: 100%; height: 100%; min-width: 0; min-height: 0; overflow: hidden; }
+/* Hülle der Dashboard-Spalte: misst die Höhe für die Mindestgrößen der Panels (fit-sizes.ts) */
+.sh-fit { width: 100%; height: 100%; min-width: 0; min-height: 0; }
+.sh-side { background: var(--panel); border: 1px solid var(--line); }
+.sh-aside { width: 100%; height: 100%; padding: var(--sp-2) var(--sp-2) var(--sp-2) 0; }
+/* Neben dem Seitenbereich entfällt der rechte Rand der Arbeitsfläche, sonst wäre der Abstand dort doppelt */
+.sh-main > .ui-split > .ui-split-item:not(:last-child) .sh-grid { padding-right: 0; }
+.sh-area { width: 100%; height: 100%; min-width: 0; min-height: 0; }
+.sh-area[data-area] > .ui-panel > .ui-panel-head { cursor: grab; }
+.sh-area > .ui-panel { transition: border-color var(--dur-slow); }
+.sh-area.is-flash > .ui-panel { border-color: var(--accent); }
+.sh-map { position: relative; width: 100%; height: 100%; overflow: hidden; background: var(--map-bg); }
+.sh-map-overlay { position: absolute; inset: 0; z-index: var(--z-map-ui); pointer-events: none; }
+.sh-map-overlay > * { pointer-events: auto; }
+
+.sh-drag { position: fixed; inset: 0; z-index: var(--z-popover); pointer-events: none; }
+.sh-drop { position: fixed; border: 1px solid var(--accent); border-radius: var(--radius); background: color-mix(in srgb, var(--accent) 9%, transparent); }
+.sh-drop.is-before { box-shadow: inset 0 calc(3 * var(--u)) 0 var(--accent); }
+.sh-drop.is-after { box-shadow: inset 0 calc(-3 * var(--u)) 0 var(--accent); }
+.sh-drag-ghost {
+  position: fixed; padding: var(--sp-2) var(--sp-4); background: var(--raised); border: 1px solid var(--accent); border-radius: var(--radius); box-shadow: var(--shadow-menu);
+  font: var(--fw-strong) var(--fs-xs) / 1.4 var(--font-mono); letter-spacing: var(--track-caps); text-transform: uppercase; white-space: nowrap;
+}
+.sh-dragging, .sh-dragging * { cursor: grabbing !important; }
+
+/* ── Ticker, je 28 px ─────────────────────────────────────────────────── */
+.sh-tickers { flex: none; min-width: 0; }
+.sh-ticker { display: flex; align-items: stretch; height: var(--ticker-h); min-width: 0; background: var(--panel); border-top: 1px solid var(--line); }
+.sh-ticker-label {
+  display: flex; align-items: center; gap: var(--sp-3); flex: none; width: calc(138 * var(--u)); padding: 0 var(--sp-4) 0 calc(10 * var(--u)); overflow: hidden;
+  background: var(--toolbar); border-right: 1px solid var(--line); box-shadow: inset calc(2 * var(--u)) 0 0 var(--accent);
+  font: var(--fw-strong) var(--fs-xs) / 1 var(--font-mono); letter-spacing: var(--track-caps); text-transform: uppercase; white-space: nowrap;
+}
+.sh-ticker-label > .ui-icon { color: var(--text-2); }
+.sh-ticker-label > span:not(.sh-slot) { overflow: hidden; text-overflow: ellipsis; }
+.sh-ticker.is-ticker-world .sh-ticker-label { box-shadow: inset calc(2 * var(--u)) 0 0 var(--info); }
+.sh-ticker-live { color: var(--critical); }
+.sh-ticker-body { position: relative; flex: 1 1 0; min-width: 0; overflow: hidden; }
+.sh-ticker-body > .ui-state { height: 100%; min-height: 0; padding-top: 0; padding-bottom: 0; }
+
+/* ── Statusleiste, 24 px ──────────────────────────────────────────────── */
+.sh-status { display: flex; align-items: stretch; flex: none; height: var(--status-h); min-width: 0; overflow: hidden; background: var(--toolbar); border-top: 1px solid var(--line); color: var(--text-2); font: var(--fs-xs) / 1 var(--font-mono); white-space: nowrap; }
+.sh-status-item { display: inline-flex; align-items: center; gap: calc(6 * var(--u)); flex: none; padding: 0 calc(9 * var(--u)); border-right: 1px solid var(--line-soft); }
+.sh-status > .ui-spacer ~ .sh-status-item { border-right: 0; border-left: 1px solid var(--line-soft); }
+button.sh-status-item:hover { background: var(--hover); }
+.sh-status-item:focus-visible { outline-offset: -2px; }
+.sh-status-k { color: var(--text-3); letter-spacing: var(--track-caps); }
+.sh-status-v { display: inline-flex; align-items: center; gap: calc(5 * var(--u)); color: var(--text); }
+.sh-status-item.is-warn .sh-status-v { color: var(--warn-text); }
+.sh-status-item.is-critical .sh-status-v { color: var(--critical-text); }
+.sh-status-item.is-ok .sh-dot { background: var(--live); }
+.sh-status-item.is-critical .sh-dot { background: var(--critical); }
+
+/* ── Startbildschirm ──────────────────────────────────────────────────── */
+.sh-splash { position: fixed; inset: 0; z-index: var(--z-splash); overflow: auto; background: #000; color: var(--text); transition: opacity var(--dur-slow) var(--ease); }
+.sh-splash.is-leaving { opacity: 0; pointer-events: none; }
+.sh-splash-logo { position: absolute; top: 34vh; left: 50%; width: auto; height: 76px; transform: translate(-50%, -50%); }
+.sh-splash-body { position: absolute; top: calc(34vh + 60px); left: 50%; display: flex; flex-direction: column; align-items: center; width: min(calc(580 * var(--u)), calc(100vw - 48px)); padding-bottom: var(--sp-7); transform: translateX(-50%); }
+.sh-splash-word { font: var(--fw-normal) calc(21 * var(--u)) / 1 var(--font-ui); letter-spacing: 0.02em; white-space: nowrap; }
+.sh-splash-word b { margin-left: 0.14em; font-weight: 700; letter-spacing: 0.16em; }
+.sh-splash-bar { width: calc(220 * var(--u)); height: 2px; margin-top: calc(22 * var(--u)); background: var(--line); }
+.sh-splash-bar i { display: block; height: 100%; background: var(--text); transition: width var(--dur) var(--ease); }
+.sh-splash-bar.is-failed i { background: var(--critical); }
+.sh-splash .sh-boot-steps { margin-top: calc(24 * var(--u)); }
+.sh-splash-fail { width: 100%; margin-top: calc(18 * var(--u)); padding: var(--pad-lg); border: 1px solid var(--critical-line); border-radius: var(--radius); background: var(--overlay); }
+.sh-splash-fail strong { display: block; color: var(--critical-text); font-weight: var(--fw-strong); }
+.sh-splash-fail p { margin-top: var(--sp-2); color: var(--text-2); font-size: var(--fs-md); }
+.sh-splash-actions { display: flex; gap: var(--gap); margin-top: var(--sp-5); }
+
+.sh-boot-steps { width: 100%; margin: 0; padding: 0; list-style: none; font: var(--fs-xs) / 1 var(--font-mono); }
+.sh-boot-steps li { display: grid; grid-template-columns: var(--icon-sm) minmax(0, calc(232 * var(--u))) minmax(0, 1fr) auto; align-items: center; gap: calc(9 * var(--u)); min-height: calc(19 * var(--u)); color: var(--text-3); }
+.sh-boot-label { letter-spacing: var(--track-caps); text-transform: uppercase; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.sh-boot-detail { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sh-boot-ms { text-align: right; white-space: nowrap; }
+.sh-boot-steps li.is-running, .sh-boot-steps li.is-done .sh-boot-label, .sh-boot-steps li.is-warn .sh-boot-label { color: var(--text); }
+.sh-boot-steps li.is-done .sh-boot-detail, .sh-boot-steps li.is-done .sh-boot-ms { color: var(--text-2); }
+.sh-boot-steps li.is-done > .ui-icon { color: var(--accent); }
+.sh-boot-steps li.is-warn > .ui-icon, .sh-boot-steps li.is-warn .sh-boot-detail { color: var(--warn-text); }
+.sh-boot-steps li.is-failed { color: var(--critical-text); }
+.sh-boot-steps li.is-failed .sh-boot-detail { white-space: normal; overflow-wrap: anywhere; line-height: 1.4; padding: calc(2 * var(--u)) 0; }
+
+/* ── Befehlspalette ───────────────────────────────────────────────────── */
+.sh-palette-backdrop { position: fixed; inset: 0; z-index: var(--z-palette); display: flex; align-items: flex-start; justify-content: center; padding: 11vh var(--sp-6) 0; background: var(--backdrop); animation: ui-in var(--dur-fast); }
+.sh-palette { display: flex; flex-direction: column; width: 100%; max-width: calc(660 * var(--u)); max-height: min(calc(540 * var(--u)), 78vh); overflow: hidden; background: var(--panel); border: 1px solid var(--line-strong); border-radius: var(--radius-lg); box-shadow: var(--shadow-float); }
+.sh-palette-input { display: flex; align-items: center; gap: calc(10 * var(--u)); flex: none; height: calc(44 * var(--u)); padding: 0 calc(12 * var(--u)); border-bottom: 1px solid var(--line); }
+.sh-palette-input > .ui-icon { color: var(--text-2); }
+.sh-palette-input input { flex: 1; min-width: 0; height: 100%; padding: 0; border: 0; background: none; font-size: var(--fs-lg); }
+.sh-palette-input input:focus-visible { outline: none; }
+.sh-palette-list { flex: 1 1 auto; min-height: 0; overflow: auto; padding-bottom: var(--sp-2); }
+.sh-palette-group { padding: calc(9 * var(--u)) calc(12 * var(--u)) calc(4 * var(--u)); color: var(--text-3); font: var(--fw-medium) var(--fs-xs) / 1 var(--font-mono); letter-spacing: var(--track-caps); text-transform: uppercase; }
+.sh-palette-row { display: flex; align-items: center; gap: calc(10 * var(--u)); min-height: calc(28 * var(--u)); padding: 0 calc(12 * var(--u)); font-size: var(--fs-base); cursor: default; }
+.sh-palette-row.is-on { background: var(--press); box-shadow: inset 2px 0 0 var(--accent); }
+.sh-palette-icon { display: grid; place-items: center; flex: none; width: var(--icon-lg); color: var(--text-2); }
+.sh-palette-label { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sh-palette-hint { flex: none; color: var(--text-3); font: var(--fs-xs) / 1 var(--font-mono); letter-spacing: 0.03em; text-transform: uppercase; }
+.sh-palette-empty { padding: var(--sp-7) var(--pad-lg); color: var(--text-2); text-align: center; }
+.sh-palette-foot { display: flex; align-items: center; gap: calc(14 * var(--u)); flex: none; padding: calc(6 * var(--u)) calc(12 * var(--u)); background: var(--toolbar); border-top: 1px solid var(--line); color: var(--text-2); font-size: var(--fs-sm); white-space: nowrap; overflow: hidden; }
+.sh-palette-foot > span { display: inline-flex; align-items: center; gap: calc(4 * var(--u)); }
+
+/* ── Dialoge ──────────────────────────────────────────────────────────── */
+.sh-dialog-body:focus-visible { outline: none; }
+.sh-keys { columns: 2; column-gap: var(--sp-7); }
+.sh-keys-row { display: flex; align-items: center; justify-content: space-between; gap: var(--gap); min-height: var(--row-h); border-bottom: 1px solid var(--line-soft); font-size: var(--fs-md); break-inside: avoid; }
+
+/* ── Abgelöstes Fenster ───────────────────────────────────────────────── */
+.sh-detached { display: flex; flex-direction: column; width: 100%; height: 100%; min-width: 0; background: var(--bg); }
+.sh-detached-body { position: relative; flex: 1 1 0; min-height: 0; }
+.sh-detached .sh-ticker { border-top: 0; border-bottom: 1px solid var(--line); }
+
+/* ── Hinweis auf die Skalierung bei sehr großer Fläche (V-B1), einmalig; Schrift etwas größer, weil dort alles klein ist ── */
+.sh-scalehint {
+  position: fixed; top: calc(var(--nav-h) + var(--tabs-h) + var(--sp-4)); right: var(--sp-5); z-index: calc(var(--z-dialog) - 10);
+  display: flex; align-items: flex-start; gap: var(--sp-4); width: calc(460 * var(--u)); max-width: calc(100vw - 24px);
+  padding: var(--sp-4) var(--sp-3) var(--sp-4) var(--sp-5); background: var(--raised); border: 1px solid var(--line-strong);
+  border-left: calc(3 * var(--u)) solid var(--info); border-radius: var(--radius); box-shadow: var(--shadow-menu); animation: ui-in var(--dur);
+}
+.sh-scalehint > .ui-icon { flex: none; margin-top: calc(2 * var(--u)); color: var(--info-text); }
+.sh-scalehint > .ui-iconbtn { flex: none; margin-top: calc(-2 * var(--u)); }
+.sh-scalehint-body { display: flex; flex-direction: column; gap: var(--sp-2); flex: 1 1 auto; min-width: 0; }
+.sh-scalehint-body strong { color: var(--text); font: var(--fw-strong) calc(var(--fs-base) * 1.2) / 1.3 var(--font-ui); }
+.sh-scalehint-body p { margin: 0; color: var(--text-2); font-size: calc(var(--fs-base) * 1.08); line-height: 1.45; }
+.sh-scalehint-body .sh-scalehint-facts { color: var(--text-3); font: var(--fs-xs) / 1.4 var(--font-mono); }
+.sh-scalehint-actions { display: flex; flex-wrap: wrap; gap: var(--gap-sm); padding-top: var(--sp-2); }

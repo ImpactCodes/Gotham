@@ -1,0 +1,41 @@
+{
+ "dataUpdatedTime": "2026-12-18T21:09:41Z",
+ "stations": [
+  {
+   "dataUpdatedTime": "2026-12-18T21:07:43Z",
+   "id": "C01503",
+   "presets": [
+    {
+     "id": "C0150301",
+     "measuredTime": "2026-12-18T21:07:16Z"
+    },
+    {
+     "id": "C0150302",
+     "measuredTime": "2026-12-18T21:07:43Z"
+    },
+    {
+     "id": "C0150309",
+     "measuredTime": "2026-12-18T21:07:30Z"
+    }
+   ]
+  },
+  {
+   "dataUpdatedTime": "2026-12-18T21:04:58Z",
+   "id": "C01504",
+   "presets": [
+    {
+     "id": "C0150401",
+     "measuredTime": "2026-12-18T21:04:58Z"
+    },
+    {
+     "id": "C0150402",
+     "measuredTime": "2026-12-18T21:04:35Z"
+    },
+    {
+     "id": "C0150409",
+     "measuredTime": "2026-12-18T21:04:46Z"
+    }
+   ]
+  }
+ ]
+}

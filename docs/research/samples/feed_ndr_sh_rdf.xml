@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rdf:RDF xmlns="http://purl.org/rss/1.0/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:mp="http://www.tagesschau.de/rss/1.0/modules/metaplus/1.2.0/" xmlns:sy="http://purl.org/rss/1.0/modules/syndication/" xmlns:dcterms="http://purl.org/dc/terms/">
+  <channel rdf:about="https://www.ndr.de/nachrichten/schleswig-holstein">
+    <title>Nachrichten aus Schleswig-Holstein</title>
+    <link>https://www.ndr.de/nachrichten/schleswig-holstein</link>
+    <description>Die aktuellen Beiträge der Seite https://www.ndr.de/nachrichten/schleswig-holstein</description>
+    <language>de</language>
+    <copyright>Norddeutscher Rundfunk (NDR)</copyright>
+    <lastBuildDate>Thu, 17 Dec 2026 21:16:20 +0100</lastBuildDate>
+    <pubDate>Thu, 17 Dec 2026 21:16:20 +0100</pubDate>
+    <ttl>90</ttl>
+    <image/>
+    <dc:publisher>ndr.de</dc:publisher>
+    <dc:language>de</dc:language>
+    <dc:rights>Norddeutscher Rundfunk (NDR)</dc:rights>
+    <dc:date>2026-12-17T19:40:19+00:00</dc:date>
+    <dc:source>ndr.de</dc:source>
+    <sy:updatePeriod>hourly</sy:updatePeriod>
+    <sy:updateFrequency>1</sy:updateFrequency>
+    <sy:updateBase>2026-12-17T20:16:20+00:00</sy:updateBase>
+    <items>
+      <rdf:Seq>
+        <rdf:li rdf:resource="6d84fd09-5ac3-461d-87e9-a2d8208643c9"/>
+        <rdf:li rdf:resource="0aaadf47-3b21-45f1-a0dd-b72a779b097c"/>
+        <rdf:l
+<item rdf:about="6d84fd09-5ac3-461d-87e9-a2d8208643c9">
+    <title>Sportlerwahl 2026 in SH: Das sind die Gewinner</title>
+    <link>https://www.ndr.de/sport/mehr_sport/sportlerwahl/sportlerwahl-2026-in-sh,sportlerwahl-152.html</link>
+    <description>Bei einer Sportgala in Neumünster hat der Landessportverband die Sieger geehrt. Sie alle haben Herausragendes geleistet.</description>...
+    <pubDate>Thu, 17 Dec 2026 20:39:59 +0100</pubDate>
+    <guid>6d84fd09-5ac3-461d-87e9-a2d8208643c9</guid>
+    <dc:date>2026-12-17T19:39:59Z</dc:date>
+    <content:encoded><![CDATA[<p> <a href="https://www.ndr.de/sport/mehr_sport/sportlerwahl/sportlerwahl-2026-in-sh,sportlerwahl-152.html"><img src="https://images.ndr.de/image/9d4d4b1e-40f3-4dc8-9eb1-18d0d16c67a2/AAABooWEwhg/AAABnSSvrFg/16x9-big/sportgala-106.jpg?width=1920" alt="Eine Bildcollage mit Tanja Scholz, dem SV Todesfelde und Florian Unruh | picture alliance / Ralf Kuckuck Photography | Ral...
+    <dc:format>text/xml</dc:format>
+    <dc:rights>Norddeutscher Rundfunk (NDR)</dc:rights>
+    <dc:language>de</dc:language>
+    <dc:publisher>ndr.de</dc:publisher>
+    <dc:identifier>sportlerwahl-152</dc:identifier>
+    <dc:subjects></dc:subjects>
+    <dcterms:audience>all</dcterms:audience>
+    <dcterms:isFormatOf rdf:resource="https://www.ndr.de/sport/mehr_sport/sportlerwahl/sportlerwahl-152~rss2.xml"/>
+  </item>
+<item rdf:about="0aaadf47-3b21-45f1-a0dd-b72a779b097c">
+    <title>SG Flensburg-Handewitt wirft Frisch Auf Göppingen aus dem DHB-Pokal und steht im Final Four</title>
+    <link>https://www.ndr.de/sport/handball/Handball-SG-Flensburg-Handewitt,flensburg-handewitt-448.html</link>
+    <description>Die Schleswig-Holsteiner gewannen am Donnerstagabend gegen den Bundesliga-Konkurrent mit 32:27. Bester Werfer war Emil Jakobsen.</description>...
+    <pubDate>Thu, 17 Dec 2026 20:44:33 +0100</pubDate>
+    <guid>0aaadf47-3b21-45f1-a0dd-b72a779b097c</guid>
+    <dc:date>2026-12-17T19:44:33Z</dc:date>
+    <content:encoded><![CDATA[<p> <a href="https://www.ndr.de/sport/handball/Handball-SG-Flensburg-Handewitt,flensburg-handewitt-448.html"><img src="https://images.ndr.de/image/4da5eabb-261c-4925-978f-3d78f7c1c336/AAABooVl7yI/AAABnSSvrFg/16x9-big/handball-1124.jpg?width=1920" alt="Ludvig Jurmala Aström (l.) und Victor Klöve (r.) gegen Kent Robin Tonnesen (SG Flensburg-Handewitt)  | IMAGO / Beautiful S...
+    <dc:format>text/xml</dc:format>
+    <dc:rights>Norddeutscher Rundfunk (NDR)</dc:rights>
+    <dc:language>de</dc:language>
+    <dc:publisher>ndr.de</dc:publisher>
+    <dc:identifier>flensburg-handewitt-448</dc:identifier>
+    <dc:subjects></dc:subjects>
+    <dcterms:audience>all</dcterms:audience>
+    <dcterms:isFormatOf rdf:resource="https://www.ndr.de/sport/handball/flensburg-handewitt-448~rss2.xml"/>
+  </item>
+<item rdf:about="09f42765-3b94-4d71-bbbc-fac2fdd701a8">
+    <title>Sterbehilfe-Vereine: Mehr assistierte Suizide in SH</title>
+    <link>https://www.ndr.de/nachrichten/schleswig-holstein/sterbehilfe-vereine-mehr-assistierte-suizide-in-sh,assistiertersuizid-100.html</link>
+    <description>Seit einem Urteil des Bundesverfassungsgerichts 2020 dürfen Vereine geschäftsmäßig Hilfe beim Suizid anbieten. Wichtige Gesetze fehlen aber.</description>...
+    <pubDate>Thu, 17 Dec 2026 17:25:23 +0100</pubDate>
+    <guid>09f42765-3b94-4d71-bbbc-fac2fdd701a8</guid>
+    <dc:date>2026-12-17T16:25:23Z</dc:date>
+    <content:encoded><![CDATA[<p> <a href="https://www.ndr.de/nachrichten/schleswig-holstein/sterbehilfe-vereine-mehr-assistierte-suizide-in-sh,assistiertersuizid-100.html"><img src="https://images.ndr.de/image/6fe1d84b-10df-4730-aa93-b38cf0802aa3/AAABnjlaEso/AAABnSSvrFg/16x9-big/bilderaktionmv-672.jpg?width=1920" alt="Zwei Sitzbänke auf einem Steg am See | NDR, Cordula Kramer aus Wildeshausen" /></a>...
+    <dc:format>text/xml</dc:format>
+    <dc:rights>Norddeutscher Rundfunk (NDR)</dc:rights>
+    <dc:language>de</dc:language>
+    <dc:publisher>ndr.de</dc:publisher>
+    <dc:identifier>assistiertersuizid-100</dc:identifier>
+    <dc:subjects></dc:subjects>
+    <dcterms:audience>all</dcterms:audience>
+    <dcterms:isFormatOf rdf:resource="https://www.ndr.de/nachrichten/schleswig-holstein/assistiertersuizid-100~rss2.xml"/>
+  </item>
+[trimmed]

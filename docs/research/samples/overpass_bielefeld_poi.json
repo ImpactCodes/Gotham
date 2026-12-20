@@ -1,0 +1,173 @@
+{
+ "version": 0.6,
+ "generator": "Overpass API 0.7.62.11 87bfad18",
+ "osm3s": {
+  "timestamp_osm_base": "2026-12-17T21:20:51Z",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+ },
+ "elements": [
+  {
+   "type": "node",
+   "id": 277788903,
+   "lat": 52.0254281,
+   "lon": 8.5434362,
+   "tags": {
+    "addr:city": "Bielefeld",
+    "addr:country": "DE",
+    "addr:housenumber": "28",
+    "addr:postcode": "33602",
+    "addr:street": "Walther-Rathenau-Straße",
+    "amenity": "restaurant",
+    "check_date": "2026-07-15",
+    "indoor_seating": "yes",
+    "name": "Entrada",
+    "outdoor_seating": "yes",
+    "phone": "+49 521 5202939",
+    "smoking": "outside",
+    "website": "http://www.entrada-bielefeld.de/",
+    "wheelchair": "no"
+   }
+  },
+  {
+   "type": "node",
+   "id": 276399740,
+   "lat": 52.0236342,
+   "lon": 8.5334208,
+   "tags": {
+    "addr:city": "Bielefeld",
+    "addr:country": "DE",
+    "addr:housenumber": "6",
+    "addr:postcode": "33602",
+    "addr:street": "Jahnplatz",
+    "amenity": "fast_food",
+    "brand": "McDonald's",
+    "brand:wikidata": "Q38076",
+    "brand:wikipedia": "en:McDonald's",
+    "check_date": "2026-06-24",
+    "check_date:opening_hours": "2026-06-18",
+    "contact:facebook": "894184837339241",
+    "contact:instagram": "mcd_heiderich",
+    "cuisine": "burger",
+    "drive_through": "no",
+    "email": "kontakt@mcdonalds-heiderich.de",
+    "indoor_seating": "yes",
+    "name": "McDonald's",
+    "opening_hours": "Mo-Tu 08:00-02:00; We 08:00-06:00; Th 10:30-03:00; Fr 08:00-00:00; Sa-Su 00:00-24:00",
+    "outdoor_seating": "no",
+    "phone": "+49 521 179220",
+    "self_service": "yes",
+    "smoking": "no",
+    "takeaway": "yes",
+    "website": "https://www.mcdonalds.com/de/de-de/restaurant-suche.html/l/bielefeld/jahnplatz-6/175",
+    "website:menu": "https://www.mcdonalds.com/de/de-de/produkte/alle-produkte.html",
+    "wheelchair": "yes"
+   }
+  },
+  {
+   "type": "way",
+   "id": 68883200,
+   "center": {
+    "lat": 52.0212098,
+    "lon": 8.5501236
+   },
+   "tags": {
+    "addr:city": "Bielefeld",
+    "addr:country": "DE",
+    "addr:housenumber": "80",
+    "addr:postcode": "33607",
+    "addr:street": "Heeper Straße",
+    "brand": "Netto Marken-Discount",
+    "brand:wikidata": "Q879858",
+    "brand:wikipedia": "de:Netto Marken-Discount",
+    "building": "retail",
+    "building:colour": "#d60e29",
+    "building:material": "brick",
+    "height": "7 m",
+    "name": "Netto Marken-Discount",
+    "opening_hours": "Mo-Sa 07:00-21:00",
+    "operator": "Netto Marken-Discount AG & Co. KG",
+    "roof:colour": "gray",
+    "roof:height": "2 m",
+    "roof:material": "tar_paper",
+    "roof:shape": "gabled",
+    "shop": "supermarket",
+    "website": "https://www.netto-online.de/filialen/Bielefeld/Heeperstr-78/6271/",
+    "wheelchair": "yes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 302244875,
+   "lat": 52.0212323,
+   "lon": 8.5428917,
+   "tags": {
+    "addr:city": "Bielefeld",
+    "addr:country": "DE",
+    "addr:housenumber": "54",
+    "addr:postcode": "33602",
+    "addr:street": "Viktoriastraße",
+    "check_date": "2025-02-10",
+    "name": "Bartsch",
+    "phone": "+49 521 65276",
+    "tourism": "hotel",
+    "website": "https://www.hotel-restaurant-bartsch.de/",
+    "wheelchair": "limited"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1152889874,
+   "center": {
+    "lat": 52.0264623,
+    "lon": 8.5498729
+   },
+   "tags": {
+    "amenity": "fuel",
+    "compressed_air": "no",
+    "fuel:cng": "yes",
+    "fuel:diesel": "yes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 3903676765,
+   "lat": 52.0255691,
+   "lon": 8.5484608,
+   "tags": {
+    "addr:city": "Bielefeld",
+    "addr:country": "DE",
+    "addr:housenumber": "15",
+    "addr:postcode": "33602",
+    "addr:street": "Wilhelm-Bertelsmann-Straße",
+    "check_date": "2026-07-27",
+    "name": "Bosch Haberkorn",
+    "opening_hours": "Mo-Th 07:30-18:00; Fr 07:30-17:00; Sa 09:00-13:00",
+    "phone": "+49 521 68136",
+    "shop": "car_repair",
+    "website": "https://www.boschcarservice.com/de/de/werkstatt/Haberkorn-Bielefeld",
+    "wheelchair": "yes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 441554162,
+   "lat": 52.0212919,
+   "lon": 8.5370232,
+   "tags": {
+    "addr:city": "Bielefeld",
+    "addr:country": "DE",
+    "addr:housenumber": "8",
+    "addr:postcode": "33602",
+    "addr:street": "Viktoriastraße",
+    "amenity": "restaurant",
+    "check_date": "2026-07-03",
+    "cuisine": "pizza;indian",
+    "indoor_seating": "yes",
+    "name": "Pizza Kitchen",
+    "opening_hours": "Mo-Fr 11:30-22:30; Sa 12:30-23:00; Su,PH 16:00-23:00",
+    "outdoor_seating": "no",
+    "wheelchair": "limited"
+   }
+  }
+ ]
+}

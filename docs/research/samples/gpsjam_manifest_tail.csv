@@ -1,0 +1,5 @@
+date,suspect,num_bad_aircraft_hexes,source
+2022-02-14,true,89,adsbexchange
+2026-12-14,false,521,merged
+2026-12-15,false,523,merged
+2026-12-16,false,518,merged

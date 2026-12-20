@@ -1,0 +1,2 @@
+{"status":403,"time":56,"error":{"type":"AccessDeniedHttpException","message":"You are not using an approved appname. Kindly request an appname from ReliefWeb here: https:\/\/apidoc.reliefweb.int\/#appname"}}
+{"status":400,"time":11,"error":{"type":"BadRequestHttpException","message":"Missing appname parameter"}}

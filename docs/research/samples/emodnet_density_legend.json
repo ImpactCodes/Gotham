@@ -1,0 +1,53 @@
+{
+ "Legend": [
+  {
+   "layerName": "vesseldensity_allavg",
+   "title": "Vessel Density Annual Averages - All types",
+   "rules": [
+    {
+     "symbolizers": [
+      {
+       "Raster": {
+        "colormap": {
+         "entries": [
+          {
+           "quantity": "0",
+           "color": "#0B2C7A",
+           "opacity": "0.0"
+          },
+          {
+           "quantity": "0.5",
+           "color": "#20998F"
+          },
+          {
+           "quantity": "2",
+           "color": "#00DB00"
+          },
+          {
+           "quantity": "5",
+           "color": "#FFFF00"
+          },
+          {
+           "quantity": "10",
+           "color": "#EDA113"
+          },
+          {
+           "quantity": "20",
+           "color": "#DD3A1B"
+          },
+          {
+           "quantity": "100",
+           "color": "#9B1800"
+          }
+         ],
+         "type": "ramp"
+        },
+        "opacity": "1.0"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

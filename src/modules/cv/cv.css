@@ -1,0 +1,138 @@
+/* Erkennungsrahmen und Bedienung der Objekterkennung. Präfix cv-. Farben je Klasse: --cv-* aus den Tokens. */
+
+/* ── Überlagerung ─────────────────────────────────────────────────────── */
+.cv-overlay { position: absolute; inset: 0; z-index: 1; overflow: hidden; pointer-events: none; font-family: var(--font-mono); }
+.cv-box { position: absolute; border: calc(1.5 * var(--u)) solid var(--c); border-radius: 1px; box-shadow: 0 0 0 1px color-mix(in srgb, var(--overlay) 65%, transparent), inset 0 0 0 1px color-mix(in srgb, var(--overlay) 45%, transparent); }
+.cv-tag {
+  position: absolute; left: calc(-1.5 * var(--u)); bottom: 100%; padding: 0 calc(3 * var(--u)); background: var(--c); color: var(--on-accent);
+  font: var(--fw-strong) var(--fs-2xs) / 1.45 var(--font-mono); letter-spacing: 0.02em; white-space: nowrap;
+}
+/* Am oberen Bildrand steht die Beschriftung innen, sonst wäre sie abgeschnitten */
+.cv-box.is-in .cv-tag { top: 0; bottom: auto; left: 0; }
+/* Rahmen eines älteren Bildes (YouTube-Vorschaubild, Standbild des Anbieters) über einem laufenden Player: gestrichelt, die
+   Beschriftung nur umrandet. So sieht man, dass sie nicht zum gerade laufenden Bild gehören. */
+.cv-overlay.is-late .cv-box { border-style: dashed; border-width: calc(1.5 * var(--u)); }
+.cv-overlay.is-late .cv-tag { background: var(--overlay); color: var(--c); box-shadow: inset 0 0 0 1px var(--c); }
+/* Spuren: abgeleitete Zuordnung, deshalb dünn und gestrichelt in der Farbe der Klasse */
+.cv-trails { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.cv-trails polyline {
+  fill: none; stroke: var(--c); stroke-width: calc(1.5 * var(--u)); stroke-dasharray: calc(4 * var(--u)) calc(3 * var(--u)); stroke-linecap: round; stroke-linejoin: round;
+  opacity: 0.85; paint-order: stroke;
+}
+
+/* ── Leiste unter dem Bild ────────────────────────────────────────────── */
+/* Außerhalb der Bildfläche: Die Live-Erkennung erfasst nur `[data-cam-view]`. Eine Zeile, Einzelheiten im Tooltip. */
+.cv-strip {
+  display: flex; align-items: center; gap: calc(6 * var(--u)); flex: none; min-width: 0; height: var(--cv-strip-h, calc(20 * var(--u))); padding: 0 var(--sp-2) 0 var(--sp-3);
+  overflow: hidden; background: var(--toolbar); border-top: 1px solid var(--line-soft); color: var(--text-2); white-space: nowrap;
+  font: var(--fs-2xs) / 1 var(--font-mono); text-transform: uppercase; letter-spacing: 0.03em; cursor: default;
+}
+.cv-strip .ui-icon { flex: none; width: calc(11 * var(--u)); height: calc(11 * var(--u)); }
+.cv-strip-state { display: inline-flex; align-items: center; gap: calc(4 * var(--u)); flex: 0 1 auto; min-width: 0; color: var(--text); }
+.cv-strip-state > .ui-icon { color: var(--accent-text); }
+.cv-strip-state > span { overflow: hidden; text-overflow: ellipsis; }
+.cv-strip-detail { color: var(--text-3); }
+.cv-strip-detail::before { content: '·'; margin-right: calc(4 * var(--u)); }
+.cv-chip {
+  display: inline-flex; align-items: center; gap: calc(3 * var(--u)); flex: 0 1 auto; min-width: 0; height: calc(14 * var(--u)); padding: 0 calc(4 * var(--u));
+  border: 1px solid var(--line-strong); border-radius: var(--radius-sm); color: var(--text-2); font: inherit; text-transform: inherit; letter-spacing: inherit; overflow: hidden;
+}
+.cv-chip > span { overflow: hidden; text-overflow: ellipsis; }
+.cv-chip:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }
+/* Bild live: durchgezogen · Standbild: neutral · älteres Bild über laufendem Player: gestrichelt, Warnfarbe */
+.cv-chip-frame.is-live { border-color: var(--accent-line); color: var(--live); }
+.cv-chip-frame.is-still { color: var(--info-text); border-color: var(--info-line); }
+.cv-chip-frame.is-late { border-style: dashed; border-color: var(--warn-line); color: var(--warn-text); }
+.cv-chip-frame.is-none { color: var(--text-3); }
+/* Grundlage: Lizenz durchgezogen, eigene Erlaubnis gestrichelt (Angabe des Nutzers, kein Lizenztext) */
+.cv-chip-basis.is-license { color: var(--text); }
+.cv-chip.is-grant { border-style: dashed; border-color: var(--info-line); color: var(--info-text); cursor: pointer; }
+.cv-chip.is-grant:hover { background: var(--hover); color: var(--text); }
+.cv-chip-basis.is-none { border-color: var(--critical-line); color: var(--critical-text); }
+.cv-chip-short { display: none; }
+.cv-strip-stats { display: inline-flex; align-items: center; gap: calc(7 * var(--u)); flex: 0 1 auto; min-width: 0; margin-left: auto; overflow: hidden; }
+.cv-strip-stats > span { display: inline-flex; align-items: center; gap: calc(3 * var(--u)); flex: none; }
+.cv-strip-stats i { width: calc(7 * var(--u)); height: calc(7 * var(--u)); border-radius: 1px; }
+.cv-strip-stats b { color: var(--text); font-weight: var(--fw-strong); }
+.cv-strip-total { color: var(--text); }
+.cv-strip-none { color: var(--text-3); }
+.cv-strip-error { display: inline-flex; align-items: center; gap: calc(5 * var(--u)); flex: 1 1 0; min-width: 0; color: var(--critical-text); text-transform: none; letter-spacing: 0; font-family: var(--font-ui); font-size: var(--fs-xs); }
+.cv-strip-error.is-desktop { color: var(--warn-text); }
+.cv-strip-error-k { flex: none; font: var(--fw-strong) var(--fs-2xs) / 1 var(--font-mono); text-transform: uppercase; letter-spacing: 0.03em; }
+.cv-strip-error-t { flex: 1 1 0; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.cv-strip-btn { display: inline-flex; align-items: center; gap: 3px; flex: none; height: calc(16 * var(--u)); padding: 0 var(--sp-2); border: 1px solid var(--line-strong); border-radius: var(--radius-sm); color: var(--text); font-size: var(--fs-xs); }
+.cv-strip-btn:hover { background: var(--hover); }
+.cv-strip-btn:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }
+/* Bei einem Fehler hat der Text Vorrang: die Kennzeichen nur als Symbol (Wortlaut im Tooltip) */
+.cv-strip.is-error .cv-chip-long, .cv-strip.is-error .cv-chip-short { display: none; }
+.cv-strip.is-error .cv-chip { flex: none; padding: 0 calc(3 * var(--u)); }
+/* Schmale Flächen (Fenster, Kamerawand): zuerst Einzelheiten, dann Klassennamen, dann lange Texte, zuletzt alle Texte der Kennzeichen */
+@container cam-media (max-width: 64em) { .cv-strip-detail { display: none; } }
+@container cam-media (max-width: 52em) { .cv-strip-cname { display: none; } }
+.cv-strip-none-s { display: none; }
+@container cam-media (max-width: 44em) {
+  .cv-chip-long, .cv-strip-none-l { display: none; }
+  .cv-chip-short, .cv-strip-none-s { display: inline; }
+}
+@container cam-media (max-width: 30em) {
+  .cv-strip-total { display: none; }
+  .cv-strip-stats { gap: calc(5 * var(--u)); }
+}
+@container cam-media (max-width: 24em) {
+  .cv-chip-short { display: none; }
+  .cv-chip { flex: none; padding: 0 calc(3 * var(--u)); }
+}
+/* Vollbild: größer */
+.md-surface:fullscreen > .cv-strip { gap: var(--sp-3); padding: 0 var(--pad); font-size: var(--fs-xs); }
+.md-surface:fullscreen > .cv-strip .cv-chip { height: calc(18 * var(--u)); }
+
+/* ── Sperre und Bedienung ─────────────────────────────────────────────── */
+.cv-lock { display: flex; align-items: flex-start; gap: var(--sp-4); padding: var(--sp-4) var(--pad); border-top: 1px solid var(--line-soft); background: var(--panel-2); font-size: var(--fs-sm); }
+.cv-lock > .ui-icon { flex: none; margin-top: 2px; color: var(--warn-text); }
+.cv-lock > div { flex: 1 1 0; min-width: 0; }
+.cv-lock strong { display: block; font: var(--fw-strong) var(--fs-xs) / 1.5 var(--font-mono); text-transform: uppercase; letter-spacing: var(--track-caps); }
+.cv-lock p { color: var(--text-2); line-height: 1.4; overflow-wrap: anywhere; }
+.cv-lock > .ui-btn { align-self: center; }
+
+.cv-panel { display: flex; flex-direction: column; gap: var(--sp-4); padding: 0 0 var(--sp-4); }
+.cv-panel > :not(.ui-telemetry) { margin: 0 var(--pad); }
+.cv-panel .ui-slider label { flex: 0 0 calc(122 * var(--u)); font-size: var(--fs-sm); }
+.cv-switches { display: flex; flex-wrap: wrap; gap: var(--sp-2) var(--sp-6); }
+.cv-switches .ui-check, .cv-row .ui-check { font-size: var(--fs-sm); }
+.cv-row { display: flex; align-items: center; gap: var(--sp-4); min-width: 0; }
+.cv-row-label { flex: 0 0 calc(122 * var(--u)); color: var(--text-2); font-size: var(--fs-sm); }
+.cv-row .ui-select { flex: 0 1 calc(150 * var(--u)); width: auto; min-width: calc(96 * var(--u)); }
+.cv-row .ui-check { flex: none; align-items: center; }
+.cv-classes { display: flex; flex-wrap: wrap; gap: var(--gap-sm); }
+.cv-class {
+  display: inline-flex; align-items: center; gap: calc(5 * var(--u)); height: var(--chip-h); padding: 0 var(--sp-3); border: 1px dashed var(--line); border-radius: var(--radius-sm);
+  color: var(--text-3); font: var(--fw-medium) var(--fs-2xs) / 1 var(--font-mono); text-transform: uppercase; letter-spacing: 0.02em;
+}
+.cv-class i { width: calc(7 * var(--u)); height: calc(7 * var(--u)); border: 1px solid var(--c); border-radius: 1px; }
+.cv-class b { color: var(--text); font-weight: var(--fw-strong); }
+.cv-class:hover { border-color: var(--line-control); color: var(--text); }
+.cv-class.is-on { border-style: solid; border-color: var(--line-strong); background: var(--panel-2); color: var(--text); }
+.cv-class.is-on i { background: var(--c); }
+.cv-error { color: var(--critical-text); font-size: var(--fs-sm); line-height: 1.4; }
+.cv-hint { display: flex; align-items: center; gap: var(--sp-3); color: var(--warn-text); font-size: var(--fs-sm); }
+.cv-foot { color: var(--text-3); font-size: var(--fs-xs); line-height: 1.45; }
+
+/* ── Grundlage und Bildherkunft im Kamerafenster ──────────────────────── */
+.cv-lock.is-desktop > .ui-icon { color: var(--info-text); }
+.cv-error.is-desktop { display: flex; align-items: flex-start; gap: var(--sp-3); color: var(--warn-text); }
+.cv-error.is-desktop > .ui-icon { flex: none; margin-top: 2px; }
+.cv-error.is-desktop b { font-weight: var(--fw-strong); }
+.cv-panel > .cv-basis { display: grid; gap: 1px; margin: var(--sp-3) var(--pad) 0; background: var(--line-soft); border: 1px solid var(--line-soft); }
+.cv-basis-row { display: grid; grid-template-columns: calc(78 * var(--u)) minmax(0, 1fr); align-items: start; gap: var(--sp-4); padding: var(--sp-3) var(--sp-4); background: var(--panel-2); }
+.cv-basis-row dt { padding-top: 2px; color: var(--text-2); font: var(--fs-xs) / 1.4 var(--font-mono); text-transform: uppercase; letter-spacing: 0.04em; }
+.cv-basis-row dd { display: flex; align-items: flex-start; gap: var(--sp-3); min-width: 0; }
+.cv-basis-row dd > .ui-icon { flex: none; margin-top: 2px; }
+.cv-basis-row dd > .ui-btn { flex: none; margin-left: auto; }
+.cv-basis-text { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.cv-basis-text b { color: var(--text); font-size: var(--fs-sm); font-weight: var(--fw-medium); line-height: 1.35; }
+.cv-basis-text small { color: var(--text-3); font-size: var(--fs-xs); line-height: 1.4; overflow-wrap: anywhere; }
+.cv-basis-row.is-license dd > .ui-icon { color: var(--accent-text); }
+.cv-basis-row.is-grant dd > .ui-icon, .cv-basis-row.is-grant b { color: var(--info-text); }
+.cv-basis-row.is-live dd > .ui-icon { color: var(--live); }
+.cv-basis-row.is-still dd > .ui-icon { color: var(--info-text); }
+.cv-basis-row.is-late dd > .ui-icon, .cv-basis-row.is-late b { color: var(--warn-text); }

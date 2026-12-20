@@ -1,0 +1,50 @@
+{
+ "cameras": {
+  "items": [
+   {
+    "id": 9040,
+    "url": "https://images.wsdot.wa.gov/wsf/Bainbridge/Bainbridge.jpg",
+    "title": "WSF Bainbridge Ferry Holding",
+    "roadName": "Ferries",
+    "direction": "W",
+    "milepost": 0,
+    "lat": 47.62314,
+    "lon": -122.5112,
+    "video": 0
+   },
+   {
+    "id": 9477,
+    "url": "https://images.wsdot.wa.gov/orflow/305vc00023.jpg",
+    "title": "SR 305 at MP 0.2: Winslow Way North",
+    "roadName": "Ferries",
+    "direction": "N",
+    "milepost": 0,
+    "lat": 47.624849,
+    "lon": -122.514133,
+    "video": 0
+   },
+   {
+    "id": 9476,
+    "url": "https://images.wsdot.wa.gov/orflow/305vc00022.jpg",
+    "title": "SR 305 at MP 0.2: Winslow Way South",
+    "roadName": "Ferries",
+    "direction": "S",
+    "milepost": 0,
+    "lat": 47.624849,
+    "lon": -122.514133,
+    "video": 0
+   },
+   {
+    "id": 9478,
+    "url": "https://images.wsdot.wa.gov/orflow/305vc00028.jpg",
+    "title": "SR 305 at MP 0.2: High School Rd North",
+    "roadName": "Ferries",
+    "direction": "N",
+    "milepost": 0,
+    "lat": 47.635773,
+    "lon": -122.515529,
+    "video": 0
+   }
+  ]
+ }
+}

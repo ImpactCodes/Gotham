@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="de" data-theme="gotham" data-density="compact">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <title>GOTHAM Karten-Engine – Testseite</title>
+    <!-- Nur Entwicklungswerkzeug für das Paket L-MAP. Die Oberfläche der Karte baut Paket U2. -->
+    <style>
+      html, body { margin: 0; height: 100%; background: var(--bg); color: var(--text); font: 12px/1.45 var(--font-ui); }
+      #app { display: grid; grid-template-columns: 300px 1fr; height: 100%; }
+      #side { overflow: auto; padding: 8px; background: var(--panel); border-right: 1px solid var(--line); }
+      #side h2 { margin: 10px 0 4px; font-size: 10px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-2); font-weight: 600; }
+      #side button { margin: 0 3px 3px 0; padding: 2px 7px; background: var(--panel-2); color: var(--text); border: 1px solid var(--line); border-radius: 3px; font: inherit; cursor: pointer; }
+      #side button[aria-pressed='true'] { border-color: var(--accent); color: var(--accent-text); }
+      #status, #layers { margin: 0; white-space: pre-wrap; font: 11px/1.4 var(--font-mono); color: var(--telemetry); }
+      #note { color: var(--warn-text); }
+      #map { position: relative; min-width: 0; }
+    </style>
+  </head>
+  <body>
+    <div id="app">
+      <div id="side"></div>
+      <div id="map"></div>
+    </div>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>

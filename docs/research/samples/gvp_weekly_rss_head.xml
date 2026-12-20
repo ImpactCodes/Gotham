@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<rss version="2.0"
+      xmlns:georss="http://www.georss.org/georss"
+      xmlns:atom="https://www.w3.org/2005/Atom">
+	<channel>
+		<title>Smithsonian / USGS Weekly Volcanic Activity Report</title>
+		<link>https://volcano.si.edu/reports_weekly.cfm</link>
+		<description>The Weekly Volcanic Activity Report is a cooperative project between the Smithsonian's Global Volcanism Program and the US Geological Survey's Volcano Hazards Program. Updated by 2300 UTC every Thursday, these notices are preliminary and subject to change as events are studied in more detail. This is not a comprehensive list of eruptions during the week, but rather a summary of activity that meet selected criteria. Carefully reviewed, detailed reports are published in the Bulletin of the Global Volcanism Network.</description>
+		<language>en-us</language>
+		<copyright>Smithsonian Institution</copyright>
+		<managingEditor>kuhns@si.edu (Sally Kuhn Sennert)</managingEditor>
+		<webMaster>gvp@si.edu (Ed Venzke)</webMaster>
+		<atom:link href="https://volcano.si.edu/news/WeeklyVolcanoRSS.xml" rel="self" type="application/rss+xml" />
+		<pubDate>Wed, 02 Dec 2026 04:08:07 -0500</pubDate>
+
+
+
+<item>
+<title>Pelorus Reef (Tonga) - Report for 26 November-2 December 2026 - New Eruptive Activity</title>
+<description>
+&lt;p&gt;The Tonga Geological Services (TGS) reported that submarine eruptive activity at Pelorus Reef was identified in satellite data. At 1051 on 20 November a satellite image showed localized disturbances in the seawater and surface steam emissions near the vent. A pumice raft was located 300 m from the vent. Four submarine sediment plumes extended N from the vent, though their association with distinct explosive events was not determined. On 21 November sediment plumes extended at least 2.62 km NNE and around 1.26 km E from the vent area. Pumice rafts were identified in a satellite image on 22 November between 40 and 120 km from the vent. On 24 November images showed that the discolored water and sediment plumes had drifted even farther away from the vent. The Aviation Color Code was  Yellow (the second lowest level on a four-level scale), the Maritime Alert Level was Red (the highest level on a four-level scale) with advice to stay at least 2 nautical miles (3.7 km) from the vent area, and the Alert Level for residents of Tongatapu was at Green (the first level on a four-level scale).&lt;/p&gt;
+&lt;p&gt;Source: Tonga Geological Services, Governmen

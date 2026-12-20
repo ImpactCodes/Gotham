@@ -1,0 +1,295 @@
+{
+ "fetchedAt": "2026-12-19T17:20Z",
+ "note": "Je BlickFix-Kameraseite: Einbett-Angebot, offizieller iframe, Kopf der Playlist (nur zur Prüfung, nicht eingebunden)",
+ "cameras": [
+  {
+   "page": "https://www.blickfix.eu/live-streams/livestream-webcam-am-campingplatz-allweglehen-in-bayern-berchtesgaden/",
+   "title": "HD live Webcam am Campingplatz Allweglehen in Bayern mit live Wetterbildern",
+   "embedOffered": true,
+   "iframe": "https://tech.blickfix.eu/player/v1/index.php?c=7",
+   "camId": "BI01CAM02",
+   "timeZone": "Europe/Vienna",
+   "playlistStatus": 200,
+   "playlistHead": "#EXTM3U\n#EXT-X-VERSION:6\n#EXT-X-ALLOW-CACHE:NO\n#EXT-X-TARGETDURATION:2\n#EXT-X-MEDIA-SEQUENCE:1797632587\n#EXT-X-INDEPENDENT-SEGMENTS\n#EXTINF:2.000000,\n1080p1797632587.ts\n#EXTINF:2.000000,\n1080p1797632588.ts\n#EXTINF:2.000000,\n1080p1797632589.ts\n#EXTINF:2.000000,\n1080p1797632590.ts\n#EXTINF:2.000000,\n10"
+  },
+  {
+   "page": "https://www.blickfix.eu/live-streams/livestream-webcam-camping-lindlbauer-inzell/",
+   "title": "Livestream Wetterbilder Camping Lindlbauer in Inzell",
+   "embedOffered": true,
+   "iframe": "https://tech.blickfix.eu/player/v1/index.php?c=6",
+   "camId": "BI12CAM01",
+   "timeZone": "Europe/Vienna",
+   "playlistStatus": 200,
+   "playlistHead": "#EXTM3U\n#EXT-X-VERSION:6\n#EXT-X-ALLOW-CACHE:NO\n#EXT-X-TARGETDURATION:2\n#EXT-X-MEDIA-SEQUENCE:1797693295\n#EXT-X-INDEPENDENT-SEGMENTS\n#EXTINF:2.000000,\n1080p1797693295.ts\n#EXTINF:2.000000,\n1080p1797693296.ts\n#EXTINF:2.000000,\n1080p1797693297.ts\n#EXTINF:2.000000,\n1080p1797693298.ts\n#EXTINF:2.000000,\n10"
+  },
+  {
+   "page": "https://www.blickfix.eu/live-streams/livestream-webcam-campingplatz-demmelhof-bad-toelz/",
+   "title": "HD live Webcam am Campingplatz Demmelhof in Bad Tölz - Bayern",
+   "embedOffered": true,
+   "iframe": "https://tech.blickfix.eu/player/v1/index.php?c=3",
+   "camId": "BI09CAM01",
+   "timeZone": "Europe/Vienna",
+   "playlistStatus": 200,
+   "playlistHead": "#EXTM3U\n#EXT-X-VERSION:6\n#EXT-X-ALLOW-CACHE:NO\n#EXT-X-TARGETDURATION:2\n#EXT-X-MEDIA-SEQUENCE:1797658876\n#EXT-X-INDEPENDENT-SEGMENTS\n#EXTINF:2.000000,\n1080p1797658876.ts\n#EXTINF:2.000000,\n1080p1797658877.ts\n#EXTINF:2.000000,\n1080p1797658878.ts\n#EXTINF:2.000000,\n1080p1797658879.ts\n#EXTINF:2.000000,\n10"
+  },
+  {
+   "page": "https://www.blickfix.eu/live-streams/livestream-webcam-des-campingplatz-stein-am-simssee/",
+   "title": "Aktuelle HD Live Wetterbilder von Camping Stein am Simssee",
+   "embedOffered": true,
+   "iframe": "https://tech.blickfix.eu/player/v1/index.php?c=4",
+   "camId": "BI13CAM01",
+   "timeZone": "Europe/Vienna",
+   "playlistStatus": 200,
+   "playlistHead": "#EXTM3U\n#EXT-X-VERSION:6\n#EXT-X-ALLOW-CACHE:NO\n#EXT-X-TARGETDURATION:2\n#EXT-X-MEDIA-SEQUENCE:1797686724\n#EXT-X-INDEPENDENT-SEGMENTS\n#EXTINF:2.000000,\n1080p1797686724.ts\n#EXTINF:2.000000,\n1080p1797686725.ts\n#EXTINF:2.000000,\n1080p1797686726.ts\n#EXTINF:2.000000,\n1080p1797686727.ts\n#EXTINF:2.000000,\n10"
+  },
+  {
+   "page": "https://www.blickfix.eu/live-streams/livestream-webcam-in-berchtesgaden-am-hotel-edelweiss/",
+   "title": "Live-Streaming Webcam mit Blick auf das Hotel Edelweiss Berchtesgaden",
+   "embedOffered": true,
+   "iframe": "https://tech.blickfix.eu/player/v1/index.php?c=8",
+   "camId": "BI08CAM01",
+   "timeZone": "Europe/Vienna",
+   "playlistStatus": 200,
+   "playlistHead": "#EXTM3U\n#EXT-X-VERSION:6\n#EXT-X-ALLOW-CACHE:NO\n#EXT-X-TARGETDURATION:2\n#EXT-X-MEDIA-SEQUENCE:1797635000\n#EXT-X-INDEPENDENT-SEGMENTS\n#EXTINF:2.000000,\n1080p1797635000.ts\n#EXTINF:2.000000,\n1080p1797635001.ts\n#EXTINF:2.000000,\n1080p1797635002.ts\n#EXTINF:2.000000,\n1080p1797635003.ts\n#EXTINF:2.000000,\n10"
+  },
+  {
+   "page": "https://www.blickfix.eu/live-streams/livestream-webcam-in-schoenau-am-koenigssee-bayern/",
+   "title": "BlickFix Livestream-Webcam in Schönau am Königssee",
+   "embedOffered": true,
+   "iframe": "https://tech.blickfix.eu/player/v1/index.php?c=1",
+   "camId": "BI02CAM04",
+   "timeZone": "Europe/Vienna",
+   "playlistStatus": 200,
+   "playlistHead": "#EXTM3U\n#EXT-X-VERSION:6\n#EXT-X-ALLOW-CACHE:NO\n#EXT-X-TARGETDURATION:2\n#EXT-X-MEDIA-SEQUENCE:1797667915\n#EXT-X-INDEPENDENT-SEGMENTS\n#EXTINF:2.000000,\n1080p1797667915.ts\n#EXTINF:2.000000,\n1080p1797667916.ts\n#EXTINF:2.000000,\n1080p1797667917.ts\n#EXTINF:2.000000,\n1080p1797667918.ts\n#EXTINF:2.000000,\n10"
+  },
+  {
+   "page": "https://www.blickfix.eu/live-streams/livestream-webcam-in-schoenau-am-wellnesshotel-zechmeisterlehen/",
+   "title": "Live Wetterbilder vom Wellnesshotel Zechmeisterlehen in Schönau am Königssee",
+   "embedOffered": true,
+   "iframe": "https://tech.blickfix.eu/player/v1/index.php?c=2",
+   "camId": "BI10CAM01",
+   "timeZone": "Europe/Vienna",
+   "playlistStatus": 200,
+   "playlistHead": "#EXTM3U\n#EXT-X-VERSION:6\n#EXT-X-ALLOW-CACHE:NO\n#EXT-X-TARGETDURATION:2\n#EXT-X-MEDIA-SEQUENCE:1797564337\n#EXT-X-INDEPENDENT-SEGMENTS\n#EXTINF:2.000000,\n1080p1797564337.ts\n#EXTINF:2.000000,\n1080p1797564338.ts\n#EXTINF:2.000000,\n1080p1797564339.ts\n#EXTINF:2.000000,\n1080p1797564340.ts\n#EXTINF:2.000000,\n10"
+  },
+  {
+   "page": "https://www.blickfix.eu/live-streams/livestream-webcam-waging-strandcamp-campingplatz/",
+   "title": "Webcam Waging - Livestream Bilder Strandcamp - aktuelle Wetterbilder aus Waging",
+   "embedOffered": true,
+   "iframe": "https://tech.blickfix.eu/player/v1/index.php?c=12",
+   "camId": "BI06CAM02",
+   "timeZone": "Europe/Vienna",
+   "playlistStatus": 200,
+   "playlistHead": "#EXTM3U\n#EXT-X-VERSION:6\n#EXT-X-ALLOW-CACHE:NO\n#EXT-X-TARGETDURATION:2\n#EXT-X-MEDIA-SEQUENCE:1797633441\n#EXT-X-INDEPENDENT-SEGMENTS\n#EXTINF:2.000000,\n1080p1797633441.ts\n#EXTINF:2.000000,\n1080p1797633442.ts\n#EXTINF:2.000000,\n1080p1797633443.ts\n#EXTINF:2.000000,\n1080p1797633444.ts\n#EXTINF:2.000000,\n10"
+  },
+  {
+   "page": "https://www.blickfix.eu/live-streams/storchen-webcam-geiselwind-pfarramt/",
+   "title": "BlickFix Storchen-Webcam Pfarramt Geiselwind",
+   "embedOffered": false,
+   "iframe": "https://tech.blickfix.eu/player/v1/index.php?c=11",
+   "camId": "BI17CAM01",
+   "playlistStatus": 404,
+   "playlistHead": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">\n<html><head>\n<title>404 Not Found</title>\n</head><body>\n<h1>Not Found</h1>\n<p>The requested URL was not found on this server.</p>\n</body></html>\n"
+  },
+  {
+   "page": "https://www.blickfix.eu/live-streams/webcam-hotel-edelweiss-aussicht-watzmann/",
+   "title": "Webcam von der Dachterrasse des Hotel Edelweiss Berchtesgaden mit Blick auf den Watzmann",
+   "embedOffered": true,
+   "iframe": "https://tech.blickfix.eu/player/v1/index.php?c=15",
+   "camId": "BI08CAM02",
+   "timeZone": "Europe/Vienna",
+   "playlistStatus": 404,
+   "playlistHead": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">\n<html><head>\n<title>404 Not Found</title>\n</head><body>\n<h1>Not Found</h1>\n<p>The requested URL was not found on this server.</p>\n</body></html>\n"
+  },
+  {
+   "page": "https://www.blickfix.eu/live-streams/webcam-obersalzberg-watzmann-im-blick/",
+   "title": "Webcam Obersalzberg Berchtesgaden Aktuelle Wetterbilder",
+   "embedOffered": true,
+   "iframe": "https://tech.blickfix.eu/player/v1/index.php?c=14",
+   "camId": "BI03CAM01",
+   "timeZone": "Europe/Vienna",
+   "playlistStatus": 404,
+   "playlistHead": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">\n<html><head>\n<title>404 Not Found</title>\n</head><body>\n<h1>Not Found</h1>\n<p>The requested URL was not found on this server.</p>\n</body></html>\n"
+  },
+  {
+   "page": "https://www.blickfix.eu/live-streams/webcam-panoramabild-berchtesgaden-oberau-alpinhotel/",
+   "title": "Panoramabild Berchtesgaden Oberau mit Alpinhotel",
+   "embedOffered": true,
+   "iframe": "https://tech.blickfix.eu/player/v1/index.php?c=10",
+   "camId": "BI15CAM01",
+   "timeZone": "Europe/Vienna",
+   "playlistStatus": 404,
+   "playlistHead": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">\n<html><head>\n<title>404 Not Found</title>\n</head><body>\n<h1>Not Found</h1>\n<p>The requested URL was not found on this server.</p>\n</body></html>\n"
+  },
+  {
+   "page": "https://www.blickfix.eu/live-streams/webcam-ramsau-haus-urban-bergsteigerdorf-aussicht-berge/",
+   "title": "Webcam beim Haus Urban in der Ramsau Aktuelle Wetterbilder",
+   "embedOffered": true,
+   "iframe": "https://tech.blickfix.eu/player/v1/index.php?c=13",
+   "camId": "BI04CAM01",
+   "timeZone": "Europe/Vienna",
+   "playlistStatus": 404,
+   "playlistHead": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">\n<html><head>\n<title>404 Not Found</title>\n</head><body>\n<h1>Not Found</h1>\n<p>The requested URL was not found on this server.</p>\n</body></html>\n"
+  },
+  {
+   "page": "https://www.blickfix.eu/live-streams/webcam-skilifte-skigebiet-obersalzberg-mit-skischule/",
+   "title": "BlickFix Webcam Skischule Obersalzberg aktuelle Wetterbilder",
+   "embedOffered": true,
+   "iframe": "https://tech.blickfix.eu/player/v1/index.php?c=9",
+   "camId": "BI05CAM01",
+   "timeZone": "Europe/Vienna",
+   "playlistStatus": 404,
+   "playlistHead": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">\n<html><head>\n<title>404 Not Found</title>\n</head><body>\n<h1>Not Found</h1>\n<p>The requested URL was not found on this server.</p>\n</body></html>\n"
+  },
+  {
+   "page": "https://www.blickfix.eu/live-streams/webcam-waging-strandcamp-seeblick/",
+   "title": "Wetterbilder Waging - Campingplatz Strandcamp - Bilder Wetter Waginger See",
+   "embedOffered": true,
+   "iframe": "https://tech.blickfix.eu/player/v1/index.php?c=5",
+   "camId": "BI06CAM01",
+   "timeZone": "Europe/Vienna",
+   "playlistStatus": 404,
+   "playlistHead": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">\n<html><head>\n<title>404 Not Found</title>\n</head><body>\n<h1>Not Found</h1>\n<p>The requested URL was not found on this server.</p>\n</body></html>\n"
+  }
+ ],
+ "probe": [
+  {
+   "title": "HD live Webcam am Campingplatz Allweglehen in Bayern mit live Wetterbildern",
+   "iframe": "https://tech.blickfix.eu/player/v1/index.php?c=7",
+   "playlist": 200,
+   "lastModified": null,
+   "segStatus": 206,
+   "bytes": 65536,
+   "streamTypes": [
+    "0x1b"
+   ],
+   "video": true,
+   "audio": false,
+   "size": {
+    "width": 1920,
+    "height": 1080,
+    "profile": 77
+   }
+  },
+  {
+   "title": "Livestream Wetterbilder Camping Lindlbauer in Inzell",
+   "iframe": "https://tech.blickfix.eu/player/v1/index.php?c=6",
+   "playlist": 200,
+   "lastModified": null,
+   "segStatus": 206,
+   "bytes": 65536,
+   "streamTypes": [
+    "0x1b"
+   ],
+   "video": true,
+   "audio": false,
+   "size": {
+    "width": 1920,
+    "height": 1080,
+    "profile": 77
+   }
+  },
+  {
+   "title": "HD live Webcam am Campingplatz Demmelhof in Bad Tölz - Bayern",
+   "iframe": "https://tech.blickfix.eu/player/v1/index.php?c=3",
+   "playlist": 200,
+   "lastModified": null,
+   "segStatus": 206,
+   "bytes": 65536,
+   "streamTypes": [
+    "0x1b"
+   ],
+   "video": true,
+   "audio": false,
+   "size": {
+    "width": 1920,
+    "height": 1080,
+    "profile": 77
+   }
+  },
+  {
+   "title": "Aktuelle HD Live Wetterbilder von Camping Stein am Simssee",
+   "iframe": "https://tech.blickfix.eu/player/v1/index.php?c=4",
+   "playlist": 200,
+   "lastModified": null,
+   "segStatus": 206,
+   "bytes": 65536,
+   "streamTypes": [
+    "0x1b"
+   ],
+   "video": true,
+   "audio": false,
+   "size": {
+    "width": 1920,
+    "height": 1080,
+    "profile": 77
+   }
+  },
+  {
+   "title": "Live-Streaming Webcam mit Blick auf das Hotel Edelweiss Berchtesgaden",
+   "iframe": "https://tech.blickfix.eu/player/v1/index.php?c=8",
+   "playlist": 200,
+   "lastModified": null,
+   "segStatus": 206,
+   "bytes": 65536,
+   "streamTypes": [
+    "0x1b"
+   ],
+   "video": true,
+   "audio": false,
+   "size": {
+    "width": 1920,
+    "height": 1080,
+    "profile": 77
+   }
+  },
+  {
+   "title": "BlickFix Livestream-Webcam in Schönau am Königssee",
+   "iframe": "https://tech.blickfix.eu/player/v1/index.php?c=1",
+   "playlist": 200,
+   "lastModified": null,
+   "segStatus": 404,
+   "bytes": 236,
+   "streamTypes": [],
+   "video": false,
+   "audio": false,
+   "size": null
+  },
+  {
+   "title": "Live Wetterbilder vom Wellnesshotel Zechmeisterlehen in Schönau am Königssee",
+   "iframe": "https://tech.blickfix.eu/player/v1/index.php?c=2",
+   "playlist": 200,
+   "lastModified": null,
+   "segStatus": 206,
+   "bytes": 65536,
+   "streamTypes": [
+    "0x1b"
+   ],
+   "video": true,
+   "audio": false,
+   "size": {
+    "width": 1920,
+    "height": 1080,
+    "profile": 77
+   }
+  },
+  {
+   "title": "Webcam Waging - Livestream Bilder Strandcamp - aktuelle Wetterbilder aus Waging",
+   "iframe": "https://tech.blickfix.eu/player/v1/index.php?c=12",
+   "playlist": 200,
+   "lastModified": null,
+   "segStatus": 206,
+   "bytes": 65536,
+   "streamTypes": [
+    "0x1b"
+   ],
+   "video": true,
+   "audio": false,
+   "size": {
+    "width": 1920,
+    "height": 1080,
+    "profile": 77
+   }
+  }
+ ]
+}

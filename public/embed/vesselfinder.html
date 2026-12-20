@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<!--
+  Isolierte Seite für die offizielle Einbettung der VesselFinder-Karte (https://www.vesselfinder.com/embed).
+  GOTHAM lädt sie nur in einem Rahmen mit sandbox="allow-scripts allow-popups" (ohne allow-same-origin): Die Seite und das
+  Skript des Anbieters laufen dadurch in einem eigenen, leeren Ursprung, ohne Zugriff auf die App, ihre Daten oder ihren Speicher.
+  Keine Inline-Skripte und keine Inline-Stile, damit die Richtlinie unten ohne Hash auskommt.
+-->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://www.vesselfinder.com; frame-src https://www.vesselfinder.com; style-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex">
+<title>VesselFinder – eingebettete Schiffskarte</title>
+<link rel="stylesheet" href="vesselfinder.css">
+</head>
+<body>
+<p id="note" hidden></p>
+<!-- 1. Geprüfte Werte aus der Adresse als Variablen des Anbieterskripts setzen (synchron, vor aismap.js) -->
+<script src="vesselfinder-params.js"></script>
+<!-- 2. Offizielles Skript, unverändert und synchron: Es schreibt beim Laden den Kartenrahmen in dieses Dokument -->
+<script src="https://www.vesselfinder.com/aismap.js"></script>
+<!-- 3. Dem umgebenden Fenster melden, ob der Kartenrahmen entstanden ist -->
+<script src="vesselfinder-status.js"></script>
+</body>
+</html>

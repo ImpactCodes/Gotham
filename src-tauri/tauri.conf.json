@@ -1,0 +1,108 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Palantir GOTHAM",
+  "version": "1.0.0",
+  "identifier": "local.gotham.workspace",
+  "build": {
+    "devUrl": "http://localhost:1420",
+    "frontendDist": "../dist",
+    "beforeDevCommand": "npm run dev",
+    "beforeBuildCommand": "npm run build"
+  },
+  "app": {
+    "withGlobalTauri": false,
+    "windows": [],
+    "security": {
+      "capabilities": ["app-windows"],
+      "dangerousDisableAssetCspModification": ["style-src"],
+      "csp": {
+        "default-src": "'self'",
+        "script-src": "'self' 'wasm-unsafe-eval' https://www.vesselfinder.com/aismap.js",
+        "worker-src": "'self' blob:",
+        "style-src": "'self' 'unsafe-inline'",
+        "font-src": "'self' data:",
+        "img-src": [
+          "'self'", "data:", "blob:",
+          "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/", "https://weathercam.digitraffic.fi", "https://cwwp2.dot.ca.gov",
+          "https://www.foto-webcam.eu/webcam/", "https://www.bretten.de/sites/default/files/Webcm_Mark/", "https://www.bretten.de/sites/default/files/Webcm_Pfeif/", "https://kamera.atlas.vegvesen.no/api/images/",
+          "https://www.vegagerdin.is/vgdata/vefmyndavelar/", "https://www.cita.lu/info_trafic/cameras/images/", "https://mct.gencat.cat/mct2bo/", "https://etraffic.dgt.es/camarasEtraffic/",
+          "https://www.autobrennero.it/WebCamImg/", "https://www.drivebc.ca/images/", "https://trafficcam.calgary.ca", "https://opendata.toronto.ca/transportation/tmc/rescucameraimages/",
+          "https://images.wsdot.wa.gov", "https://cctv.travelmidwest.com/snapshots/", "https://usgs-nims-images.s3.amazonaws.com/720/", "https://imgproxy.windy.com",
+          "https://embed.skylinewebcams.com/img/", "https://www.hamburg-webcam.com/webcam/images/",
+          "https://effwebcam.mpifr-bonn.mpg.de/EffObs/Main_files/",
+          "https://opendata.dwd.de/weather/webcam/", "https://cdn.livespotting.com/vpu/"
+        ],
+        "media-src": ["'self'", "blob:", "data:", "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/"],
+        "connect-src": [
+          "'self'", "ipc:", "http://ipc.localhost", "blob:", "data:", "https://*.livespotting.com/vpu/",
+          "https://tiles.openfreemap.org", "https://sgx.geodatenzentrum.de", "https://tiles.maps.eox.at",
+          "https://s3.amazonaws.com/elevation-tiles-prod/", "https://tiles.mapterhorn.com", "https://tile.opentopomap.org",
+          "https://tilecache.rainviewer.com", "https://maps.dwd.de", "https://gibs.earthdata.nasa.gov",
+          "https://tiles.openseamap.org", "https://tiles.openrailwaymap.org",
+          "https://daserste-live.ard-mcdn.de", "https://zdf-hls-15.akamaized.net", "https://tagesschau.akamaized.net",
+          "https://live.france24.com", "https://live-hls-apps-aje-fa.getaj.net", "https://dwamdstream102.akamaized.net",
+          "https://*.hls.nhkworld.jp", "https://wzmedia.dot.ca.gov",
+          "https://ows.emodnet-humanactivities.eu/wms"
+        ],
+        "frame-src": "http://tauri.localhost/embed/ https://www.youtube.com https://webcams.windy.com https://www.vesselfinder.com https://tech.blickfix.eu/player/v1/ https://g0.ipcamlive.com/player/",
+        "object-src": "'none'",
+        "base-uri": "'self'",
+        "form-action": "'none'"
+      },
+      "devCsp": {
+        "default-src": "'self'",
+        "script-src": "'self' 'wasm-unsafe-eval' 'unsafe-inline' https://www.vesselfinder.com/aismap.js",
+        "worker-src": "'self' blob:",
+        "style-src": "'self' 'unsafe-inline'",
+        "font-src": "'self' data:",
+        "img-src": [
+          "'self'", "data:", "blob:",
+          "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/", "https://weathercam.digitraffic.fi", "https://cwwp2.dot.ca.gov",
+          "https://www.foto-webcam.eu/webcam/", "https://www.bretten.de/sites/default/files/Webcm_Mark/", "https://www.bretten.de/sites/default/files/Webcm_Pfeif/", "https://kamera.atlas.vegvesen.no/api/images/",
+          "https://www.vegagerdin.is/vgdata/vefmyndavelar/", "https://www.cita.lu/info_trafic/cameras/images/", "https://mct.gencat.cat/mct2bo/", "https://etraffic.dgt.es/camarasEtraffic/",
+          "https://www.autobrennero.it/WebCamImg/", "https://www.drivebc.ca/images/", "https://trafficcam.calgary.ca", "https://opendata.toronto.ca/transportation/tmc/rescucameraimages/",
+          "https://images.wsdot.wa.gov", "https://cctv.travelmidwest.com/snapshots/", "https://usgs-nims-images.s3.amazonaws.com/720/", "https://imgproxy.windy.com",
+          "https://embed.skylinewebcams.com/img/", "https://www.hamburg-webcam.com/webcam/images/",
+          "https://effwebcam.mpifr-bonn.mpg.de/EffObs/Main_files/",
+          "https://opendata.dwd.de/weather/webcam/", "https://cdn.livespotting.com/vpu/"
+        ],
+        "media-src": ["'self'", "blob:", "data:", "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/"],
+        "connect-src": [
+          "'self'", "ipc:", "http://ipc.localhost", "ws://localhost:1420", "blob:", "data:", "https://*.livespotting.com/vpu/",
+          "https://tiles.openfreemap.org", "https://sgx.geodatenzentrum.de", "https://tiles.maps.eox.at",
+          "https://s3.amazonaws.com/elevation-tiles-prod/", "https://tiles.mapterhorn.com", "https://tile.opentopomap.org",
+          "https://tilecache.rainviewer.com", "https://maps.dwd.de", "https://gibs.earthdata.nasa.gov",
+          "https://tiles.openseamap.org", "https://tiles.openrailwaymap.org",
+          "https://daserste-live.ard-mcdn.de", "https://zdf-hls-15.akamaized.net", "https://tagesschau.akamaized.net",
+          "https://live.france24.com", "https://live-hls-apps-aje-fa.getaj.net", "https://dwamdstream102.akamaized.net",
+          "https://*.hls.nhkworld.jp", "https://wzmedia.dot.ca.gov",
+          "https://ows.emodnet-humanactivities.eu/wms"
+        ],
+        "frame-src": "http://localhost:1420/embed/ https://www.youtube.com https://webcams.windy.com https://www.vesselfinder.com https://tech.blickfix.eu/player/v1/ https://g0.ipcamlive.com/player/",
+        "object-src": "'none'",
+        "base-uri": "'self'",
+        "form-action": "'none'"
+      }
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "publisher": "Palantir GOTHAM",
+    "copyright": "Unabhängige, private Entwicklung (2026). Nicht mit Palantir Technologies Inc. verbunden.",
+    "category": "Productivity",
+    "shortDescription": "Palantir GOTHAM",
+    "longDescription": "Lokale Plattform für Recherche, Lagebild und Analyse mit offenen Daten",
+    "icon": ["icons/32x32.png", "icons/128x128.png", "icons/128x128@2x.png", "icons/icon.ico"],
+    "windows": {
+      "webviewInstallMode": { "type": "downloadBootstrapper", "silent": true },
+      "nsis": {
+        "installMode": "currentUser",
+        "languages": ["German", "English"],
+        "displayLanguageSelector": false,
+        "installerIcon": "icons/icon.ico",
+        "uninstallerIcon": "icons/icon.ico"
+      }
+    }
+  }
+}

@@ -1,0 +1,1 @@
+{"help": "https://ckan.govdata.de/api/3/action/help_show?name=package_search", "success": true, "result": {"count": 3028, "facets": {}, "results": [{"name": "produktionsindex-energie", "title": "Produktionsindex Energie", "license_id": "", "metadata_modified": "2026-11-12T09:48:41.105964"}], "sort": "score desc, metadata_modified desc", "search_facets": {}}}

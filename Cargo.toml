@@ -1,0 +1,48 @@
+[workspace]
+resolver = "3"
+members = ["crates/gotham-core", "crates/gotham-dev", "src-tauri"]
+
+[workspace.package]
+version = "1.0.0"
+edition = "2024"
+license = "UNLICENSED"
+publish = false
+
+[workspace.dependencies]
+gotham-core = { path = "crates/gotham-core" }
+tokio = { version = "1.54", features = ["rt-multi-thread", "macros", "sync", "time", "net", "fs", "io-util"] }
+tokio-util = { version = "0.7", features = ["rt"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+base64 = "0.23"
+futures-util = "0.3"
+bytes = "1"
+
+[profile.dev]
+debug = "line-tables-only"
+incremental = true
+
+[profile.dev.package."*"]
+debug = false
+
+[profile.release]
+lto = "thin"
+strip = true
+panic = "unwind"
+codegen-units = 16
+
+# Keep crypto, compression and SQLite fast in debug builds (tests, dev server).
+[profile.dev.package.libsqlite3-sys]
+opt-level = 3
+[profile.dev.package.argon2]
+opt-level = 3
+[profile.dev.package.blake2]
+opt-level = 3
+[profile.dev.package.chacha20]
+opt-level = 3
+[profile.dev.package.poly1305]
+opt-level = 3
+[profile.dev.package.zlib-rs]
+opt-level = 3
+[profile.dev.package.sha2]
+opt-level = 3

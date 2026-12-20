@@ -1,0 +1,445 @@
+[
+ {
+  "categories": [
+   {
+    "id": "city",
+    "name": "Stadt"
+   },
+   {
+    "id": "meteo",
+    "name": "Wetter"
+   }
+  ],
+  "clusterSize": 8,
+  "images": {
+   "current": {
+    "icon": "https://imgproxy.windy.com/_/icon/plain/current/1756453172/original.jpg?v=2",
+    "preview": "https://imgproxy.windy.com/_/preview/plain/current/1756453172/original.jpg?v=2",
+    "thumbnail": "https://imgproxy.windy.com/_/thumbnail/plain/current/1756453172/original.jpg?v=2"
+   },
+   "daylight": {
+    "icon": "https://imgproxy.windy.com/_/icon/plain/daylight/1756453172/original.jpg?v=2",
+    "preview": "https://imgproxy.windy.com/_/preview/plain/daylight/1756453172/original.jpg?v=2",
+    "thumbnail": "https://imgproxy.windy.com/_/thumbnail/plain/daylight/1756453172/original.jpg?v=2"
+   },
+   "sizes": {
+    "icon": {
+     "height": 48,
+     "width": 48
+    },
+    "preview": {
+     "height": 224,
+     "width": 400
+    },
+    "thumbnail": {
+     "height": 112,
+     "width": 200
+    }
+   }
+  },
+  "lastUpdatedOn": "2026-12-19T00:00:20.000Z",
+  "location": {
+   "city": "Hamburg",
+   "continent": "Europa",
+   "continent_code": "EU",
+   "country": "Deutschland",
+   "country_code": "DE",
+   "latitude": 53.55944,
+   "longitude": 9.9929,
+   "region": "Hamburg",
+   "region_code": "DE.04"
+  },
+  "player": {
+   "day": "https://webcams.windy.com/webcams/public/embed/player/1756453172/day",
+   "lifetime": "https://webcams.windy.com/webcams/public/embed/player/1756453172/lifetime",
+   "month": "https://webcams.windy.com/webcams/public/embed/player/1756453172/month",
+   "year": "https://webcams.windy.com/webcams/public/embed/player/1756453172/year"
+  },
+  "status": "active",
+  "title": "Hamburg",
+  "urls": {
+   "detail": "https://windy.com/webcams/1756453172",
+   "edit": "https://webcams-admin.windy.com/webcams/1756453172",
+   "provider": "https://www.hansemerkur.de/addon/webcam/current169.jpg"
+  },
+  "viewCount": 16980,
+  "webcamId": 1756453172
+ },
+ {
+  "categories": [
+   {
+    "id": "port",
+    "name": "Hafen"
+   },
+   {
+    "id": "meteo",
+    "name": "Wetter"
+   }
+  ],
+  "clusterSize": 1,
+  "images": {
+   "current": {
+    "icon": "https://imgproxy.windy.com/_/icon/plain/current/1793873706/original.jpg?v=2",
+    "preview": "https://imgproxy.windy.com/_/preview/plain/current/1793873706/original.jpg?v=2",
+    "thumbnail": "https://imgproxy.windy.com/_/thumbnail/plain/current/1793873706/original.jpg?v=2"
+   },
+   "daylight": {
+    "icon": "https://imgproxy.windy.com/_/icon/plain/daylight/1793873706/original.jpg?v=2",
+    "preview": "https://imgproxy.windy.com/_/preview/plain/daylight/1793873706/original.jpg?v=2",
+    "thumbnail": "https://imgproxy.windy.com/_/thumbnail/plain/daylight/1793873706/original.jpg?v=2"
+   },
+   "sizes": {
+    "icon": {
+     "height": 48,
+     "width": 48
+    },
+    "preview": {
+     "height": 224,
+     "width": 400
+    },
+    "thumbnail": {
+     "height": 112,
+     "width": 200
+    }
+   }
+  },
+  "lastUpdatedOn": "2026-12-19T00:21:57.000Z",
+  "location": {
+   "city": "Schenefeld",
+   "continent": "Europa",
+   "continent_code": "EU",
+   "country": "Deutschland",
+   "country_code": "DE",
+   "latitude": 53.54654,
+   "longitude": 9.86295,
+   "region": "Schleswig-Holstein",
+   "region_code": "DE.10"
+  },
+  "player": {
+   "day": "https://webcams.windy.com/webcams/public/embed/player/1793873706/day",
+   "lifetime": "https://webcams.windy.com/webcams/public/embed/player/1793873706/lifetime",
+   "month": "https://webcams.windy.com/webcams/public/embed/player/1793873706/month",
+   "year": "https://webcams.windy.com/webcams/public/embed/player/1793873706/year"
+  },
+  "status": "active",
+  "title": "Schenefeld: Finkenwerder - Airbus Airfield Hamburg-Finkenwerder - Waltershofer Hafen",
+  "urls": {
+   "detail": "https://windy.com/webcams/1793873706",
+   "edit": "https://webcams-admin.windy.com/webcams/1793873706",
+   "provider": "https://www.hafen-hamburg.de/de/erlebnis/webcam-teufelsbrueck/"
+  },
+  "viewCount": 10149,
+  "webcamId": 1793873706
+ },
+ {
+  "categories": [
+   {
+    "id": "port",
+    "name": "Hafen"
+   }
+  ],
+  "clusterSize": 2,
+  "images": {
+   "current": {
+    "icon": "https://imgproxy.windy.com/_/icon/plain/current/1575671430/original.jpg?v=2",
+    "preview": "https://imgproxy.windy.com/_/preview/plain/current/1575671430/original.jpg?v=2",
+    "thumbnail": "https://imgproxy.windy.com/_/thumbnail/plain/current/1575671430/original.jpg?v=2"
+   },
+   "daylight": {
+    "icon": "https://imgproxy.windy.com/_/icon/plain/daylight/1575671430/original.jpg?v=2",
+    "preview": "https://imgproxy.windy.com/_/preview/plain/daylight/1575671430/original.jpg?v=2",
+    "thumbnail": "https://imgproxy.windy.com/_/thumbnail/plain/daylight/1575671430/original.jpg?v=2"
+   },
+   "sizes": {
+    "icon": {
+     "height": 48,
+     "width": 48
+    },
+    "preview": {
+     "height": 224,
+     "width": 400
+    },
+    "thumbnail": {
+     "height": 112,
+     "width": 200
+    }
+   }
+  },
+  "lastUpdatedOn": "2026-12-19T00:20:37.000Z",
+  "location": {
+   "city": "Hamburg",
+   "continent": "Europa",
+   "continent_code": "EU",
+   "country": "Deutschland",
+   "country_code": "DE",
+   "latitude": 53.54371,
+   "longitude": 9.9419,
+   "region": "Hamburg",
+   "region_code": "DE.04"
+  },
+  "player": {
+   "day": "https://webcams.windy.com/webcams/public/embed/player/1575671430/day",
+   "lifetime": "https://webcams.windy.com/webcams/public/embed/player/1575671430/lifetime",
+   "live": "https://webcams.windy.com/webcams/public/embed/player/1575671430/live",
+   "month": "https://webcams.windy.com/webcams/public/embed/player/1575671430/month",
+   "year": "https://webcams.windy.com/webcams/public/embed/player/1575671430/year"
+  },
+  "status": "active",
+  "title": "Hamburg: Livespotting - Webcam am Cruise Center in Altona im Hamburger Hafen",
+  "urls": {
+   "detail": "https://windy.com/webcams/1575671430",
+   "edit": "https://webcams-admin.windy.com/webcams/1575671430",
+   "provider": "https://www.bl-gruppe.de/"
+  },
+  "viewCount": 55842,
+  "webcamId": 1575671430
+ },
+ {
+  "categories": [
+   {
+    "id": "port",
+    "name": "Hafen"
+   }
+  ],
+  "clusterSize": 1,
+  "images": {
+   "current": {
+    "icon": "https://imgproxy.windy.com/_/icon/plain/current/1793900556/original.jpg?v=2",
+    "preview": "https://imgproxy.windy.com/_/preview/plain/current/1793900556/original.jpg?v=2",
+    "thumbnail": "https://imgproxy.windy.com/_/thumbnail/plain/current/1793900556/original.jpg?v=2"
+   },
+   "daylight": {
+    "icon": "https://imgproxy.windy.com/_/icon/plain/daylight/1793900556/original.jpg?v=2",
+    "preview": "https://imgproxy.windy.com/_/preview/plain/daylight/1793900556/original.jpg?v=2",
+    "thumbnail": "https://imgproxy.windy.com/_/thumbnail/plain/daylight/1793900556/original.jpg?v=2"
+   },
+   "sizes": {
+    "icon": {
+     "height": 48,
+     "width": 48
+    },
+    "preview": {
+     "height": 224,
+     "width": 400
+    },
+    "thumbnail": {
+     "height": 112,
+     "width": 200
+    }
+   }
+  },
+  "lastUpdatedOn": "2026-12-19T00:21:42.000Z",
+  "location": {
+   "city": "Hamburg",
+   "continent": "Europa",
+   "continent_code": "EU",
+   "country": "Deutschland",
+   "country_code": "DE",
+   "latitude": 53.5125,
+   "longitude": 9.96496,
+   "region": "Hamburg",
+   "region_code": "DE.04"
+  },
+  "player": {
+   "day": "https://webcams.windy.com/webcams/public/embed/player/1793900556/day",
+   "lifetime": "https://webcams.windy.com/webcams/public/embed/player/1793900556/lifetime",
+   "month": "https://webcams.windy.com/webcams/public/embed/player/1793900556/month",
+   "year": "https://webcams.windy.com/webcams/public/embed/player/1793900556/year"
+  },
+  "status": "active",
+  "title": "Hamburg › Nordwesten",
+  "urls": {
+   "detail": "https://windy.com/webcams/1793900556",
+   "edit": "https://webcams-admin.windy.com/webcams/1793900556",
+   "provider": "https://www.hcs-depot.de/"
+  },
+  "viewCount": 3279,
+  "webcamId": 1793900556
+ },
+ {
+  "categories": [
+   {
+    "id": "forest",
+    "name": "Wald"
+   }
+  ],
+  "clusterSize": 1,
+  "images": {
+   "current": {
+    "icon": "https://imgproxy.windy.com/_/icon/plain/current/1292659929/original.jpg?v=2",
+    "preview": "https://imgproxy.windy.com/_/preview/plain/current/1292659929/original.jpg?v=2",
+    "thumbnail": "https://imgproxy.windy.com/_/thumbnail/plain/current/1292659929/original.jpg?v=2"
+   },
+   "daylight": {
+    "icon": "https://imgproxy.windy.com/_/icon/plain/daylight/1292659929/original.jpg?v=2",
+    "preview": "https://imgproxy.windy.com/_/preview/plain/daylight/1292659929/original.jpg?v=2",
+    "thumbnail": "https://imgproxy.windy.com/_/thumbnail/plain/daylight/1292659929/original.jpg?v=2"
+   },
+   "sizes": {
+    "icon": {
+     "height": 48,
+     "width": 48
+    },
+    "preview": {
+     "height": 224,
+     "width": 400
+    },
+    "thumbnail": {
+     "height": 112,
+     "width": 200
+    }
+   }
+  },
+  "lastUpdatedOn": "2026-12-19T00:21:44.000Z",
+  "location": {
+   "city": "Hamburg",
+   "continent": "Europa",
+   "continent_code": "EU",
+   "country": "Deutschland",
+   "country_code": "DE",
+   "latitude": 53.5601,
+   "longitude": 10.12546,
+   "region": "Hamburg",
+   "region_code": "DE.04"
+  },
+  "player": {
+   "day": "https://webcams.windy.com/webcams/public/embed/player/1292659929/day",
+   "lifetime": "https://webcams.windy.com/webcams/public/embed/player/1292659929/lifetime",
+   "month": "https://webcams.windy.com/webcams/public/embed/player/1292659929/month",
+   "year": "https://webcams.windy.com/webcams/public/embed/player/1292659929/year"
+  },
+  "status": "active",
+  "title": "Hamburg: Friedhof Öjendorf (Haupteingang) - Dringsheide - Schiffbeker Weg - Öjendorfer Park",
+  "urls": {
+   "detail": "https://windy.com/webcams/1292659929",
+   "edit": "https://webcams-admin.windy.com/webcams/1292659929",
+   "provider": "http://www.bydburg.de/webcam.html"
+  },
+  "viewCount": 72144,
+  "webcamId": 1292659929
+ },
+ {
+  "categories": [
+   {
+    "id": "meteo",
+    "name": "Wetter"
+   }
+  ],
+  "clusterSize": 6,
+  "images": {
+   "current": {
+    "icon": "https://imgproxy.windy.com/_/icon/plain/current/1752408190/original.jpg?v=2",
+    "preview": "https://imgproxy.windy.com/_/preview/plain/current/1752408190/original.jpg?v=2",
+    "thumbnail": "https://imgproxy.windy.com/_/thumbnail/plain/current/1752408190/original.jpg?v=2"
+   },
+   "daylight": {
+    "icon": "https://imgproxy.windy.com/_/icon/plain/daylight/1752408190/original.jpg?v=2",
+    "preview": "https://imgproxy.windy.com/_/preview/plain/daylight/1752408190/original.jpg?v=2",
+    "thumbnail": "https://imgproxy.windy.com/_/thumbnail/plain/daylight/1752408190/original.jpg?v=2"
+   },
+   "sizes": {
+    "icon": {
+     "height": 48,
+     "width": 48
+    },
+    "preview": {
+     "height": 224,
+     "width": 400
+    },
+    "thumbnail": {
+     "height": 112,
+     "width": 200
+    }
+   }
+  },
+  "lastUpdatedOn": "2026-12-19T00:21:30.000Z",
+  "location": {
+   "city": "unknown",
+   "continent": "Europa",
+   "continent_code": "EU",
+   "country": "Deutschland",
+   "country_code": "DE",
+   "latitude": 53.5,
+   "longitude": 10.2,
+   "region": "Hamburg",
+   "region_code": "DE.04"
+  },
+  "player": {
+   "day": "https://webcams.windy.com/webcams/public/embed/player/1752408190/day",
+   "lifetime": "https://webcams.windy.com/webcams/public/embed/player/1752408190/lifetime",
+   "month": "https://webcams.windy.com/webcams/public/embed/player/1752408190/month",
+   "year": "https://webcams.windy.com/webcams/public/embed/player/1752408190/year"
+  },
+  "status": "active",
+  "title": "Bergedorf › Nordosten: Hamburg",
+  "urls": {
+   "detail": "https://windy.com/webcams/1752408190",
+   "edit": "https://webcams-admin.windy.com/webcams/1752408190",
+   "provider": "https://allsky7.net/index.html?&station=AMS263#realtimetab"
+  },
+  "viewCount": 1629,
+  "webcamId": 1752408190
+ },
+ {
+  "categories": [
+   {
+    "id": "meteo",
+    "name": "Wetter"
+   }
+  ],
+  "clusterSize": 1,
+  "images": {
+   "current": {
+    "icon": "https://imgproxy.windy.com/_/icon/plain/current/1661864138/original.jpg?v=2",
+    "preview": "https://imgproxy.windy.com/_/preview/plain/current/1661864138/original.jpg?v=2",
+    "thumbnail": "https://imgproxy.windy.com/_/thumbnail/plain/current/1661864138/original.jpg?v=2"
+   },
+   "daylight": {
+    "icon": "https://imgproxy.windy.com/_/icon/plain/daylight/1661864138/original.jpg?v=2",
+    "preview": "https://imgproxy.windy.com/_/preview/plain/daylight/1661864138/original.jpg?v=2",
+    "thumbnail": "https://imgproxy.windy.com/_/thumbnail/plain/daylight/1661864138/original.jpg?v=2"
+   },
+   "sizes": {
+    "icon": {
+     "height": 48,
+     "width": 48
+    },
+    "preview": {
+     "height": 224,
+     "width": 400
+    },
+    "thumbnail": {
+     "height": 112,
+     "width": 200
+    }
+   }
+  },
+  "lastUpdatedOn": "2026-12-19T00:21:29.000Z",
+  "location": {
+   "city": "unknown",
+   "continent": "Europa",
+   "continent_code": "EU",
+   "country": "Deutschland",
+   "country_code": "DE",
+   "latitude": 53.59742,
+   "longitude": 10.00896,
+   "region": "Hamburg",
+   "region_code": "DE.04"
+  },
+  "player": {
+   "day": "https://webcams.windy.com/webcams/public/embed/player/1661864138/day",
+   "lifetime": "https://webcams.windy.com/webcams/public/embed/player/1661864138/lifetime",
+   "month": "https://webcams.windy.com/webcams/public/embed/player/1661864138/month",
+   "year": "https://webcams.windy.com/webcams/public/embed/player/1661864138/year"
+  },
+  "status": "active",
+  "title": "Winterhude: Hamburg - Planetarium",
+  "urls": {
+   "detail": "https://windy.com/webcams/1661864138",
+   "edit": "https://webcams-admin.windy.com/webcams/1661864138",
+   "provider": "https://planetarium-hamburg.panomax.com/"
+  },
+  "viewCount": 17541,
+  "webcamId": 1661864138
+ }
+]

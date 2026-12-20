@@ -1,0 +1,3020 @@
+{
+ "head": {
+  "vars": [
+   "item",
+   "icao",
+   "coord",
+   "iso",
+   "end",
+   "closed",
+   "state",
+   "de",
+   "en",
+   "op",
+   "opDe",
+   "opEn"
+  ]
+ },
+ "results": {
+  "bindings": [
+   {
+    "op": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q56013"
+    },
+    "opEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "German Air Force"
+    },
+    "opDe": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Luftwaffe"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q316344"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Wittmundhafen Air Base"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Fliegerhorst Wittmundhafen"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETNT"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(7.66733 53.5478)"
+    }
+   },
+   {
+    "op": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q56013"
+    },
+    "opEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "German Air Force"
+    },
+    "opDe": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Luftwaffe"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q320257"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Büchel Air Base"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Fliegerhorst Büchel"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETSB"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(7.06333 50.1738)"
+    }
+   },
+   {
+    "op": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q56013"
+    },
+    "opEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "German Air Force"
+    },
+    "opDe": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Luftwaffe"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q320266"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Nörvenich Air Base"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Fliegerhorst Nörvenich"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETNN"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(6.658166666 50.831166666)"
+    }
+   },
+   {
+    "op": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q56013"
+    },
+    "opEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "German Air Force"
+    },
+    "opDe": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Luftwaffe"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q325692"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Schleswig Air Base"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Fliegerhorst Schleswig"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETNS"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(9.516363333 54.45935)"
+    }
+   },
+   {
+    "op": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q56013"
+    },
+    "opEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "German Air Force"
+    },
+    "opDe": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Luftwaffe"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q465260"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Landsberg-Lech Air Base"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Fliegerhorst Landsberg/Lech"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETSA"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(10.912617143 48.077871956)"
+    }
+   },
+   {
+    "op": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q56013"
+    },
+    "opEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "German Air Force"
+    },
+    "opDe": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Luftwaffe"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q473055"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Lechfeld Air Base"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Fliegerhorst Lechfeld"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETSL"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(10.861136666 48.185438333)"
+    }
+   },
+   {
+    "op": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q56013"
+    },
+    "opEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "German Air Force"
+    },
+    "opDe": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Luftwaffe"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q473702"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Erding Air Base"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Fliegerhorst Erding"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETSE"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(11.9487 48.3223)"
+    },
+    "closed": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2015-01-01T00:00:00Z"
+    }
+   },
+   {
+    "op": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q56013"
+    },
+    "opEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "German Air Force"
+    },
+    "opDe": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Luftwaffe"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q538648"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Neuburg Air Base"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Fliegerhorst Neuburg"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETSN"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(11.2117 48.7117)"
+    }
+   },
+   {
+    "op": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q56013"
+    },
+    "opEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "German Air Force"
+    },
+    "opDe": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Luftwaffe"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q780114"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Hohn Air Base"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Fliegerhorst Hohn"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETNH"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(9.53817 54.3136)"
+    }
+   },
+   {
+    "op": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q56013"
+    },
+    "opEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "German Air Force"
+    },
+    "opDe": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Luftwaffe"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q820223"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rostock Airport"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Flughafen Rostock-Laage"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETNL"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(12.279288333 53.918085)"
+    }
+   },
+   {
+    "op": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q56013"
+    },
+    "opEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "German Air Force"
+    },
+    "opDe": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Luftwaffe"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q834045"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Holzdorf Air Base"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Fliegerhorst Holzdorf"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETSH"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(13.1677 51.7678)"
+    }
+   },
+   {
+    "op": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q56013"
+    },
+    "opEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "German Air Force"
+    },
+    "opDe": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Luftwaffe"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q835715"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Kaufbeuren Air Base"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Fliegerhorst Kaufbeuren"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETSK"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(10.613 47.8724)"
+    }
+   },
+   {
+    "op": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q56013"
+    },
+    "opEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "German Air Force"
+    },
+    "opDe": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Luftwaffe"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1428519"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Jever Airport"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Flugplatz Jever"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETNJ"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(7.888666666 53.5335)"
+    },
+    "state": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q11639308"
+    }
+   },
+   {
+    "op": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q56015"
+    },
+    "opEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "German Navy"
+    },
+    "opDe": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Marine"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q322119"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Nordholz Naval Airbase"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Fliegerhorst Nordholz"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETMN"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(8.65861 53.7672)"
+    }
+   },
+   {
+    "op": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q7184"
+    },
+    "opEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "NATO"
+    },
+    "opDe": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Nordatlantikvertragsorganisation"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q329095"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "NATO Air Base Geilenkirchen"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "NATO-Flugplatz Geilenkirchen"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETNG"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(6.0425 50.960833333)"
+    }
+   },
+   {
+    "op": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q9212"
+    },
+    "opEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "United States Army"
+    },
+    "opDe": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "United States Army"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q327689"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Lucius D. Clay Kaserne"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Flugplatz Wiesbaden-Erbenheim"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETOU"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(8.3254 50.0498)"
+    }
+   },
+   {
+    "op": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q9212"
+    },
+    "opEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "United States Army"
+    },
+    "opDe": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "United States Army"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q811581"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Baumholder Army Airfield"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Baumholder Army Airfield"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "EDEK"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(7.30528 49.6514)"
+    },
+    "end": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2020-01-01T00:00:00Z"
+    }
+   },
+   {
+    "op": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q9212"
+    },
+    "opEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "United States Army"
+    },
+    "opDe": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "United States Army"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1433649"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Illesheim Army Heliport"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Flugplatz Illesheim"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETIK"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(10.3864 49.4733)"
+    }
+   },
+   {
+    "op": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q165862"
+    },
+    "opEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Royal Air Force"
+    },
+    "opDe": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Royal Air Force"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q441476"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Royal Air Force Station Bruggen"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Royal Air Force Station Bruggen"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETUR"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(6.129444444 51.2)"
+    },
+    "end": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2001-06-15T00:00:00Z"
+    },
+    "state": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q11639308"
+    }
+   },
+   {
+    "op": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q165862"
+    },
+    "opEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Royal Air Force"
+    },
+    "opDe": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Royal Air Force"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q441476"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Royal Air Force Station Bruggen"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Royal Air Force Station Bruggen"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETUR"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(6.129444444 51.2)"
+    },
+    "end": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2001-06-15T00:00:00Z"
+    },
+    "state": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q11639308"
+    }
+   },
+   {
+    "op": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q165862"
+    },
+    "opEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Royal Air Force"
+    },
+    "opDe": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Royal Air Force"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q655892"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Royal Air Force Station Gatow"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Royal Air Force Station Gatow"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "EDBG"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(13.138055555 52.474444444)"
+    },
+    "end": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1994-06-30T00:00:00Z"
+    },
+    "state": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q11639308"
+    }
+   },
+   {
+    "op": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q165862"
+    },
+    "opEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Royal Air Force"
+    },
+    "opDe": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Royal Air Force"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q655892"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Royal Air Force Station Gatow"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Royal Air Force Station Gatow"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "EDBG"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(13.138055555 52.474444444)"
+    },
+    "end": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1994-06-30T00:00:00Z"
+    },
+    "state": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q11639308"
+    }
+   },
+   {
+    "op": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q165862"
+    },
+    "opEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Royal Air Force"
+    },
+    "opDe": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Royal Air Force"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1433432"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Ahlhorner Heide Airbase"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Flugplatz Ahlhorner Heide"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETNA"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(8.21472 52.8817)"
+    }
+   },
+   {
+    "op": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q165862"
+    },
+    "opEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Royal Air Force"
+    },
+    "opDe": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Royal Air Force"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1433432"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Ahlhorner Heide Airbase"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Flugplatz Ahlhorner Heide"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETNA"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(8.2325 52.885)"
+    }
+   },
+   {
+    "op": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q165862"
+    },
+    "opEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Royal Air Force"
+    },
+    "opDe": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Royal Air Force"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1433432"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Ahlhorner Heide Airbase"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Flugplatz Ahlhorner Heide"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETNA"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(8.21472 52.8817)"
+    }
+   },
+   {
+    "op": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q165862"
+    },
+    "opEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Royal Air Force"
+    },
+    "opDe": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Royal Air Force"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1433432"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Ahlhorner Heide Airbase"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Flugplatz Ahlhorner Heide"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETNA"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(8.2325 52.885)"
+    }
+   },
+   {
+    "op": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q56010"
+    },
+    "opEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Bundeswehr"
+    },
+    "opDe": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Bundeswehr"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q322130"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Laupheim Air Base"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Flugplatz Laupheim"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETHL"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(9.910208333 48.220108333)"
+    }
+   },
+   {
+    "op": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q56010"
+    },
+    "opEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Bundeswehr"
+    },
+    "opDe": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Bundeswehr"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q473055"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Lechfeld Air Base"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Fliegerhorst Lechfeld"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETSL"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(10.861136666 48.185438333)"
+    }
+   },
+   {
+    "op": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q56010"
+    },
+    "opEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Bundeswehr"
+    },
+    "opDe": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Bundeswehr"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q830551"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Fritzlar Air Base"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Heeresflugplatz Fritzlar"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETHF"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(9.285833333 51.1145)"
+    }
+   },
+   {
+    "op": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q56010"
+    },
+    "opEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Bundeswehr"
+    },
+    "opDe": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Bundeswehr"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1593551"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Celle Air Base"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Heeresflugplatz Celle"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETHC"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(10.0221 52.5912)"
+    }
+   },
+   {
+    "op": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1898391"
+    },
+    "opEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "German Naval Aviation Command"
+    },
+    "opDe": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Marinefliegerkommando"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1303603"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Eggebek Air Base"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Fliegerhorst Eggebek"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETME"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(9.34667 54.625)"
+    }
+   },
+   {
+    "op": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q11223"
+    },
+    "opEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "United States Air Force"
+    },
+    "opDe": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "United States Air Force"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q161348"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Ramstein Air Base"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Ramstein Air Base"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETAR"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(7.6 49.436944444)"
+    }
+   },
+   {
+    "op": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q11223"
+    },
+    "opEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "United States Air Force"
+    },
+    "opDe": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "United States Air Force"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q323983"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Bitburg airfield"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Flugplatz Bitburg"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "EDRB"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(6.571666666 49.948333333)"
+    }
+   },
+   {
+    "op": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q11223"
+    },
+    "opEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "United States Air Force"
+    },
+    "opDe": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "United States Air Force"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q455936"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rhein-Main Air Base"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Rhein-Main Air Base"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "EDAF"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(8.58528 50.0353)"
+    },
+    "end": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2005-12-31T00:00:00Z"
+    }
+   },
+   {
+    "op": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q11223"
+    },
+    "opEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "United States Air Force"
+    },
+    "opDe": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "United States Air Force"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q554451"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Fürstenfeldbruck Air Base"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Flugplatz Fürstenfeldbruck"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETSF"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(11.268426635 48.193767474)"
+    },
+    "state": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q11639308"
+    }
+   },
+   {
+    "op": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q11223"
+    },
+    "opEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "United States Air Force"
+    },
+    "opDe": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "United States Air Force"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q656939"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Spangdahlem Air Base"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Spangdahlem Air Base"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETAD"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(6.6925 49.9727)"
+    }
+   },
+   {
+    "op": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q310695"
+    },
+    "opEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Technical University of Darmstadt"
+    },
+    "opDe": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Technische Universität Darmstadt"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q14518819"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Darmstadt/Griesheim Airfield"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "EDES"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(8.586666666 49.854722222)"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "August-Euler-Flugplatz Darmstadt/Griesheim"
+    }
+   },
+   {
+    "op": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q39501369"
+    },
+    "opEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Flughafen Rostock-Laage-Güstrow GmbH"
+    },
+    "opDe": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Flughafen Rostock-Laage-Güstrow GmbH"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q820223"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rostock Airport"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETNL"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(12.279288333 53.918085)"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Flughafen Rostock-Laage"
+    }
+   },
+   {
+    "op": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q11322507"
+    },
+    "opEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "German Army"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q250359"
+    },
+    "opDe": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Heer"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Altenstadt Air Base"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Heeresflugplatz Altenstadt"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETHA"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(10.871255 47.835516666)"
+    }
+   },
+   {
+    "op": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q11322507"
+    },
+    "opEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "German Army"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q327621"
+    },
+    "opDe": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Heer"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Niederstetten Air Base"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Heeresflugplatz Niederstetten"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETHN"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(9.958185 49.391878333)"
+    }
+   },
+   {
+    "op": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q11322507"
+    },
+    "opEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "German Army"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q830263"
+    },
+    "opDe": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Heer"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Bückeburg Air Base"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Heeresflugplatz Bückeburg"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETHB"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(9.08217 52.2785)"
+    }
+   },
+   {
+    "op": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q11322507"
+    },
+    "opEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "German Army"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q830551"
+    },
+    "opDe": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Heer"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Fritzlar Air Base"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Heeresflugplatz Fritzlar"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETHF"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(9.285833333 51.1145)"
+    }
+   },
+   {
+    "op": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q11322507"
+    },
+    "opEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "German Army"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q830708"
+    },
+    "opDe": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Heer"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Faßberg Air Base"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Fliegerhorst Faßberg"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETHS"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(10.18384722 52.91937222)"
+    }
+   },
+   {
+    "op": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q11322507"
+    },
+    "opEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "German Army"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q830708"
+    },
+    "opDe": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Heer"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Faßberg Air Base"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Fliegerhorst Faßberg"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETHS"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(10.18384722 52.91937222)"
+    }
+   },
+   {
+    "op": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q11322507"
+    },
+    "opEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "German Army"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1593551"
+    },
+    "opDe": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Heer"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Celle Air Base"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Heeresflugplatz Celle"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETHC"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(10.0221 52.5912)"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q278725"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "RAF Gütersloh"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETUO"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(8.30633 51.9228)"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Flughafen Gütersloh"
+    },
+    "state": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q11639308"
+    },
+    "end": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1993-06-30T00:00:00Z"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q443758"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Leck Air Base"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETNL"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(8.95556 54.7917)"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Fliegerhorst Leck"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q443763"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Royal Air Force Station Wildenrath"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "EDUW"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(6.213722 51.115083)"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Royal Air Force Station Wildenrath"
+    },
+    "state": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q11639308"
+    },
+    "end": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1992-01-01T00:00:00Z"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q472400"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Ingolstadt Manching Airport"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETSI"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(11.5337 48.71563)"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Fliegerhorst Ingolstadt/Manching"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q730550"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "RAF Geilenkirchen"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETNG"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(6.042389 50.960194)"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "RAF Geilenkirchen"
+    },
+    "end": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1968-01-21T00:00:00Z"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q730550"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "RAF Geilenkirchen"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETNG"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(6.042389 50.960194)"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "RAF Geilenkirchen"
+    },
+    "end": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1968-01-21T00:00:00Z"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q833642"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Wunstorf Air Base"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETNW"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(9.427166666 52.457333333)"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Fliegerhorst Wunstorf"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q834001"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Diepholz Air Base"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETND"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(8.340666666 52.5855)"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Fliegerhorst Diepholz"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q872084"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Coleman Army Airfield"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETOR"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(8.46639 49.56)"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Coleman Barracks"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q994759"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rheine-Hopsten Air Base"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETNP"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(7.54111 52.3386)"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Fliegerhorst Hopsten"
+    },
+    "state": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q11639308"
+    },
+    "closed": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2006-01-01T00:00:00Z"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1298295"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Meppen Air Base"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETWM"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(7.32633 52.7232)"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Fliegerhorst Meppen"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1316831"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Heidelberg Army Heliport"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETIE"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(8.65263 49.3924)"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Heidelberg Army Heliport"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1316831"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Heidelberg Army Heliport"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETIE"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(8.651992 49.393442)"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Heidelberg Army Heliport"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1411234"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Brand Airport"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "EDUC"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(13.74861111 52.0375)"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Flugplatz Brand"
+    },
+    "state": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q11639308"
+    },
+    "end": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1994-01-01T00:00:00Z"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1411234"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Brand Airport"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "EDUC"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(13.7489 52.0389)"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Flugplatz Brand"
+    },
+    "state": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q11639308"
+    },
+    "end": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1994-01-01T00:00:00Z"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1428523"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Oldenburg Air Base"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETNO"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(8.16556 53.18)"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Fliegerhorst Oldenburg"
+    },
+    "state": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q11639308"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1428521"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Hanau Army Airfield"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETID"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(8.96159 50.1692)"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Fliegerhorst Langendiebach"
+    },
+    "state": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q11639308"
+    },
+    "end": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2007-01-01T00:00:00Z"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1428521"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Hanau Army Airfield"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETID"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(8.961667 50.169167)"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Fliegerhorst Langendiebach"
+    },
+    "state": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q11639308"
+    },
+    "end": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2007-01-01T00:00:00Z"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1433506"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Bamberg-Breitenau airfield"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "EDQA"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(10.914488888 49.92055)"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Flugplatz Bamberg-Breitenau"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1433561"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Cottbus Air Base"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETHT"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(14.292 51.768)"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Flugplatz Cottbus-Nord"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1433561"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Cottbus Air Base"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETHT"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(14.295277777 51.768611111)"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Flugplatz Cottbus-Nord"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1433605"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Grafenwoehr Army Airfield"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETIC"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(11.9402 49.6987)"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Flugplatz Grafenwöhr"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1433605"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Grafenwoehr Army Airfield"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETIC"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(11.941167 49.6995)"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Flugplatz Grafenwöhr"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1433608"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Giebelstadt airfield"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "EDQG"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(9.966483333 49.648130555)"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Flugplatz Giebelstadt"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1433694"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Leipheim Airport"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "EDSD"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(10.2361 48.4403)"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Flugplatz Leipheim"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1433810"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Preschen Airport"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETNR"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(14.6333 51.6633)"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Flugplatz Preschen"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1433810"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Preschen Airport"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETNR"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(14.633612 51.663612)"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Flugplatz Preschen"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1602573"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Kiel-Holtenau (Unterland) Heliport"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETMK"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(10.1648 54.3784)"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Hubschrauberlandeplatz Kiel-Holtenau (Unterland)"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q2886623"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Canadian Forces Base Lahr"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Canadian Forces Base Lahr"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "EDAN"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(7.827722 48.36925)"
+    },
+    "state": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q11639308"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q12693051"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Hungriger Wolf Army Airport"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETHI"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(9.5785 53.9945)"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Fliegerhorst Hungriger Wolf"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q12695496"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Vilseck AAF Airport"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETOI"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(11.767167 49.633667)"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q20449526"
+    },
+    "en": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Hohenfels Army Airfield"
+    },
+    "iso": {
+     "type": "literal",
+     "value": "DE"
+    },
+    "icao": {
+     "type": "literal",
+     "value": "ETIH"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(11.836166666 49.2165)"
+    },
+    "de": {
+     "xml:lang": "de",
+     "type": "literal",
+     "value": "Flugplatz Hohenfels"
+    }
+   }
+  ]
+ }
+}

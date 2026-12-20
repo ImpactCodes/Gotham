@@ -1,0 +1,61 @@
+{
+ "request": {
+  "station": "282",
+  "date_from": "2026-12-17",
+  "date_to": "2026-12-17",
+  "time_from": "12:00:00",
+  "time_to": "12:00:00",
+  "recent": false,
+  "index": "code",
+  "lang": "en",
+  "datetime_from": "2026-12-17 11:00:00",
+  "datetime_to": "2026-12-17 11:00:00"
+ },
+ "data": {
+  "282": {
+   "2026-12-17 11:00:00": [
+    "2026-12-17 12:00:00",
+    2,
+    1,
+    [
+     5,
+     44,
+     2,
+     "2.051"
+    ],
+    [
+     1,
+     18,
+     0,
+     "0.9"
+    ],
+    [
+     9,
+     13,
+     1,
+     "1.222"
+    ]
+   ]
+  }
+ },
+ "indices": {
+  "data": {
+   "station id": {
+    "date start (CET)": [
+     "date end (CET)"
+    ],
+    "date start": {
+     "1": "total index",
+     "2": "data incomplete",
+     "3": [
+      "component id",
+      "value",
+      "index",
+      "y-value"
+     ]
+    }
+   }
+  }
+ },
+ "count": 1
+}

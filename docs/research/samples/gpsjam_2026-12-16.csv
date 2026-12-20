@@ -1,0 +1,7 @@
+hex,count_good_aircraft,count_bad_aircraft
+84005e3ffffffff,1,0
+8400c85ffffffff,1,0
+8400cc1ffffffff,1,0
+date,suspect,num_bad_aircraft_hexes,source
+2022-02-14,true,89,adsbexchange
+2022-02-15,false,190,adsbexchange

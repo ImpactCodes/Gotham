@@ -1,0 +1,51 @@
+{
+ "items": [
+  {
+   "timestamp": "2026-12-18T05:01:21+08:00",
+   "cameras": [
+    {
+     "timestamp": "2026-12-18T05:01:21+08:00",
+     "image": "https://images.data.gov.sg/api/traffic-images/2026/12/c1abf7d2-227b-4f0a-a728-b8ecf9436e76.jpg",
+     "location": {
+      "latitude": 1.447023728,
+      "longitude": 103.7716543
+     },
+     "camera_id": "2701",
+     "image_metadata": {
+      "height": 1080,
+      "width": 1920,
+      "md5": "90ed28a9aba9d6503130ffa13f4ac299"
+     }
+    },
+    {
+     "timestamp": "2026-12-18T05:01:21+08:00",
+     "image": "https://images.data.gov.sg/api/traffic-images/2026/12/2ef5b8d5-c1fd-478f-a938-528ba8520250.jpg",
+     "location": {
+      "latitude": 1.429588536,
+      "longitude": 103.769311
+     },
+     "camera_id": "2704",
+     "image_metadata": {
+      "height": 1080,
+      "width": 1920,
+      "md5": "9b8c5982df75b20bf9d362aef4aaff21"
+     }
+    },
+    {
+     "timestamp": "2026-12-18T05:01:21+08:00",
+     "image": "https://images.data.gov.sg/api/traffic-images/2026/12/15f7dfb7-6597-42df-8558-895b99353a3e.jpg",
+     "location": {
+      "latitude": 1.341244001,
+      "longitude": 103.6439134
+     },
+     "camera_id": "4712",
+     "image_metadata": {
+      "height": 1080,
+      "width": 1920,
+      "md5": "46d3d83df7d00a38dc58488bd35f7f6e"
+     }
+    }
+   ]
+  }
+ ]
+}

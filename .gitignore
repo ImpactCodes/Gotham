@@ -1,0 +1,19 @@
+node_modules/
+dist/
+target/
+.devdata/
+test-results/
+playwright-report/
+*.log
+.env*
+# reproduzierbar über Skripte
+public/models/*.onnx
+public/ocr/
+
+# Bildschirmfotos im Hauptordner sind privat; Referenzen liegen in assets/reference
+/Screenshot_*.png
+/My_project__*.png
+
+# Lokale Werkzeugeinstellungen (u. a. Vorschau-Konfiguration, Cloud-Agenten der Nachtschicht)
+/.claude/
+/setups/

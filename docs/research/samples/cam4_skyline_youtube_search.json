@@ -1,0 +1,2111 @@
+{
+ "fetchedAt": "2026-12-19T17:00Z",
+ "note": "YouTube-Suche mit Live-Filter je eigener SkylineWebcams-Kamera (Schlüssel = Skyline-ID, Suffix b/c = weitere Suchbegriffe) und Prüfung der Kandidaten",
+ "searches": {
+  "3": {
+   "q": "Radstadt live webcam",
+   "status": 200,
+   "hits": [
+    {
+     "id": "Uvhj6SvU5WI",
+     "title": "Live-Webcam Ahlbeck: Ostsee, historische Seebrücke & Strandpromenade – usedomtravel.de",
+     "channel": "UsedomTravel",
+     "channelId": "UCLkVrl7n2DTNzNdJFhbZVzA",
+     "live": true,
+     "viewers": "6 Zuschauer"
+    },
+    {
+     "id": "4jx0xcRcM3U",
+     "title": "Wetterpanorama Südtirol",
+     "channel": "PanoCloud",
+     "channelId": "UCgL2EJAYMsU9ifTuiZ9wUFA",
+     "live": true,
+     "viewers": "11 Zuschauer"
+    },
+    {
+     "id": "0_QZAD69_xI",
+     "title": "LIVE: Prague's Christmas Lubricating Tram 🎄 | Mazačka 2026",
+     "channel": "SlowTV",
+     "channelId": "UC3ewP9SczRIGGpDXDQvpPyQ",
+     "live": true,
+     "viewers": "213 Zuschauer"
+    },
+    {
+     "id": "yrtg9sNQPms",
+     "title": "Bergstation Semmering Hirschenkogel",
+     "channel": "Semmering Hirschenkogel",
+     "channelId": "UCXA9E3rhSD4RG1_9SUvVHbQ",
+     "live": true,
+     "viewers": "2 Zuschauer"
+    },
+    {
+     "id": "3uanx6n7LhQ",
+     "title": "Talstation Semmering Hirschenkogel",
+     "channel": "Semmering Hirschenkogel",
+     "channelId": "UCXA9E3rhSD4RG1_9SUvVHbQ",
+     "live": true,
+     "viewers": "1 Zuschauer"
+    },
+    {
+     "id": "5stfSF-G6kI",
+     "title": "Webcam Semmering - Sporthotel",
+     "channel": "kechit GmbH",
+     "channelId": "UC09JxoqFejAIQuwVJAfkm_g",
+     "live": true,
+     "viewers": ""
+    },
+    {
+     "id": "qgv8s5qIu0c",
+     "title": "Semmering FIS-Weltcup Panorama",
+     "channel": "Semmering Hirschenkogel",
+     "channelId": "UCXA9E3rhSD4RG1_9SUvVHbQ",
+     "live": true,
+     "viewers": "1 Zuschauer"
+    }
+   ]
+  },
+  "506": {
+   "q": "Walchensee live webcam",
+   "status": 200,
+   "hits": [
+    {
+     "id": "ra_KBU_Qnso",
+     "title": "Webcam Mittenwald",
+     "channel": "Fabian Roessler",
+     "channelId": "UC6BNXp3hVGiUY7QCal1waXg",
+     "live": true,
+     "viewers": ""
+    },
+    {
+     "id": "3bc9QzqjCF8",
+     "title": "🔴 Germany Now (24/7 Live Cameras)",
+     "channel": "Earth Now",
+     "channelId": "UChnIgJ8_PDy0AwV84XP9HTA",
+     "live": true,
+     "viewers": "8 Zuschauer"
+    },
+    {
+     "id": "liW4_fLCE5A",
+     "title": "🔴 LIVE WEBCAM en Nerja - Balcón de Europa un mirador al final de una avenida rodeada de palmeras",
+     "channel": "meteo365es",
+     "channelId": "UCKCw1qKElfcxE6A1KefdG5A",
+     "live": true,
+     "viewers": "18 Zuschauer"
+    }
+   ]
+  },
+  "803": {
+   "q": "Kyritz Marktplatz live",
+   "status": 200,
+   "hits": [
+    {
+     "id": "ct9V3Lafos8",
+     "title": "Storchennest Pausin Schönwalde-Glien Havelland",
+     "channel": "Storchennest Pausin",
+     "channelId": "UC8PB09cFU22DI5yqlov3QFQ",
+     "live": true,
+     "viewers": "47 Zuschauer"
+    },
+    {
+     "id": "tw9PIVnDbbA",
+     "title": "Live - Panoramarundblick vom Dach des Corbusierhauses in Berlin - aus ca. 100 m ü NN",
+     "channel": "Turmfalken im Corbusierhaus",
+     "channelId": "UCR2CLso5tZOHwkFDXPuuKHw",
+     "live": true,
+     "viewers": ""
+    },
+    {
+     "id": "jQUAP0HKmaQ",
+     "title": "Frankfurt to Singapore Singapore Airlines( Star Alliance) Boeing 777-300ER MSFS 2024 LIVE",
+     "channel": "DBTags_Aviation",
+     "channelId": "UCaawZ6A4I7SQEHqdcecD7XA",
+     "live": true,
+     "viewers": ""
+    }
+   ]
+  },
+  "940": {
+   "q": "Altenmarkt Zauchensee live webcam",
+   "status": 200,
+   "hits": [
+    {
+     "id": "NvDIicBR1s4",
+     "title": "🔴 Ski Panorama – 24/7 LIVE Stream Webcams Skigebiete",
+     "channel": "feratel – your window to the world",
+     "channelId": "UC9xLSF0SZDbVa70iTpghQBw",
+     "live": true,
+     "viewers": "127 Zuschauer"
+    },
+    {
+     "id": "NIuO6hrFTrg",
+     "title": "🔴 Wetter-Panorama – 24/7 LIVE Stream Webcams Österreich",
+     "channel": "feratel – your window to the world",
+     "channelId": "UC9xLSF0SZDbVa70iTpghQBw",
+     "live": true,
+     "viewers": "266 Zuschauer"
+    }
+   ]
+  },
+  "957": {
+   "q": "Silvaplana live webcam",
+   "status": 200,
+   "hits": [
+    {
+     "id": "ALZU0HGq-1c",
+     "title": "Live WebCam from Hotel Suvretta House - St. Moritz, Switzerland",
+     "channel": "Suvretta House",
+     "channelId": "UCuC2O77qFl3UtcUN4KmKaeg",
+     "live": true,
+     "viewers": "4 Zuschauer"
+    },
+    {
+     "id": "m_RZzmbIKEU",
+     "title": "Webcam Nira Alpina",
+     "channel": "Nira Alpina",
+     "channelId": "UCk0LnBoHzRzS4a7Duxxlcjw",
+     "live": true,
+     "viewers": "1 Zuschauer"
+    },
+    {
+     "id": "enYFXf8u7Lc",
+     "title": "🔴 Schweiz Panorama – 24/7 LIVE Stream Webcams Swiss Alps",
+     "channel": "feratel – your window to the world",
+     "channelId": "UC9xLSF0SZDbVa70iTpghQBw",
+     "live": true,
+     "viewers": "35 Zuschauer"
+    },
+    {
+     "id": "9b5evZuY47c",
+     "title": "PPM St. Moritz Livecam",
+     "channel": "St.Moritz",
+     "channelId": "UCq6KD9VBqDc2D6VYJzz7ajw",
+     "live": true,
+     "viewers": "14 Zuschauer"
+    }
+   ]
+  },
+  "1040": {
+   "q": "Baden-Baden Goetheplatz live webcam",
+   "status": 200,
+   "hits": []
+  },
+  "1163": {
+   "q": "Entlebuch live webcam",
+   "status": 200,
+   "hits": [
+    {
+     "id": "QIt1FaDMnQc",
+     "title": "Luzern live - Lucerne live",
+     "channel": "Tele1 - Zentralschweizer Fernsehen",
+     "channelId": "UCPXrtNyzerjndFhzPyJD7vA",
+     "live": true,
+     "viewers": "31 Zuschauer"
+    },
+    {
+     "id": "tbkVSUCldBw",
+     "title": "Alpensegler im Kirchturm der Kirche Sumiswald (Emmental) - Kamera 2/2",
+     "channel": "Breitband.ch",
+     "channelId": "UC4WYl0v7SYz_eyllHoTyZXQ",
+     "live": true,
+     "viewers": ""
+    },
+    {
+     "id": "mUieKcJ79NM",
+     "title": "Alpensegler im Kirchturm der Kirche Sumiswald (Emmental) - Kamera 1/2",
+     "channel": "Breitband.ch",
+     "channelId": "UC4WYl0v7SYz_eyllHoTyZXQ",
+     "live": true,
+     "viewers": ""
+    }
+   ]
+  },
+  "1230": {
+   "q": "Köln Sürth Rhein live webcam",
+   "status": 200,
+   "hits": [
+    {
+     "id": "SZp1Q6LX7Wk",
+     "title": "🔴 Cuxhaven WetterCam Kamp Hotels Cuxhaven-Duhnen",
+     "channel": "OrniTech LiveCam",
+     "channelId": "UCDodnv0cfstAmZRszqa-Xnw",
+     "live": true,
+     "viewers": "61 Zuschauer"
+    }
+   ]
+  },
+  "1235": {
+   "q": "Ebbs Kaisergebirge live",
+   "status": 200,
+   "hits": []
+  },
+  "1410": {
+   "q": "Kufstein live webcam",
+   "status": 200,
+   "hits": [
+    {
+     "id": "NIuO6hrFTrg",
+     "title": "🔴 Wetter-Panorama – 24/7 LIVE Stream Webcams Österreich",
+     "channel": "feratel – your window to the world",
+     "channelId": "UC9xLSF0SZDbVa70iTpghQBw",
+     "live": true,
+     "viewers": "266 Zuschauer"
+    },
+    {
+     "id": "0fq4SDFpMQA",
+     "title": "Hagerhof Thiersee",
+     "channel": "Mitterland Tirol",
+     "channelId": "UCw8t-PiAIJdsI_zRdy-Naow",
+     "live": true,
+     "viewers": ""
+    },
+    {
+     "id": "8ukA6Q4ndwE",
+     "title": "Cozy Christmas Living Room Ambience ❄️ Snowfall Outside, Crackling Fireplace Sounds",
+     "channel": "Winterlit Hearth",
+     "channelId": "UC356lfU34AcTFKKuTRXKrXQ",
+     "live": true,
+     "viewers": "252 Zuschauer"
+    }
+   ]
+  },
+  "1558": {
+   "q": "Unterseen Eiger Mönch live",
+   "status": 200,
+   "hits": [
+    {
+     "id": "_r1bRmNstdw",
+     "title": "Berner Oberland Live: Eiger, Mönch, Jungfrau & Thunersee – Webcam Chalet Hinkelstein Beatenberg",
+     "channel": "Tour-Tips",
+     "channelId": "UCnQMMDhxjoDqENDrK3c7ehg",
+     "live": true,
+     "viewers": ""
+    }
+   ]
+  },
+  "1668": {
+   "q": "Dafins Zwischenwasser live",
+   "status": 200,
+   "hits": [
+    {
+     "id": "jQUAP0HKmaQ",
+     "title": "Frankfurt to Singapore Singapore Airlines( Star Alliance) Boeing 777-300ER MSFS 2024 LIVE",
+     "channel": "DBTags_Aviation",
+     "channelId": "UCaawZ6A4I7SQEHqdcecD7XA",
+     "live": true,
+     "viewers": ""
+    }
+   ]
+  },
+  "2690": {
+   "q": "Lindenfels live webcam",
+   "status": 200,
+   "hits": []
+  },
+  "3154": {
+   "q": "Linz am Rhein live webcam",
+   "status": 200,
+   "hits": [
+    {
+     "id": "HZjgxHtNWoQ",
+     "title": "Livecam Mittelrheintal / Live from the Rhine Valley / Züge & Schiffe / Railcam & Shipcam / Spotting",
+     "channel": "viewatch.tv",
+     "channelId": "UCOl2i5KaGd2y_0CbSeS7TBA",
+     "live": true,
+     "viewers": "4 Zuschauer"
+    },
+    {
+     "id": "NIuO6hrFTrg",
+     "title": "🔴 Wetter-Panorama – 24/7 LIVE Stream Webcams Österreich",
+     "channel": "feratel – your window to the world",
+     "channelId": "UC9xLSF0SZDbVa70iTpghQBw",
+     "live": true,
+     "viewers": "266 Zuschauer"
+    },
+    {
+     "id": "3bc9QzqjCF8",
+     "title": "🔴 Germany Now (24/7 Live Cameras)",
+     "channel": "Earth Now",
+     "channelId": "UChnIgJ8_PDy0AwV84XP9HTA",
+     "live": true,
+     "viewers": "8 Zuschauer"
+    },
+    {
+     "id": "VAS9A0LRGHA",
+     "title": "Webcam am Marienplatz",
+     "channel": "LUDWIG BECK",
+     "channelId": "UCg-GhKaU1CWgN90z4o3Xq4w",
+     "live": true,
+     "viewers": "75 Zuschauer"
+    },
+    {
+     "id": "QIt1FaDMnQc",
+     "title": "Luzern live - Lucerne live",
+     "channel": "Tele1 - Zentralschweizer Fernsehen",
+     "channelId": "UCPXrtNyzerjndFhzPyJD7vA",
+     "live": true,
+     "viewers": "31 Zuschauer"
+    }
+   ]
+  },
+  "3485": {
+   "q": "Neuschwanstein live webcam",
+   "status": 200,
+   "hits": [
+    {
+     "id": "Li3Dvqlo5uE",
+     "title": "🔴 Destination Deutschland – 24/7 LIVE Stream Webcams Germany",
+     "channel": "feratel – your window to the world",
+     "channelId": "UC9xLSF0SZDbVa70iTpghQBw",
+     "live": true,
+     "viewers": "96 Zuschauer"
+    },
+    {
+     "id": "VAS9A0LRGHA",
+     "title": "Webcam am Marienplatz",
+     "channel": "LUDWIG BECK",
+     "channelId": "UCg-GhKaU1CWgN90z4o3Xq4w",
+     "live": true,
+     "viewers": "75 Zuschauer"
+    }
+   ]
+  },
+  "3520": {
+   "q": "Ascona Lago Maggiore live webcam",
+   "status": 200,
+   "hits": [
+    {
+     "id": "xcdlLzB6oys",
+     "title": "LIVE webcam a Verbania",
+     "channel": "Meteo Live Verbano Cusio Ossola",
+     "channelId": "UCRSifKbl6mvqYI8EsR1GqVQ",
+     "live": true,
+     "viewers": "1 Zuschauer"
+    },
+    {
+     "id": "jGIDl_G6BS8",
+     "title": "PersiCam! - LA Webcam sulla vita sommersa del Lago Maggiore",
+     "channel": "La Pinta",
+     "channelId": "UCAh5wtDbbGexo_b_soi8V4Q",
+     "live": true,
+     "viewers": ""
+    }
+   ]
+  },
+  "3753": {
+   "q": "Gunzenhausen Altmühlsee live webcam",
+   "status": 200,
+   "hits": []
+  },
+  "4511": {
+   "q": "Saas-Fee live webcam",
+   "status": 200,
+   "hits": [
+    {
+     "id": "enYFXf8u7Lc",
+     "title": "🔴 Schweiz Panorama – 24/7 LIVE Stream Webcams Swiss Alps",
+     "channel": "feratel – your window to the world",
+     "channelId": "UC9xLSF0SZDbVa70iTpghQBw",
+     "live": true,
+     "viewers": "35 Zuschauer"
+    },
+    {
+     "id": "Li3Dvqlo5uE",
+     "title": "🔴 Destination Deutschland – 24/7 LIVE Stream Webcams Germany",
+     "channel": "feratel – your window to the world",
+     "channelId": "UC9xLSF0SZDbVa70iTpghQBw",
+     "live": true,
+     "viewers": "96 Zuschauer"
+    },
+    {
+     "id": "NvDIicBR1s4",
+     "title": "🔴 Ski Panorama – 24/7 LIVE Stream Webcams Skigebiete",
+     "channel": "feratel – your window to the world",
+     "channelId": "UC9xLSF0SZDbVa70iTpghQBw",
+     "live": true,
+     "viewers": "127 Zuschauer"
+    },
+    {
+     "id": "HfgIFGbdGJ0",
+     "title": "The World Live - Original Version | earthTV®",
+     "channel": "earthTV",
+     "channelId": "UCRuyAVeVd7oUwh0LWmxxBBQ",
+     "live": true,
+     "viewers": "252 Zuschauer"
+    },
+    {
+     "id": "7pscn21DgL4",
+     "title": "Live webcam di Carosello 3000 - Livigno",
+     "channel": "Carosello 3000 - Livigno",
+     "channelId": "UC_dQTOYTn6r5Kij3z0_SP6Q",
+     "live": true,
+     "viewers": ""
+    },
+    {
+     "id": "wDn30u-jjik",
+     "title": "Webcam Baumkronenpfad im Nationalpark Hainich bei Bad Langensalza",
+     "channel": "Baumkronenpfad im Nationalpark Hainich",
+     "channelId": "UCm7o5z0tvnXntw-jQ3cYz6w",
+     "live": true,
+     "viewers": ""
+    }
+   ]
+  },
+  "4587": {
+   "q": "Aachen live webcam",
+   "status": 200,
+   "hits": [
+    {
+     "id": "IRqboacDNFg",
+     "title": "🔴 LIVE: Berlin Alexanderplatz – Panorama-Webcam mit Blick über die Hauptstadt",
+     "channel": "livespotting",
+     "channelId": "UCzLB2h38nyHSIaALzwtPvfg",
+     "live": true,
+     "viewers": "21 Zuschauer"
+    },
+    {
+     "id": "S5E4thbsGSQ",
+     "title": "Toren7 Webcam Roermond",
+     "channel": "Toren7 Roermond",
+     "channelId": "UC8KzFXemTswvmHoF629Xxsg",
+     "live": true,
+     "viewers": "2 Zuschauer"
+    },
+    {
+     "id": "Li3Dvqlo5uE",
+     "title": "🔴 Destination Deutschland – 24/7 LIVE Stream Webcams Germany",
+     "channel": "feratel – your window to the world",
+     "channelId": "UC9xLSF0SZDbVa70iTpghQBw",
+     "live": true,
+     "viewers": "96 Zuschauer"
+    },
+    {
+     "id": "7LgzZdKn8xY",
+     "title": "LIVE: Train Traffic in Hannover Germany | ICEs, REs, Freight Trains | 24/7 Live Stream",
+     "channel": "Railcam Hannover",
+     "channelId": "UCKUb0TwifX_aQODQosDAfoA",
+     "live": true,
+     "viewers": "16 Zuschauer"
+    },
+    {
+     "id": "3bc9QzqjCF8",
+     "title": "🔴 Germany Now (24/7 Live Cameras)",
+     "channel": "Earth Now",
+     "channelId": "UChnIgJ8_PDy0AwV84XP9HTA",
+     "live": true,
+     "viewers": "8 Zuschauer"
+    },
+    {
+     "id": "NQ9r6Mk9L1s",
+     "title": "LIVE Webcam - SnowWorld Zoetermeer - Piste 1",
+     "channel": "SnowWorld",
+     "channelId": "UCXOdpvF7T42jPBmzDoYK0BQ",
+     "live": true,
+     "viewers": "2 Zuschauer"
+    },
+    {
+     "id": "pLBRmzuvQjw",
+     "title": "SnowWorld Landgraaf Piste 01",
+     "channel": "SnowWorld",
+     "channelId": "UCXOdpvF7T42jPBmzDoYK0BQ",
+     "live": true,
+     "viewers": "1 Zuschauer"
+    },
+    {
+     "id": "C7gwOwqHpWo",
+     "title": "RE-Live Planespotting at Mallorca (PMI) & Tenerife TFS  SPAIN Landings & Takeoffs | #tfs  #avgeek",
+     "channel": "Airplane Live",
+     "channelId": "UC3yyv3A3atZf0d0ybFMrhbw",
+     "live": true,
+     "viewers": ""
+    },
+    {
+     "id": "SLnxBYwRb4Q",
+     "title": "Falkenkamera #2 Wanderfalken - Außenansicht, Spitalkirche, Weißenburg i. Bay.",
+     "channel": "Große Kreisstadt Weißenburg i. Bay.",
+     "channelId": "UCjc8XRakfdjjMA5rDdNF1Yg",
+     "live": true,
+     "viewers": "1 Zuschauer"
+    },
+    {
+     "id": "6kvvFhv9-y4",
+     "title": "🎄🅻🅸🆅🅴🎄World Christmas Market Webcam Journey🎅Worldwide Festive Tour🌍Lights Music & Magic✨Real-time❄️",
+     "channel": "Cam Nomad",
+     "channelId": "UCshAvRBdyJDbYhAVsqi_v8w",
+     "live": true,
+     "viewers": "191 Zuschauer"
+    },
+    {
+     "id": "N7yP1VSKK74",
+     "title": "SnowWorld Landgraaf Funpark",
+     "channel": "SnowWorld",
+     "channelId": "UCXOdpvF7T42jPBmzDoYK0BQ",
+     "live": true,
+     "viewers": "4 Zuschauer"
+    },
+    {
+     "id": "-smZtuNhpbo",
+     "title": "LIVE Webcam - SnowWorld Zoetermeer - Piste 2",
+     "channel": "SnowWorld",
+     "channelId": "UCXOdpvF7T42jPBmzDoYK0BQ",
+     "live": true,
+     "viewers": "2 Zuschauer"
+    }
+   ]
+  },
+  "4660": {
+   "q": "Thiersee live webcam",
+   "status": 200,
+   "hits": [
+    {
+     "id": "0fq4SDFpMQA",
+     "title": "Hagerhof Thiersee",
+     "channel": "Mitterland Tirol",
+     "channelId": "UCw8t-PiAIJdsI_zRdy-Naow",
+     "live": true,
+     "viewers": ""
+    },
+    {
+     "id": "1rWzQP_ZYxc",
+     "title": "🔴 Philippines Live camera Vulcanizing Tyre Repair Shop, Agdao, Davao City #philippines",
+     "channel": "JazBaz Philippines",
+     "channelId": "UC0djAWwMXP22wzocdJR9dWw",
+     "live": true,
+     "viewers": "5 Zuschauer"
+    }
+   ]
+  },
+  "4772": {
+   "q": "Flugplatz Neustadt Aisch live",
+   "status": 200,
+   "hits": []
+  },
+  "4964": {
+   "q": "St. Blasien Dom live webcam",
+   "status": 200,
+   "hits": []
+  },
+  "5374": {
+   "q": "Bad Lobenstein live webcam",
+   "status": 200,
+   "hits": []
+  },
+  "5416": {
+   "q": "Goslar Marktkirche live webcam",
+   "status": 200,
+   "hits": []
+  },
+  "5576": {
+   "q": "Martigny live webcam",
+   "status": 200,
+   "hits": [
+    {
+     "id": "nHCZaNatODQ",
+     "title": "Martigny Bourg Valais webcam live",
+     "channel": "Martigny-Bourg Live Streaming",
+     "channelId": "UCEv-PRGxCqlI71jTUrou9uw",
+     "live": true,
+     "viewers": ""
+    },
+    {
+     "id": "enYFXf8u7Lc",
+     "title": "🔴 Schweiz Panorama – 24/7 LIVE Stream Webcams Swiss Alps",
+     "channel": "feratel – your window to the world",
+     "channelId": "UC9xLSF0SZDbVa70iTpghQBw",
+     "live": true,
+     "viewers": "35 Zuschauer"
+    },
+    {
+     "id": "iCxfe27HpaY",
+     "title": "Grimentz Live Cam (HD)",
+     "channel": "Grimentz Live",
+     "channelId": "UC4BM1oZhL6hnMp13bws6-sg",
+     "live": true,
+     "viewers": "9 Zuschauer"
+    },
+    {
+     "id": "VjLeULeLj-A",
+     "title": "🎁🅻🅸🆅🅴🎁Europe Christmas Markets Webcams Tour🎅200+ EU Cams🇪🇺Winter Wonderland &  Music✨Real-Time❄️",
+     "channel": "Cam Nomad",
+     "channelId": "UCshAvRBdyJDbYhAVsqi_v8w",
+     "live": true,
+     "viewers": "261 Zuschauer"
+    },
+    {
+     "id": "QIt1FaDMnQc",
+     "title": "Luzern live - Lucerne live",
+     "channel": "Tele1 - Zentralschweizer Fernsehen",
+     "channelId": "UCPXrtNyzerjndFhzPyJD7vA",
+     "live": true,
+     "viewers": "31 Zuschauer"
+    },
+    {
+     "id": "9ljoXhTxjag",
+     "title": "WEBCAM LIVE VERBIER",
+     "channel": "Verbier",
+     "channelId": "UCOwFOmfN8qOMLskpl1h_6lQ",
+     "live": true,
+     "viewers": "3 Zuschauer"
+    },
+    {
+     "id": "m_RZzmbIKEU",
+     "title": "Webcam Nira Alpina",
+     "channel": "Nira Alpina",
+     "channelId": "UCk0LnBoHzRzS4a7Duxxlcjw",
+     "live": true,
+     "viewers": "1 Zuschauer"
+    },
+    {
+     "id": "bbFbsyIGRO8",
+     "title": "Chamonix Casino Cripple Creek",
+     "channel": "Construction1",
+     "channelId": "UC88IUSrT-uFEJezGDSGEp-A",
+     "live": true,
+     "viewers": ""
+    },
+    {
+     "id": "LVlzqBs0r6g",
+     "title": "Live Medran - Verbier",
+     "channel": "Verbier 4Vallées",
+     "channelId": "UCu-8Y0URhuh4sAc-vIHkmmg",
+     "live": true,
+     "viewers": "5 Zuschauer"
+    }
+   ]
+  },
+  "5577": {
+   "q": "Tanne Harz live webcam",
+   "status": 200,
+   "hits": [
+    {
+     "id": "D7jxNJvJ6G0",
+     "title": "Livewebcam - Harz - Hahnenklee – Kurpark",
+     "channel": "BLACKCOMs Erika",
+     "channelId": "UCY4YlSnA4p_6dN_aW_l79_g",
+     "live": true,
+     "viewers": ""
+    }
+   ]
+  },
+  "5625": {
+   "q": "Lermoos Zugspitze live",
+   "status": 200,
+   "hits": [
+    {
+     "id": "NIuO6hrFTrg",
+     "title": "🔴 Wetter-Panorama – 24/7 LIVE Stream Webcams Österreich",
+     "channel": "feratel – your window to the world",
+     "channelId": "UC9xLSF0SZDbVa70iTpghQBw",
+     "live": true,
+     "viewers": "266 Zuschauer"
+    },
+    {
+     "id": "NvDIicBR1s4",
+     "title": "🔴 Ski Panorama – 24/7 LIVE Stream Webcams Skigebiete",
+     "channel": "feratel – your window to the world",
+     "channelId": "UC9xLSF0SZDbVa70iTpghQBw",
+     "live": true,
+     "viewers": "127 Zuschauer"
+    },
+    {
+     "id": "ra_KBU_Qnso",
+     "title": "Webcam Mittenwald",
+     "channel": "Fabian Roessler",
+     "channelId": "UC6BNXp3hVGiUY7QCal1waXg",
+     "live": true,
+     "viewers": ""
+    },
+    {
+     "id": "MJyc1HpRfXA",
+     "title": "❄️ LIVE Christmas in the Alps 🎄 1950s Vintage Christmas Songs & Romantic Winter Music",
+     "channel": "Dona de amor",
+     "channelId": "UClJivBJeL2uRHdWe3C0Ih_w",
+     "live": true,
+     "viewers": "1 Zuschauer"
+    },
+    {
+     "id": "jQUAP0HKmaQ",
+     "title": "Frankfurt to Singapore Singapore Airlines( Star Alliance) Boeing 777-300ER MSFS 2024 LIVE",
+     "channel": "DBTags_Aviation",
+     "channelId": "UCaawZ6A4I7SQEHqdcecD7XA",
+     "live": true,
+     "viewers": ""
+    }
+   ]
+  },
+  "5727": {
+   "q": "Interlaken live webcam",
+   "status": 200,
+   "hits": [
+    {
+     "id": "enYFXf8u7Lc",
+     "title": "🔴 Schweiz Panorama – 24/7 LIVE Stream Webcams Swiss Alps",
+     "channel": "feratel – your window to the world",
+     "channelId": "UC9xLSF0SZDbVa70iTpghQBw",
+     "live": true,
+     "viewers": "35 Zuschauer"
+    },
+    {
+     "id": "8eQOB7BPzvE",
+     "title": "Wetterpanorama Schweiz",
+     "channel": "PanoCloud",
+     "channelId": "UCgL2EJAYMsU9ifTuiZ9wUFA",
+     "live": true,
+     "viewers": "2 Zuschauer"
+    },
+    {
+     "id": "QIt1FaDMnQc",
+     "title": "Luzern live - Lucerne live",
+     "channel": "Tele1 - Zentralschweizer Fernsehen",
+     "channelId": "UCPXrtNyzerjndFhzPyJD7vA",
+     "live": true,
+     "viewers": "31 Zuschauer"
+    },
+    {
+     "id": "Y1qp-EVF_oU",
+     "title": "🔴 Dolomiten Panorama – 24/7 LIVE Stream Webcams Alpen Italien",
+     "channel": "feratel – your window to the world",
+     "channelId": "UC9xLSF0SZDbVa70iTpghQBw",
+     "live": true,
+     "viewers": "106 Zuschauer"
+    },
+    {
+     "id": "Li3Dvqlo5uE",
+     "title": "🔴 Destination Deutschland – 24/7 LIVE Stream Webcams Germany",
+     "channel": "feratel – your window to the world",
+     "channelId": "UC9xLSF0SZDbVa70iTpghQBw",
+     "live": true,
+     "viewers": "96 Zuschauer"
+    },
+    {
+     "id": "EFum1rGUdkk",
+     "title": "🔴 1200 TOP LIVE WEBCAMS around the World with relaxing Music ☕ and Map  |  SkylineWebcams",
+     "channel": "SkylineWebcams",
+     "channelId": "UC2WMV4vCYurHdHPd9pCqYSg",
+     "live": true,
+     "viewers": "310 Zuschauer"
+    },
+    {
+     "id": "_0wPODlF9wU",
+     "title": "Main Street Livecam, Canmore, Alberta",
+     "channel": "CanmoreAlberta.com",
+     "channelId": "UCSB3xOs0FgIW0uqKTqoXqhg",
+     "live": true,
+     "viewers": "117 Zuschauer"
+    },
+    {
+     "id": "VjLeULeLj-A",
+     "title": "🎁🅻🅸🆅🅴🎁Europe Christmas Markets Webcams Tour🎅200+ EU Cams🇪🇺Winter Wonderland &  Music✨Real-Time❄️",
+     "channel": "Cam Nomad",
+     "channelId": "UCshAvRBdyJDbYhAVsqi_v8w",
+     "live": true,
+     "viewers": "261 Zuschauer"
+    },
+    {
+     "id": "_r1bRmNstdw",
+     "title": "Berner Oberland Live: Eiger, Mönch, Jungfrau & Thunersee – Webcam Chalet Hinkelstein Beatenberg",
+     "channel": "Tour-Tips",
+     "channelId": "UCnQMMDhxjoDqENDrK3c7ehg",
+     "live": true,
+     "viewers": ""
+    },
+    {
+     "id": "9b5evZuY47c",
+     "title": "PPM St. Moritz Livecam",
+     "channel": "St.Moritz",
+     "channelId": "UCq6KD9VBqDc2D6VYJzz7ajw",
+     "live": true,
+     "viewers": "14 Zuschauer"
+    },
+    {
+     "id": "iCxfe27HpaY",
+     "title": "Grimentz Live Cam (HD)",
+     "channel": "Grimentz Live",
+     "channelId": "UC4BM1oZhL6hnMp13bws6-sg",
+     "live": true,
+     "viewers": "9 Zuschauer"
+    },
+    {
+     "id": "y3sMI1HtZfE",
+     "title": "Lausanne, pont Bessières",
+     "channel": "VilleLausanne",
+     "channelId": "UC48xde_qASVyNZ3D4MnzlOQ",
+     "live": true,
+     "viewers": "2 Zuschauer"
+    }
+   ]
+  },
+  "5796": {
+   "q": "Grainau Zugspitze live webcam",
+   "status": 200,
+   "hits": [
+    {
+     "id": "NIuO6hrFTrg",
+     "title": "🔴 Wetter-Panorama – 24/7 LIVE Stream Webcams Österreich",
+     "channel": "feratel – your window to the world",
+     "channelId": "UC9xLSF0SZDbVa70iTpghQBw",
+     "live": true,
+     "viewers": "266 Zuschauer"
+    },
+    {
+     "id": "Li3Dvqlo5uE",
+     "title": "🔴 Destination Deutschland – 24/7 LIVE Stream Webcams Germany",
+     "channel": "feratel – your window to the world",
+     "channelId": "UC9xLSF0SZDbVa70iTpghQBw",
+     "live": true,
+     "viewers": "96 Zuschauer"
+    },
+    {
+     "id": "ra_KBU_Qnso",
+     "title": "Webcam Mittenwald",
+     "channel": "Fabian Roessler",
+     "channelId": "UC6BNXp3hVGiUY7QCal1waXg",
+     "live": true,
+     "viewers": ""
+    },
+    {
+     "id": "3bc9QzqjCF8",
+     "title": "🔴 Germany Now (24/7 Live Cameras)",
+     "channel": "Earth Now",
+     "channelId": "UChnIgJ8_PDy0AwV84XP9HTA",
+     "live": true,
+     "viewers": "8 Zuschauer"
+    },
+    {
+     "id": "IRqboacDNFg",
+     "title": "🔴 LIVE: Berlin Alexanderplatz – Panorama-Webcam mit Blick über die Hauptstadt",
+     "channel": "livespotting",
+     "channelId": "UCzLB2h38nyHSIaALzwtPvfg",
+     "live": true,
+     "viewers": "21 Zuschauer"
+    }
+   ]
+  },
+  "5847": {
+   "q": "Magdeburg live webcam",
+   "status": 200,
+   "hits": [
+    {
+     "id": "Li3Dvqlo5uE",
+     "title": "🔴 Destination Deutschland – 24/7 LIVE Stream Webcams Germany",
+     "channel": "feratel – your window to the world",
+     "channelId": "UC9xLSF0SZDbVa70iTpghQBw",
+     "live": true,
+     "viewers": "96 Zuschauer"
+    },
+    {
+     "id": "KsMWO3l_pbM",
+     "title": "Livestream aus dem Uhu-Nistkasten im Südturm der Elisabethkirche Marburg",
+     "channel": "NABU Marburg",
+     "channelId": "UCkY3eKmEPWqThJmSuu3Ugfw",
+     "live": true,
+     "viewers": "5 Zuschauer"
+    },
+    {
+     "id": "PbmJE6jGgJ0",
+     "title": "Live: Terminal Nes - Ameland",
+     "channel": "Wagenborg Passagiersdiensten",
+     "channelId": "UCLflkLoWswRotf_6RpK1chw",
+     "live": true,
+     "viewers": "16 Zuschauer"
+    },
+    {
+     "id": "HuP9HDzVJi8",
+     "title": "🌎 LIVE Christmas 2026 Countdown Holiday World Cams | Relaxing Music 🎄",
+     "channel": "WorldCam",
+     "channelId": "UCNrGOnduIS9BXIRmDcHasZA",
+     "live": true,
+     "viewers": "3.283 Zuschauer"
+    },
+    {
+     "id": "JYjzs87VjoY",
+     "title": "Webcam Chiemsee - Chieming",
+     "channel": "Webcam Chieming",
+     "channelId": "UC2FBrzWrL1MLyG8b0KIQuhg",
+     "live": true,
+     "viewers": ""
+    },
+    {
+     "id": "RUI1kYyr5Bg",
+     "title": "Hamburg1 LIVE",
+     "channel": "Hamburg 1 Fernsehen",
+     "channelId": "UCXuicK5Cblc0Fajou5AabyA",
+     "live": true,
+     "viewers": ""
+    },
+    {
+     "id": "J2oVNKaaQEo",
+     "title": "North Dakota Mill Feed Mill Line",
+     "channel": "NDMILL TV",
+     "channelId": "UCutiB2x0C9o5kCFXylDl3jw",
+     "live": true,
+     "viewers": "2 Zuschauer"
+    },
+    {
+     "id": "WpOjXw7FN3E",
+     "title": "Blick vom Kirchturm St. Martin Pfaffenhofen a.d. Roth - Blickrichtung Süd-Ost",
+     "channel": "Vereinsring Pfaffenhofen a.d. Roth e.V.",
+     "channelId": "UCi_cOD1uGKaiffL7qMbyTVA",
+     "live": true,
+     "viewers": ""
+    },
+    {
+     "id": "xHMGXAB-uoE",
+     "title": "🔴 Terremoti in Italia LIVE H24 | Sismografi in diretta · QuakeMon",
+     "channel": "Weather Italy - WS Cam",
+     "channelId": "UCBYdpmbZ8V1zVNXb8XFyQmg",
+     "live": true,
+     "viewers": "1 Zuschauer"
+    }
+   ]
+  },
+  "5968": {
+   "q": "St. Moritz live webcam",
+   "status": 200,
+   "hits": [
+    {
+     "id": "9b5evZuY47c",
+     "title": "PPM St. Moritz Livecam",
+     "channel": "St.Moritz",
+     "channelId": "UCq6KD9VBqDc2D6VYJzz7ajw",
+     "live": true,
+     "viewers": "14 Zuschauer"
+    },
+    {
+     "id": "ALZU0HGq-1c",
+     "title": "Live WebCam from Hotel Suvretta House - St. Moritz, Switzerland",
+     "channel": "Suvretta House",
+     "channelId": "UCuC2O77qFl3UtcUN4KmKaeg",
+     "live": true,
+     "viewers": "4 Zuschauer"
+    },
+    {
+     "id": "enYFXf8u7Lc",
+     "title": "🔴 Schweiz Panorama – 24/7 LIVE Stream Webcams Swiss Alps",
+     "channel": "feratel – your window to the world",
+     "channelId": "UC9xLSF0SZDbVa70iTpghQBw",
+     "live": true,
+     "viewers": "35 Zuschauer"
+    },
+    {
+     "id": "Y1qp-EVF_oU",
+     "title": "🔴 Dolomiten Panorama – 24/7 LIVE Stream Webcams Alpen Italien",
+     "channel": "feratel – your window to the world",
+     "channelId": "UC9xLSF0SZDbVa70iTpghQBw",
+     "live": true,
+     "viewers": "106 Zuschauer"
+    },
+    {
+     "id": "iCxfe27HpaY",
+     "title": "Grimentz Live Cam (HD)",
+     "channel": "Grimentz Live",
+     "channelId": "UC4BM1oZhL6hnMp13bws6-sg",
+     "live": true,
+     "viewers": "9 Zuschauer"
+    },
+    {
+     "id": "NvDIicBR1s4",
+     "title": "🔴 Ski Panorama – 24/7 LIVE Stream Webcams Skigebiete",
+     "channel": "feratel – your window to the world",
+     "channelId": "UC9xLSF0SZDbVa70iTpghQBw",
+     "live": true,
+     "viewers": "127 Zuschauer"
+    },
+    {
+     "id": "cSoHoz5hqfo",
+     "title": "Live Cam Salastrains",
+     "channel": "Skischule St. Moritz",
+     "channelId": "UC2YbNRWvvYUWgiy8aFx6ZCw",
+     "live": true,
+     "viewers": ""
+    },
+    {
+     "id": "NIuO6hrFTrg",
+     "title": "🔴 Wetter-Panorama – 24/7 LIVE Stream Webcams Österreich",
+     "channel": "feratel – your window to the world",
+     "channelId": "UC9xLSF0SZDbVa70iTpghQBw",
+     "live": true,
+     "viewers": "266 Zuschauer"
+    },
+    {
+     "id": "VAS9A0LRGHA",
+     "title": "Webcam am Marienplatz",
+     "channel": "LUDWIG BECK",
+     "channelId": "UCg-GhKaU1CWgN90z4o3Xq4w",
+     "live": true,
+     "viewers": "75 Zuschauer"
+    },
+    {
+     "id": "4jx0xcRcM3U",
+     "title": "Wetterpanorama Südtirol",
+     "channel": "PanoCloud",
+     "channelId": "UCgL2EJAYMsU9ifTuiZ9wUFA",
+     "live": true,
+     "viewers": "11 Zuschauer"
+    },
+    {
+     "id": "HuP9HDzVJi8",
+     "title": "🌎 LIVE Christmas 2026 Countdown Holiday World Cams | Relaxing Music 🎄",
+     "channel": "WorldCam",
+     "channelId": "UCNrGOnduIS9BXIRmDcHasZA",
+     "live": true,
+     "viewers": "3.283 Zuschauer"
+    },
+    {
+     "id": "m_RZzmbIKEU",
+     "title": "Webcam Nira Alpina",
+     "channel": "Nira Alpina",
+     "channelId": "UCk0LnBoHzRzS4a7Duxxlcjw",
+     "live": true,
+     "viewers": "1 Zuschauer"
+    }
+   ]
+  },
+  "5973": {
+   "q": "Mirow Blankenförde live webcam",
+   "status": 200,
+   "hits": []
+  },
+  "5985": {
+   "q": "Bad Goisern Hallstättersee live",
+   "status": 200,
+   "hits": []
+  },
+  "6218": {
+   "q": "Bad Kösen Gradierwerk live",
+   "status": 200,
+   "hits": []
+  },
+  "6243": {
+   "q": "Bad Hindelang live webcam",
+   "status": 200,
+   "hits": [
+    {
+     "id": "NIuO6hrFTrg",
+     "title": "🔴 Wetter-Panorama – 24/7 LIVE Stream Webcams Österreich",
+     "channel": "feratel – your window to the world",
+     "channelId": "UC9xLSF0SZDbVa70iTpghQBw",
+     "live": true,
+     "viewers": "266 Zuschauer"
+    }
+   ]
+  },
+  "6281": {
+   "q": "Spiekeroog Hafen live webcam",
+   "status": 200,
+   "hits": [
+    {
+     "id": "ayB8pXY9erQ",
+     "title": "🔴 Spotlight North Sea – 24/7 Live Webcams: Beaches, Islands & Nature in HD",
+     "channel": "livespotting",
+     "channelId": "UCzLB2h38nyHSIaALzwtPvfg",
+     "live": true,
+     "viewers": "10 Zuschauer"
+    },
+    {
+     "id": "zGXXy1hclkA",
+     "title": "🔴 LIVE: Brunsbüttel Schleuse – Webcam am Nord-Ostsee-Kanal & Elbmündung",
+     "channel": "livespotting",
+     "channelId": "UCzLB2h38nyHSIaALzwtPvfg",
+     "live": true,
+     "viewers": "16 Zuschauer"
+    },
+    {
+     "id": "4HFvQIxR7dk",
+     "title": "Föhr Webcam Sandwall",
+     "channel": "Insel Föhr - Friesische Karibik",
+     "channelId": "UCvhiDnEBGGOHu2JuWiqQOhA",
+     "live": true,
+     "viewers": "1 Zuschauer"
+    },
+    {
+     "id": "Nn2zaO5Wddk",
+     "title": "LIVE-Webcam Insel Rügen: Kiting-/Surfspot in Wiek auf der nördl. Halbinsel Wittow",
+     "channel": "Meerblick in Wiek auf Rügen",
+     "channelId": "UCqvQPi8BxhKidu5t9BvlOUg",
+     "live": true,
+     "viewers": ""
+    },
+    {
+     "id": "cwmVqeq9iqY",
+     "title": "🔴 Live: HD-Webcam Varel Dangast – Nordsee & Wattenmeer",
+     "channel": "Nordseebad Dangast",
+     "channelId": "UCiACpMBwdVZmqXiPi5RYW4Q",
+     "live": true,
+     "viewers": "1 Zuschauer"
+    }
+   ]
+  },
+  "6286": {
+   "q": "San Bernardino live webcam",
+   "status": 200,
+   "hits": [
+    {
+     "id": "VXMe-WsgZFs",
+     "title": "Bensweather.com San Bernardino Mtns LIVE Webcam",
+     "channel": "Benny",
+     "channelId": "UCBzSn68wGn7qYlWjLgjB7MA",
+     "live": true,
+     "viewers": ""
+    },
+    {
+     "id": "gd13j8yCh6c",
+     "title": "Socalmountains.com Goldmine Mountain (Big Bear) Live Streaming Cam",
+     "channel": "Socalmountains",
+     "channelId": "UCUyHh9bRlaPmQPuZ8B4Mt8A",
+     "live": true,
+     "viewers": "9 Zuschauer"
+    },
+    {
+     "id": "edz0ux7JClE",
+     "title": "San Diego Web Cam Live (Rotating/Switched Feed) 4K",
+     "channel": "San Diego Web Cam",
+     "channelId": "UC88QpAaX8sdqm1fWYSjzbSQ",
+     "live": true,
+     "viewers": "208 Zuschauer"
+    },
+    {
+     "id": "y-kJZZvi8Gg",
+     "title": "Big Bear Bald Eagle Live Nest - Cam 1",
+     "channel": "FOBBV CAM",
+     "channelId": "UCsFgbVuhRrPV5FqyN7kOD8g",
+     "live": true,
+     "viewers": "3.259 Zuschauer"
+    },
+    {
+     "id": "KJNbhGO-OjM",
+     "title": "🌊🅻🅸🆅🅴🌊Pacific Cams🇺🇸 West Coasta Tour🌴California☀️Oregon🌲Washington🏄Surf Wave & Ocean Sounds🎧Kiwanda",
+     "channel": "Cam Nomad",
+     "channelId": "UCshAvRBdyJDbYhAVsqi_v8w",
+     "live": true,
+     "viewers": "56 Zuschauer"
+    },
+    {
+     "id": "-g1qAvXyIyQ",
+     "title": "San Juan Capistrano, USA | LIVE Train Camera (PTZ)",
+     "channel": "Virtual Railfan",
+     "channelId": "UCOIkT9bq-1N2BvrsBjhNlag",
+     "live": true,
+     "viewers": "17 Zuschauer"
+    },
+    {
+     "id": "pofGnqJbCBY",
+     "title": "Live Big Bear Lake | Lake Views | Village | Weather | Bald Eagles | Events | Nature | Kayaks | Boats",
+     "channel": "California Live Cams",
+     "channelId": "UCU_cCugjd0QvDSaQXX3ftKQ",
+     "live": true,
+     "viewers": "18 Zuschauer"
+    },
+    {
+     "id": "nUdVtKcprJU",
+     "title": "Big 10 Curve at Arvada, Colorado, USA | LIVE Train Camera (PTZ)",
+     "channel": "Virtual Railfan",
+     "channelId": "UCOIkT9bq-1N2BvrsBjhNlag",
+     "live": true,
+     "viewers": "89 Zuschauer"
+    },
+    {
+     "id": "mhQjsLBfOoY",
+     "title": "View from Huntington Beach Pier",
+     "channel": "City of Huntington Beach",
+     "channelId": "UCqaosllyy3vU5eHadlDShpg",
+     "live": true,
+     "viewers": "103 Zuschauer"
+    },
+    {
+     "id": "_DUQnPjPC_8",
+     "title": "BNSF Railway Yard in Barstow, California, USA | LIVE Train Camera (PTZ)",
+     "channel": "Virtual Railfan",
+     "channelId": "UCOIkT9bq-1N2BvrsBjhNlag",
+     "live": true,
+     "viewers": "9 Zuschauer"
+    },
+    {
+     "id": "FLoSUN_Vrz4",
+     "title": "Vollmer Peak, California Live Camera | 24/7 Stream",
+     "channel": "ABC7 News Bay Area",
+     "channelId": "UCYUbNjkuE4lsr2v1Id2O1oA",
+     "live": true,
+     "viewers": "5 Zuschauer"
+    },
+    {
+     "id": "bq8e8t1lpkY",
+     "title": "Star News Group Live Webcam",
+     "channel": "Star News Group",
+     "channelId": "UCGwo6oMfytO8ORtK-StJ-Sw",
+     "live": true,
+     "viewers": "1 Zuschauer"
+    }
+   ]
+  },
+  "3485b": {
+   "q": "Schloss Neuschwanstein webcam",
+   "status": 200,
+   "hits": [
+    {
+     "id": "Li3Dvqlo5uE",
+     "title": "🔴 Destination Deutschland – 24/7 LIVE Stream Webcams Germany",
+     "channel": "feratel – your window to the world",
+     "channelId": "UC9xLSF0SZDbVa70iTpghQBw",
+     "live": true,
+     "viewers": "96 Zuschauer"
+    }
+   ]
+  },
+  "5796b": {
+   "q": "Zugspitze webcam live",
+   "status": 200,
+   "hits": [
+    {
+     "id": "NIuO6hrFTrg",
+     "title": "🔴 Wetter-Panorama – 24/7 LIVE Stream Webcams Österreich",
+     "channel": "feratel – your window to the world",
+     "channelId": "UC9xLSF0SZDbVa70iTpghQBw",
+     "live": true,
+     "viewers": "266 Zuschauer"
+    },
+    {
+     "id": "Li3Dvqlo5uE",
+     "title": "🔴 Destination Deutschland – 24/7 LIVE Stream Webcams Germany",
+     "channel": "feratel – your window to the world",
+     "channelId": "UC9xLSF0SZDbVa70iTpghQBw",
+     "live": true,
+     "viewers": "96 Zuschauer"
+    },
+    {
+     "id": "Y1qp-EVF_oU",
+     "title": "🔴 Dolomiten Panorama – 24/7 LIVE Stream Webcams Alpen Italien",
+     "channel": "feratel – your window to the world",
+     "channelId": "UC9xLSF0SZDbVa70iTpghQBw",
+     "live": true,
+     "viewers": "106 Zuschauer"
+    },
+    {
+     "id": "SZp1Q6LX7Wk",
+     "title": "🔴 Cuxhaven WetterCam Kamp Hotels Cuxhaven-Duhnen",
+     "channel": "OrniTech LiveCam",
+     "channelId": "UCDodnv0cfstAmZRszqa-Xnw",
+     "live": true,
+     "viewers": "61 Zuschauer"
+    },
+    {
+     "id": "F2-hJqSTaUk",
+     "title": "Wetterpanorama Webcams von PanoCloud",
+     "channel": "PanoCloud",
+     "channelId": "UCgL2EJAYMsU9ifTuiZ9wUFA",
+     "live": true,
+     "viewers": "6 Zuschauer"
+    },
+    {
+     "id": "4jx0xcRcM3U",
+     "title": "Wetterpanorama Südtirol",
+     "channel": "PanoCloud",
+     "channelId": "UCgL2EJAYMsU9ifTuiZ9wUFA",
+     "live": true,
+     "viewers": "11 Zuschauer"
+    },
+    {
+     "id": "iCxfe27HpaY",
+     "title": "Grimentz Live Cam (HD)",
+     "channel": "Grimentz Live",
+     "channelId": "UC4BM1oZhL6hnMp13bws6-sg",
+     "live": true,
+     "viewers": "9 Zuschauer"
+    },
+    {
+     "id": "LwihxyJ4V20",
+     "title": "Zero Point Levi | Levi Ski Resort | Finland",
+     "channel": "Levi Ski Resort",
+     "channelId": "UC1HDQ1Q5nVHYF8e7dL4E-pw",
+     "live": true,
+     "viewers": "513 Zuschauer"
+    },
+    {
+     "id": "NvDIicBR1s4",
+     "title": "🔴 Ski Panorama – 24/7 LIVE Stream Webcams Skigebiete",
+     "channel": "feratel – your window to the world",
+     "channelId": "UC9xLSF0SZDbVa70iTpghQBw",
+     "live": true,
+     "viewers": "127 Zuschauer"
+    },
+    {
+     "id": "VAS9A0LRGHA",
+     "title": "Webcam am Marienplatz",
+     "channel": "LUDWIG BECK",
+     "channelId": "UCg-GhKaU1CWgN90z4o3Xq4w",
+     "live": true,
+     "viewers": "75 Zuschauer"
+    },
+    {
+     "id": "enYFXf8u7Lc",
+     "title": "🔴 Schweiz Panorama – 24/7 LIVE Stream Webcams Swiss Alps",
+     "channel": "feratel – your window to the world",
+     "channelId": "UC9xLSF0SZDbVa70iTpghQBw",
+     "live": true,
+     "viewers": "35 Zuschauer"
+    },
+    {
+     "id": "Tbx35fWLy3k",
+     "title": "Livestream: Panocams/webcams Dolomites Val Gardena - Gröden",
+     "channel": "Dolomites Val Gardena - Gröden - Official Fanpage",
+     "channelId": "UC-tpsKQ7tQWOVfZLXrmjfjg",
+     "live": true,
+     "viewers": "1 Zuschauer"
+    }
+   ]
+  },
+  "5416b": {
+   "q": "Goslar webcam",
+   "status": 200,
+   "hits": [
+    {
+     "id": "D7jxNJvJ6G0",
+     "title": "Livewebcam - Harz - Hahnenklee – Kurpark",
+     "channel": "BLACKCOMs Erika",
+     "channelId": "UCY4YlSnA4p_6dN_aW_l79_g",
+     "live": true,
+     "viewers": ""
+    },
+    {
+     "id": "Li3Dvqlo5uE",
+     "title": "🔴 Destination Deutschland – 24/7 LIVE Stream Webcams Germany",
+     "channel": "feratel – your window to the world",
+     "channelId": "UC9xLSF0SZDbVa70iTpghQBw",
+     "live": true,
+     "viewers": "96 Zuschauer"
+    },
+    {
+     "id": "y62BnhxwWTk",
+     "title": "Harz - Hahnenklee - Livewebcam 2",
+     "channel": "BLACKCOM",
+     "channelId": "UCOllr-8YPs1UgJE7dsrwQuQ",
+     "live": true,
+     "viewers": ""
+    },
+    {
+     "id": "671yJ4jELFg",
+     "title": "LIVE: Hildesheim Marktplatz",
+     "channel": "terra-hd.de",
+     "channelId": "UCaBnz71URU0bZ7nO2qsexfQ",
+     "live": true,
+     "viewers": "6 Zuschauer"
+    },
+    {
+     "id": "cfCKCrOyHmw",
+     "title": "Göttingen - Historisches Rathaus und Gänseliesel-Brunnen",
+     "channel": "GöCam",
+     "channelId": "UCFu4lC8Wlq4fOLpW3zf_4wg",
+     "live": true,
+     "viewers": "19 Zuschauer"
+    },
+    {
+     "id": "Wi0HkH4wGsU",
+     "title": "Live-Wetter-Kamera-Surf-Klub-Salzgitter",
+     "channel": "SKS Surf-Klub Salzgitter",
+     "channelId": "UCQRgbCN4D_cd6K0AL62mvKw",
+     "live": true,
+     "viewers": "1 Zuschauer"
+    },
+    {
+     "id": "VjLeULeLj-A",
+     "title": "🎁🅻🅸🆅🅴🎁Europe Christmas Markets Webcams Tour🎅200+ EU Cams🇪🇺Winter Wonderland &  Music✨Real-Time❄️",
+     "channel": "Cam Nomad",
+     "channelId": "UCshAvRBdyJDbYhAVsqi_v8w",
+     "live": true,
+     "viewers": "261 Zuschauer"
+    },
+    {
+     "id": "eLAm945Ky08",
+     "title": "Storchennest-Hedeper- Offline--Bitte https://www.youtube.com/watch?v=GZHyYzaKc6s nutzen",
+     "channel": "Martin Ernst",
+     "channelId": "UCzl3QJtZbvwEEd4FP_r7fxg",
+     "live": true,
+     "viewers": ""
+    },
+    {
+     "id": "3bc9QzqjCF8",
+     "title": "🔴 Germany Now (24/7 Live Cameras)",
+     "channel": "Earth Now",
+     "channelId": "UChnIgJ8_PDy0AwV84XP9HTA",
+     "live": true,
+     "viewers": "8 Zuschauer"
+    },
+    {
+     "id": "qnxM8ciM3W8",
+     "title": "Hammerfest Havn Live",
+     "channel": "Triangel Security AS",
+     "channelId": "UC5_UEwpA9D5p5TjbfI5Ys6w",
+     "live": true,
+     "viewers": "3 Zuschauer"
+    }
+   ]
+  },
+  "6281b": {
+   "q": "Spiekeroog webcam",
+   "status": 200,
+   "hits": [
+    {
+     "id": "ayB8pXY9erQ",
+     "title": "🔴 Spotlight North Sea – 24/7 Live Webcams: Beaches, Islands & Nature in HD",
+     "channel": "livespotting",
+     "channelId": "UCzLB2h38nyHSIaALzwtPvfg",
+     "live": true,
+     "viewers": "10 Zuschauer"
+    },
+    {
+     "id": "Nn2zaO5Wddk",
+     "title": "LIVE-Webcam Insel Rügen: Kiting-/Surfspot in Wiek auf der nördl. Halbinsel Wittow",
+     "channel": "Meerblick in Wiek auf Rügen",
+     "channelId": "UCqvQPi8BxhKidu5t9BvlOUg",
+     "live": true,
+     "viewers": ""
+    },
+    {
+     "id": "4HFvQIxR7dk",
+     "title": "Föhr Webcam Sandwall",
+     "channel": "Insel Föhr - Friesische Karibik",
+     "channelId": "UCvhiDnEBGGOHu2JuWiqQOhA",
+     "live": true,
+     "viewers": "1 Zuschauer"
+    },
+    {
+     "id": "zGXXy1hclkA",
+     "title": "🔴 LIVE: Brunsbüttel Schleuse – Webcam am Nord-Ostsee-Kanal & Elbmündung",
+     "channel": "livespotting",
+     "channelId": "UCzLB2h38nyHSIaALzwtPvfg",
+     "live": true,
+     "viewers": "16 Zuschauer"
+    },
+    {
+     "id": "cwmVqeq9iqY",
+     "title": "🔴 Live: HD-Webcam Varel Dangast – Nordsee & Wattenmeer",
+     "channel": "Nordseebad Dangast",
+     "channelId": "UCiACpMBwdVZmqXiPi5RYW4Q",
+     "live": true,
+     "viewers": "1 Zuschauer"
+    },
+    {
+     "id": "Gws0bDNREYU",
+     "title": "Live - Turmfalken - Webcam - Corbusierhaus - Berlin (innen II)",
+     "channel": "Turmfalken im Corbusierhaus",
+     "channelId": "UCR2CLso5tZOHwkFDXPuuKHw",
+     "live": true,
+     "viewers": ""
+    }
+   ]
+  },
+  "5847b": {
+   "q": "Magdeburg webcam live",
+   "status": 200,
+   "hits": [
+    {
+     "id": "Li3Dvqlo5uE",
+     "title": "🔴 Destination Deutschland – 24/7 LIVE Stream Webcams Germany",
+     "channel": "feratel – your window to the world",
+     "channelId": "UC9xLSF0SZDbVa70iTpghQBw",
+     "live": true,
+     "viewers": "96 Zuschauer"
+    },
+    {
+     "id": "KsMWO3l_pbM",
+     "title": "Livestream aus dem Uhu-Nistkasten im Südturm der Elisabethkirche Marburg",
+     "channel": "NABU Marburg",
+     "channelId": "UCkY3eKmEPWqThJmSuu3Ugfw",
+     "live": true,
+     "viewers": "5 Zuschauer"
+    },
+    {
+     "id": "PbmJE6jGgJ0",
+     "title": "Live: Terminal Nes - Ameland",
+     "channel": "Wagenborg Passagiersdiensten",
+     "channelId": "UCLflkLoWswRotf_6RpK1chw",
+     "live": true,
+     "viewers": "16 Zuschauer"
+    },
+    {
+     "id": "JYjzs87VjoY",
+     "title": "Webcam Chiemsee - Chieming",
+     "channel": "Webcam Chieming",
+     "channelId": "UC2FBrzWrL1MLyG8b0KIQuhg",
+     "live": true,
+     "viewers": ""
+    },
+    {
+     "id": "HuP9HDzVJi8",
+     "title": "🌎 LIVE Christmas 2026 Countdown Holiday World Cams | Relaxing Music 🎄",
+     "channel": "WorldCam",
+     "channelId": "UCNrGOnduIS9BXIRmDcHasZA",
+     "live": true,
+     "viewers": "3.283 Zuschauer"
+    },
+    {
+     "id": "RUI1kYyr5Bg",
+     "title": "Hamburg1 LIVE",
+     "channel": "Hamburg 1 Fernsehen",
+     "channelId": "UCXuicK5Cblc0Fajou5AabyA",
+     "live": true,
+     "viewers": ""
+    },
+    {
+     "id": "J2oVNKaaQEo",
+     "title": "North Dakota Mill Feed Mill Line",
+     "channel": "NDMILL TV",
+     "channelId": "UCutiB2x0C9o5kCFXylDl3jw",
+     "live": true,
+     "viewers": "2 Zuschauer"
+    },
+    {
+     "id": "WpOjXw7FN3E",
+     "title": "Blick vom Kirchturm St. Martin Pfaffenhofen a.d. Roth - Blickrichtung Süd-Ost",
+     "channel": "Vereinsring Pfaffenhofen a.d. Roth e.V.",
+     "channelId": "UCi_cOD1uGKaiffL7qMbyTVA",
+     "live": true,
+     "viewers": ""
+    },
+    {
+     "id": "xHMGXAB-uoE",
+     "title": "🔴 Terremoti in Italia LIVE H24 | Sismografi in diretta · QuakeMon",
+     "channel": "Weather Italy - WS Cam",
+     "channelId": "UCBYdpmbZ8V1zVNXb8XFyQmg",
+     "live": true,
+     "viewers": "1 Zuschauer"
+    }
+   ]
+  },
+  "1230b": {
+   "q": "Köln Rhein webcam live",
+   "status": 200,
+   "hits": [
+    {
+     "id": "HZjgxHtNWoQ",
+     "title": "Livecam Mittelrheintal / Live from the Rhine Valley / Züge & Schiffe / Railcam & Shipcam / Spotting",
+     "channel": "viewatch.tv",
+     "channelId": "UCOl2i5KaGd2y_0CbSeS7TBA",
+     "live": true,
+     "viewers": "4 Zuschauer"
+    },
+    {
+     "id": "Li3Dvqlo5uE",
+     "title": "🔴 Destination Deutschland – 24/7 LIVE Stream Webcams Germany",
+     "channel": "feratel – your window to the world",
+     "channelId": "UC9xLSF0SZDbVa70iTpghQBw",
+     "live": true,
+     "viewers": "96 Zuschauer"
+    },
+    {
+     "id": "zGXXy1hclkA",
+     "title": "🔴 LIVE: Brunsbüttel Schleuse – Webcam am Nord-Ostsee-Kanal & Elbmündung",
+     "channel": "livespotting",
+     "channelId": "UCzLB2h38nyHSIaALzwtPvfg",
+     "live": true,
+     "viewers": "16 Zuschauer"
+    },
+    {
+     "id": "VAS9A0LRGHA",
+     "title": "Webcam am Marienplatz",
+     "channel": "LUDWIG BECK",
+     "channelId": "UCg-GhKaU1CWgN90z4o3Xq4w",
+     "live": true,
+     "viewers": "75 Zuschauer"
+    },
+    {
+     "id": "6-gOttxm1vI",
+     "title": "🔴 Spotlight Germany – 24/7 Live Webcams: Städte, Küsten & Natur in HD",
+     "channel": "livespotting",
+     "channelId": "UCzLB2h38nyHSIaALzwtPvfg",
+     "live": true,
+     "viewers": "3 Zuschauer"
+    },
+    {
+     "id": "3bc9QzqjCF8",
+     "title": "🔴 Germany Now (24/7 Live Cameras)",
+     "channel": "Earth Now",
+     "channelId": "UChnIgJ8_PDy0AwV84XP9HTA",
+     "live": true,
+     "viewers": "8 Zuschauer"
+    },
+    {
+     "id": "IRqboacDNFg",
+     "title": "🔴 LIVE: Berlin Alexanderplatz – Panorama-Webcam mit Blick über die Hauptstadt",
+     "channel": "livespotting",
+     "channelId": "UCzLB2h38nyHSIaALzwtPvfg",
+     "live": true,
+     "viewers": "21 Zuschauer"
+    },
+    {
+     "id": "SZp1Q6LX7Wk",
+     "title": "🔴 Cuxhaven WetterCam Kamp Hotels Cuxhaven-Duhnen",
+     "channel": "OrniTech LiveCam",
+     "channelId": "UCDodnv0cfstAmZRszqa-Xnw",
+     "live": true,
+     "viewers": "53 Zuschauer"
+    },
+    {
+     "id": "A6R81wOlQqs",
+     "title": "🔵 LIVE from Malaga Airport (AGP/LEMG) - Costa del Sol - Andalucía - Spain - 24/7",
+     "channel": "meteo365es",
+     "channelId": "UCKCw1qKElfcxE6A1KefdG5A",
+     "live": true,
+     "viewers": "24 Zuschauer"
+    },
+    {
+     "id": "AAlo3eCPVbk",
+     "title": "LIVE 🔴 WEBCAM from LANZAROTE AIRPORT - (Canary Islands, Spain)",
+     "channel": "LanzaroteWebcam",
+     "channelId": "UCUaLy1_4rsLo4HyCLCPlD4g",
+     "live": true,
+     "viewers": "83 Zuschauer"
+    },
+    {
+     "id": "G6ko2s4PYtE",
+     "title": "Webcam am Utersumer Strand",
+     "channel": "Gemeinde Utersum",
+     "channelId": "UC8hYx82eLrEKeGC3FbJ4r5A",
+     "live": true,
+     "viewers": ""
+    }
+   ]
+  },
+  "4587b": {
+   "q": "Aachen Dom webcam",
+   "status": 200,
+   "hits": [
+    {
+     "id": "IRqboacDNFg",
+     "title": "🔴 LIVE: Berlin Alexanderplatz – Panorama-Webcam mit Blick über die Hauptstadt",
+     "channel": "livespotting",
+     "channelId": "UCzLB2h38nyHSIaALzwtPvfg",
+     "live": true,
+     "viewers": "21 Zuschauer"
+    },
+    {
+     "id": "Li3Dvqlo5uE",
+     "title": "🔴 Destination Deutschland – 24/7 LIVE Stream Webcams Germany",
+     "channel": "feratel – your window to the world",
+     "channelId": "UC9xLSF0SZDbVa70iTpghQBw",
+     "live": true,
+     "viewers": "96 Zuschauer"
+    }
+   ]
+  },
+  "1040b": {
+   "q": "Baden-Baden webcam",
+   "status": 200,
+   "hits": [
+    {
+     "id": "JBKs0WYlbHQ",
+     "title": "Webcam Baden-Baden",
+     "channel": "MC media-control",
+     "channelId": "UCK_2jzTMkgBMalwh49VFh1Q",
+     "live": true,
+     "viewers": "1 Zuschauer"
+    },
+    {
+     "id": "RqLv2bZFYEM",
+     "title": "Webcam MerkurBergbahn",
+     "channel": "Stadtwerke Baden-Baden",
+     "channelId": "UCuwWvqzfUSQo4Zcae_9ThDw",
+     "live": true,
+     "viewers": ""
+    },
+    {
+     "id": "pwC0sesDg0Q",
+     "title": "Live vom Kurschattenbrunnen in Bad Wildungen",
+     "channel": "Bad Wildungen Live",
+     "channelId": "UCkiEJfY_QihwD5yJeYKTP6A",
+     "live": true,
+     "viewers": "3 Zuschauer"
+    },
+    {
+     "id": "flDfQPtZ8Qg",
+     "title": "Live-Webcam Ostsee: Blick auf Bansin, historische Seebrücke & Strandpromenade – usedomtravel.de",
+     "channel": "UsedomTravel",
+     "channelId": "UCLkVrl7n2DTNzNdJFhbZVzA",
+     "live": true,
+     "viewers": ""
+    },
+    {
+     "id": "Li3Dvqlo5uE",
+     "title": "🔴 Destination Deutschland – 24/7 LIVE Stream Webcams Germany",
+     "channel": "feratel – your window to the world",
+     "channelId": "UC9xLSF0SZDbVa70iTpghQBw",
+     "live": true,
+     "viewers": "96 Zuschauer"
+    },
+    {
+     "id": "Dr5zebXpO-M",
+     "title": "Storchennest Live Webcam in Bad Salzungen, Thüringen",
+     "channel": "Stadtverwaltung Bad Salzungen",
+     "channelId": "UCzAuBgdr5YC8ARNRMWgIAXg",
+     "live": true,
+     "viewers": "340 Zuschauer"
+    },
+    {
+     "id": "SZp1Q6LX7Wk",
+     "title": "🔴 Cuxhaven WetterCam Kamp Hotels Cuxhaven-Duhnen",
+     "channel": "OrniTech LiveCam",
+     "channelId": "UCDodnv0cfstAmZRszqa-Xnw",
+     "live": true,
+     "viewers": "53 Zuschauer"
+    },
+    {
+     "id": "6-gOttxm1vI",
+     "title": "🔴 Spotlight Germany – 24/7 Live Webcams: Städte, Küsten & Natur in HD",
+     "channel": "livespotting",
+     "channelId": "UCzLB2h38nyHSIaALzwtPvfg",
+     "live": true,
+     "viewers": "3 Zuschauer"
+    },
+    {
+     "id": "RR_bvFBoM2s",
+     "title": "Marktplatz-Cam",
+     "channel": "Stadt Biberach",
+     "channelId": "UCxT83Znre5cjWYoK5MflBeg",
+     "live": true,
+     "viewers": "16 Zuschauer"
+    },
+    {
+     "id": "3bc9QzqjCF8",
+     "title": "🔴 Germany Now (24/7 Live Cameras)",
+     "channel": "Earth Now",
+     "channelId": "UChnIgJ8_PDy0AwV84XP9HTA",
+     "live": true,
+     "viewers": "8 Zuschauer"
+    },
+    {
+     "id": "t1qcsB4W1Go",
+     "title": "Ratinger Marktplatz mit dem Brunnen",
+     "channel": "Ratinger Webcams",
+     "channelId": "UCMUMwkw7X1_uoovtf5bLk-Q",
+     "live": true,
+     "viewers": "3 Zuschauer"
+    },
+    {
+     "id": "tk74GuL9RyE",
+     "title": "Webcam vom Jenaer Markt von REUTER-IMMOBILIEN",
+     "channel": "Sebastian Reuter",
+     "channelId": "UCIPm6vzPS2KJM2mMKyvEOsA",
+     "live": true,
+     "viewers": "3 Zuschauer"
+    }
+   ]
+  },
+  "3485c": {
+   "q": "Neuschwanstein castle live cam",
+   "status": 200,
+   "hits": [
+    {
+     "id": "Li3Dvqlo5uE",
+     "title": "🔴 Destination Deutschland – 24/7 LIVE Stream Webcams Germany",
+     "channel": "feratel – your window to the world",
+     "channelId": "UC9xLSF0SZDbVa70iTpghQBw",
+     "live": true,
+     "viewers": "96 Zuschauer"
+    },
+    {
+     "id": "VAS9A0LRGHA",
+     "title": "Webcam am Marienplatz",
+     "channel": "LUDWIG BECK",
+     "channelId": "UCg-GhKaU1CWgN90z4o3Xq4w",
+     "live": true,
+     "viewers": "75 Zuschauer"
+    },
+    {
+     "id": "w0WOKa2-sVU",
+     "title": "Germany 4K UHD 🇩🇪 | Neuschwanstein Castle, Lake Eibsee & the Majestic Bavarian Alps",
+     "channel": "Beyond Atlas ",
+     "channelId": "UC8mq2o1id8vQwHcCxR-tS7A",
+     "live": true,
+     "viewers": ""
+    },
+    {
+     "id": "8cLc3W8aYrk",
+     "title": "🔴 LIVE Vintage Oldies Music playing in a Snowy Coffee Shop Ambience (Winter & Snow Falling) ASMR",
+     "channel": "Nemo's Dreamscapes",
+     "channelId": "UCOVcAiUMS7RZ6RVUcrwAYXA",
+     "live": true,
+     "viewers": "44 Zuschauer"
+    }
+   ]
+  },
+  "5796c": {
+   "q": "Zugspitze Grainau Eibsee live cam",
+   "status": 200,
+   "hits": [
+    {
+     "id": "Li3Dvqlo5uE",
+     "title": "🔴 Destination Deutschland – 24/7 LIVE Stream Webcams Germany",
+     "channel": "feratel – your window to the world",
+     "channelId": "UC9xLSF0SZDbVa70iTpghQBw",
+     "live": true,
+     "viewers": "96 Zuschauer"
+    },
+    {
+     "id": "3bc9QzqjCF8",
+     "title": "🔴 Germany Now (24/7 Live Cameras)",
+     "channel": "Earth Now",
+     "channelId": "UChnIgJ8_PDy0AwV84XP9HTA",
+     "live": true,
+     "viewers": "8 Zuschauer"
+    },
+    {
+     "id": "ra_KBU_Qnso",
+     "title": "Webcam Mittenwald",
+     "channel": "Fabian Roessler",
+     "channelId": "UC6BNXp3hVGiUY7QCal1waXg",
+     "live": true,
+     "viewers": ""
+    }
+   ]
+  },
+  "5727c": {
+   "q": "Interlaken live cam Aare Harder",
+   "status": 200,
+   "hits": []
+  },
+  "1410c": {
+   "q": "Kufstein Festung live cam",
+   "status": 200,
+   "hits": []
+  },
+  "3520c": {
+   "q": "Ascona live cam",
+   "status": 200,
+   "hits": [
+    {
+     "id": "xcdlLzB6oys",
+     "title": "LIVE webcam a Verbania",
+     "channel": "Meteo Live Verbano Cusio Ossola",
+     "channelId": "UCRSifKbl6mvqYI8EsR1GqVQ",
+     "live": true,
+     "viewers": "1 Zuschauer"
+    },
+    {
+     "id": "A6R81wOlQqs",
+     "title": "🔵 LIVE from Malaga Airport (AGP/LEMG) - Costa del Sol - Andalucía - Spain - 24/7",
+     "channel": "meteo365es",
+     "channelId": "UCKCw1qKElfcxE6A1KefdG5A",
+     "live": true,
+     "viewers": "24 Zuschauer"
+    },
+    {
+     "id": "jGIDl_G6BS8",
+     "title": "PersiCam! - LA Webcam sulla vita sommersa del Lago Maggiore",
+     "channel": "La Pinta",
+     "channelId": "UCAh5wtDbbGexo_b_soi8V4Q",
+     "live": true,
+     "viewers": ""
+    },
+    {
+     "id": "7kdmNZwVLrw",
+     "title": "LIVE 24/7 Summer Sunset Deep House 2026 🌅 | Luxury Ocean Lounge, Tropical Chillout & Poolside Music",
+     "channel": "Surfboard Deep Chillout",
+     "channelId": "UC9DOSRjbq1iC6Ok_0cf7yKw",
+     "live": true,
+     "viewers": "156 Zuschauer"
+    },
+    {
+     "id": "ST4bcbrHO0g",
+     "title": "🔴 Webcam valle de Toranzo (Cantabria)",
+     "channel": "Tend Networks",
+     "channelId": "UCHu6Tk3ZKYpLxPNF4SyXpqA",
+     "live": true,
+     "viewers": ""
+    },
+    {
+     "id": "VZlfbZAU7uM",
+     "title": "Zalew Krasnobród  widok z Kamieniołomu",
+     "channel": "Kamery Krasnobród",
+     "channelId": "UC4hGDtTATYvjRw0JMRb7F8Q",
+     "live": true,
+     "viewers": ""
+    }
+   ]
+  },
+  "4511c": {
+   "q": "Saas Fee live cam",
+   "status": 200,
+   "hits": [
+    {
+     "id": "enYFXf8u7Lc",
+     "title": "🔴 Schweiz Panorama – 24/7 LIVE Stream Webcams Swiss Alps",
+     "channel": "feratel – your window to the world",
+     "channelId": "UC9xLSF0SZDbVa70iTpghQBw",
+     "live": true,
+     "viewers": "35 Zuschauer"
+    },
+    {
+     "id": "NvDIicBR1s4",
+     "title": "🔴 Ski Panorama – 24/7 LIVE Stream Webcams Skigebiete",
+     "channel": "feratel – your window to the world",
+     "channelId": "UC9xLSF0SZDbVa70iTpghQBw",
+     "live": true,
+     "viewers": "127 Zuschauer"
+    },
+    {
+     "id": "Li3Dvqlo5uE",
+     "title": "🔴 Destination Deutschland – 24/7 LIVE Stream Webcams Germany",
+     "channel": "feratel – your window to the world",
+     "channelId": "UC9xLSF0SZDbVa70iTpghQBw",
+     "live": true,
+     "viewers": "96 Zuschauer"
+    },
+    {
+     "id": "HfgIFGbdGJ0",
+     "title": "The World Live - Original Version | earthTV®",
+     "channel": "earthTV",
+     "channelId": "UCRuyAVeVd7oUwh0LWmxxBBQ",
+     "live": true,
+     "viewers": "252 Zuschauer"
+    },
+    {
+     "id": "7pscn21DgL4",
+     "title": "Live webcam di Carosello 3000 - Livigno",
+     "channel": "Carosello 3000 - Livigno",
+     "channelId": "UC_dQTOYTn6r5Kij3z0_SP6Q",
+     "live": true,
+     "viewers": ""
+    },
+    {
+     "id": "wDn30u-jjik",
+     "title": "Webcam Baumkronenpfad im Nationalpark Hainich bei Bad Langensalza",
+     "channel": "Baumkronenpfad im Nationalpark Hainich",
+     "channelId": "UCm7o5z0tvnXntw-jQ3cYz6w",
+     "live": true,
+     "viewers": ""
+    }
+   ]
+  },
+  "6243c": {
+   "q": "Hindelang Oberjoch live cam",
+   "status": 200,
+   "hits": []
+  },
+  "3753c": {
+   "q": "Altmühlsee Brombachsee live",
+   "status": 200,
+   "hits": []
+  }
+ },
+ "checks": {
+  "_r1bRmNstdw": {
+   "id": "_r1bRmNstdw",
+   "oembed": 200,
+   "watch": 200,
+   "title": "Berner Oberland Live: Eiger, Mönch, Jungfrau & Thunersee – Webcam Chalet Hinkelstein Beatenberg",
+   "author": "Tour-Tips",
+   "authorUrl": "https://www.youtube.com/@TourTips-Unimog-Reisen",
+   "channelId": "UCnQMMDhxjoDqENDrK3c7ehg",
+   "isLive": true,
+   "isLiveNow": true,
+   "liveSince": "2026-12-01T12:41:37+00:00",
+   "playableInEmbed": true,
+   "playability": "OK",
+   "maxHeight": 1080,
+   "hlsManifest": false,
+   "audio": "2ch 44100Hz AUDIO_QUALITY_MEDIUM",
+   "description": "Live aus dem Berner Oberland: Blick vom Chalet Hinkelstein in Beatenberg.\nDiesen Ausblick könnt ihr selbst live bei einem Urlaub im Chalet Hinkelstein genießen.\nAlle Infos zum Ferienhaus: https://www.gast-in-solingen.de/unsere-ferienhaeuser\n\nWillkommen zu unserem Live-Stream mit Panoramablick auf das Herz der Schweizer Alpen. Diese Kamera bietet euch rund um die Uhr einen direkten Einblick auf das",
+   "category": "Travel & Events",
+   "at": "2026-12-19T17:00:25.311Z"
+  },
+  "nHCZaNatODQ": {
+   "id": "nHCZaNatODQ",
+   "oembed": 200,
+   "watch": 200,
+   "title": "Martigny Bourg Valais webcam live",
+   "author": "Martigny-Bourg Live Streaming",
+   "authorUrl": "https://www.youtube.com/@Martigny-Bourg.webcams",
+   "channelId": "UCEv-PRGxCqlI71jTUrou9uw",
+   "isLive": true,
+   "isLiveNow": true,
+   "liveSince": "2026-12-10T08:10:28+00:00",
+   "playableInEmbed": true,
+   "playability": "OK",
+   "maxHeight": 1080,
+   "hlsManifest": false,
+   "audio": "2ch 44100Hz AUDIO_QUALITY_MEDIUM",
+   "description": "Webcam de Martigny-Bourg Valais Suisse Webcam live Live Cam Live Streaming Live Météo.\n \nhttps://www.manu-webcam.ch/webcams",
+   "category": "Entertainment",
+   "at": "2026-12-19T17:00:30.150Z"
+  },
+  "9b5evZuY47c": {
+   "id": "9b5evZuY47c",
+   "oembed": 200,
+   "watch": 200,
+   "title": "PPM St. Moritz Livecam",
+   "author": "St.Moritz",
+   "authorUrl": "https://www.youtube.com/@st.moritz6520",
+   "channelId": "UCq6KD9VBqDc2D6VYJzz7ajw",
+   "isLive": true,
+   "isLiveNow": true,
+   "liveSince": "2026-07-29T07:59:52+00:00",
+   "playableInEmbed": true,
+   "playability": "OK",
+   "maxHeight": 1080,
+   "hlsManifest": false,
+   "audio": "2ch 44100Hz AUDIO_QUALITY_MEDIUM",
+   "description": "",
+   "category": "Entertainment",
+   "at": "2026-12-19T17:00:35.133Z"
+  },
+  "ALZU0HGq-1c": {
+   "id": "ALZU0HGq-1c",
+   "oembed": 200,
+   "watch": 200,
+   "title": "Live WebCam from Hotel Suvretta House - St. Moritz, Switzerland",
+   "author": "Suvretta House",
+   "authorUrl": "https://www.youtube.com/@suvrettahouse",
+   "channelId": "UCuC2O77qFl3UtcUN4KmKaeg",
+   "isLive": true,
+   "isLiveNow": true,
+   "liveSince": "2023-04-20T05:41:18+00:00",
+   "playableInEmbed": true,
+   "playability": "OK",
+   "maxHeight": 1080,
+   "hlsManifest": false,
+   "audio": "2ch 44100Hz AUDIO_QUALITY_MEDIUM",
+   "description": "https://suvrettahouse.ch/en\n\nMusic from #Uppbeat (free for Creators!):\nhttps://uppbeat.io/t/zayner/babel\nLicense code: 3Z2XKGGPBKRZCS84",
+   "category": "Entertainment",
+   "at": "2026-12-19T17:00:39.891Z"
+  },
+  "0fq4SDFpMQA": {
+   "id": "0fq4SDFpMQA",
+   "oembed": 200,
+   "watch": 200,
+   "title": "Hagerhof Thiersee",
+   "author": "Mitterland Tirol",
+   "authorUrl": "https://www.youtube.com/@gottfriedhager4312",
+   "channelId": "UCw8t-PiAIJdsI_zRdy-Naow",
+   "isLive": true,
+   "isLiveNow": true,
+   "liveSince": "2026-10-14T14:26:52+00:00",
+   "playableInEmbed": true,
+   "playability": "OK",
+   "maxHeight": 1080,
+   "hlsManifest": false,
+   "audio": "2ch 44100Hz AUDIO_QUALITY_MEDIUM",
+   "description": "",
+   "category": "Entertainment",
+   "at": "2026-12-19T17:00:44.686Z"
+  },
+  "m_RZzmbIKEU": {
+   "id": "m_RZzmbIKEU",
+   "oembed": 200,
+   "watch": 200,
+   "title": "Webcam Nira Alpina",
+   "author": "Nira Alpina",
+   "authorUrl": "https://www.youtube.com/@NiraalpinaHotelStMoritz",
+   "channelId": "UCk0LnBoHzRzS4a7Duxxlcjw",
+   "isLive": true,
+   "isLiveNow": true,
+   "liveSince": "2024-06-10T16:19:30+00:00",
+   "playableInEmbed": true,
+   "playability": "OK",
+   "maxHeight": 2160,
+   "hlsManifest": false,
+   "audio": "2ch 44100Hz AUDIO_QUALITY_MEDIUM",
+   "description": "",
+   "category": "Entertainment",
+   "at": "2026-12-19T17:00:49.503Z"
+  }
+ }
+}

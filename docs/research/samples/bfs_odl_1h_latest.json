@@ -1,0 +1,77 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "odlinfo_odl_1h_latest.fid--2100d05e_1a285cc9cb7_2403",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.66,
+     52.56
+    ]
+   },
+   "geometry_name": "geom",
+   "properties": {
+    "id": "DEZ3304",
+    "kenn": "153631232",
+    "plz": "39599",
+    "name": "Vinzelberg",
+    "site_status": 1,
+    "site_status_text": "in Betrieb",
+    "kid": 2,
+    "height_above_sea": 50,
+    "start_measure": "2026-12-17T19:00:00Z",
+    "end_measure": "2026-12-17T20:00:00Z",
+    "value": 0.089,
+    "value_cosmic": 0.043,
+    "value_terrestrial": 0.046,
+    "unit": "µSv/h",
+    "validated": 1,
+    "nuclide": "Gamma-ODL-Brutto",
+    "duration": "1h"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "odlinfo_odl_1h_latest.fid--2100d05e_1a285cc9cb7_2404",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.13,
+     47.7
+    ]
+   },
+   "geometry_name": "geom",
+   "properties": {
+    "id": "DEZ3545",
+    "kenn": "083350432",
+    "plz": "78464",
+    "name": "Konstanz",
+    "site_status": 1,
+    "site_status_text": "in Betrieb",
+    "kid": 1,
+    "height_above_sea": 0,
+    "start_measure": "2026-12-17T19:00:00Z",
+    "end_measure": "2026-12-17T20:00:00Z",
+    "value": 0.102,
+    "value_cosmic": 0.042,
+    "value_terrestrial": 0.06,
+    "unit": "µSv/h",
+    "validated": 1,
+    "nuclide": "Gamma-ODL-Brutto",
+    "duration": "1h"
+   }
+  }
+ ],
+ "totalFeatures": 1678,
+ "numberMatched": 1678,
+ "numberReturned": 2,
+ "timeStamp": "2026-12-17T20:58:50.487Z",
+ "crs": {
+  "type": "name",
+  "properties": {
+   "name": "urn:ogc:def:crs:EPSG::4326"
+  }
+ }
+}

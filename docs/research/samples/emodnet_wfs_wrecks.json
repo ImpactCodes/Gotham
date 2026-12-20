@@ -1,0 +1,201 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "wwshipwrecks.1534",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.2663233,
+     54.4225325
+    ]
+   },
+   "geometry_name": "the_geom",
+   "properties": {
+    "wreck_id": "83446",
+    "wreck_cate": "Dangerous wreck",
+    "status": "n/a",
+    "depth": "2.1",
+    "depth_qual": "least depth known",
+    "water_dept": "3",
+    "name": "n/a",
+    "type": "n/a",
+    "flag": "n/a",
+    "length": "n/a",
+    "width": "n/a",
+    "tonnage": "n/a",
+    "tonnage_ty": "n/a",
+    "cargo": "n/a",
+    "date_sunk": "n/a",
+    "circumstan": "n/a",
+    "last_amend": "20151117"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "wwshipwrecks.1554",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.207048,
+     54.423894
+    ]
+   },
+   "geometry_name": "the_geom",
+   "properties": {
+    "wreck_id": "83445",
+    "wreck_cate": "Dangerous wreck",
+    "status": "n/a",
+    "depth": "15.5",
+    "depth_qual": "least depth known",
+    "water_dept": "16",
+    "name": "n/a",
+    "type": "n/a",
+    "flag": "n/a",
+    "length": "n/a",
+    "width": "n/a",
+    "tonnage": "n/a",
+    "tonnage_ty": "n/a",
+    "cargo": "n/a",
+    "date_sunk": "n/a",
+    "circumstan": "n/a",
+    "last_amend": "20151117"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "wwshipwrecks.1557",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.2208148,
+     54.4463176
+    ]
+   },
+   "geometry_name": "the_geom",
+   "properties": {
+    "wreck_id": "83438",
+    "wreck_cate": "Dangerous wreck",
+    "status": "n/a",
+    "depth": "16.8",
+    "depth_qual": "least depth known",
+    "water_dept": "18",
+    "name": "n/a",
+    "type": "n/a",
+    "flag": "n/a",
+    "length": "n/a",
+    "width": "n/a",
+    "tonnage": "n/a",
+    "tonnage_ty": "n/a",
+    "cargo": "n/a",
+    "date_sunk": "n/a",
+    "circumstan": "n/a",
+    "last_amend": "20161106"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "wwshipwrecks.1558",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.2032778,
+     54.4001667
+    ]
+   },
+   "geometry_name": "the_geom",
+   "properties": {
+    "wreck_id": "30583",
+    "wreck_cate": "Dangerous wreck",
+    "status": "dead",
+    "depth": "n/a",
+    "depth_qual": "depth unknown",
+    "water_dept": "13",
+    "name": "n/a",
+    "type": "n/a",
+    "flag": "n/a",
+    "length": "n/a",
+    "width": "n/a",
+    "tonnage": "n/a",
+    "tonnage_ty": "n/a",
+    "cargo": "n/a",
+    "date_sunk": "n/a",
+    "circumstan": "n/a",
+    "last_amend": "20161024"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "wwshipwrecks.2687",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1998552,
+     54.4418973
+    ]
+   },
+   "geometry_name": "the_geom",
+   "properties": {
+    "wreck_id": "83439",
+    "wreck_cate": "Dangerous wreck",
+    "status": "n/a",
+    "depth": "12.9",
+    "depth_qual": "least depth known",
+    "water_dept": "14",
+    "name": "n/a",
+    "type": "n/a",
+    "flag": "n/a",
+    "length": "n/a",
+    "width": "n/a",
+    "tonnage": "n/a",
+    "tonnage_ty": "n/a",
+    "cargo": "n/a",
+    "date_sunk": "n/a",
+    "circumstan": "n/a",
+    "last_amend": "20151117"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "wwshipwrecks.2676",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1788333,
+     54.526
+    ]
+   },
+   "geometry_name": "the_geom",
+   "properties": {
+    "wreck_id": "30558",
+    "wreck_cate": "Dangerous wreck",
+    "status": "dead",
+    "depth": "n/a",
+    "depth_qual": "depth unknown",
+    "water_dept": "8",
+    "name": "AMICA",
+    "type": "yacht",
+    "flag": "n/a",
+    "length": "n/a",
+    "width": "n/a",
+    "tonnage": "n/a",
+    "tonnage_ty": "n/a",
+    "cargo": "n/a",
+    "date_sunk": "19761005",
+    "circumstan": "11.10.76 1 MAN MISSING FROM SUNKEN SAILING YACHT IN POSN 543136N, 101048E APPROX. (LL 8.10.76).",
+    "last_amend": "20151117"
+   }
+  }
+ ],
+ "totalFeatures": 304,
+ "numberMatched": 304,
+ "numberReturned": 6,
+ "timeStamp": "2026-12-18T22:22:44.610Z",
+ "crs": {
+  "type": "name",
+  "properties": {
+   "name": "urn:ogc:def:crs:EPSG::4326"
+  }
+ }
+}

@@ -1,0 +1,39 @@
+"id","ident","type","name","latitude_deg","longitude_deg","elevation_ft","continent","iso_country","iso_region","municipality","scheduled_service","icao_code","iata_code","gps_code","local_code","home_link","wikipedia_link","keywords"
+299694,"DE-0003","small_airport","August Euler Airfield",49.853757,8.586243,358,"EU","DE","DE-HE","Griesheim","no",,,"EDES",,"https://web.archive.org/web/20201019233127/http://www.sla.tu-darmstadt.de/windkanal/einrichtungen_sla/flugplatz_sla/index.de.jsp","https://en.wikipedia.org/wiki/Griesheim_Airport","ZCS, August-Euler Flugplatz, Griesheim Airport"
+315960,"DE-0298","small_airport","Deckenpfronn-Egelsee Airfield",48.6385,8.8175,1895,"EU","DE","DE-BW","Sindelfingen","no","EDSD",,,,"https://translate.google.com/translate?hl=en&sl=de&u=https://www.fsv-sindelfingen-ev.de/index.php%3Fid%3D84&prev=search","https://de.wikipedia.org/wiki/Segelfluggel%C3%A4nde_Deckenpfronn-Egelsee",
+28663,"EDAN","small_airport","Neustadt-Glewe Airfield",53.362444,11.613764,115,"EU","DE","DE-MV","Neustadt-Glewe","no","EDAN",,"EDAN",,"https://www.edan-info.de/aip-vfr.htm","https://de.wikipedia.org/wiki/Flugplatz_Neustadt-Glewe","QGW, Flugplatz Neustadt-Glewe"
+43121,"EDBG","small_airport","Burg Airfield",52.241772,11.85619,173,"EU","DE","DE-ST","Burg bei Magdeburg","no","EDBG",,"EDBG",,,"https://de.wikipedia.org/wiki/Flugplatz_Burg",
+317932,"EDQA","medium_airport","Bamberg-Breitenau Airfield",49.920403,10.914233,811,"EU","DE","DE-BY","Bamberg","no","EDQA",,"EDQA",,"https://www.aeroclub-bamberg.de/","https://de.wikipedia.org/wiki/Flugplatz_Bamberg-Breitenau","Bamberg, Breitenau, ETEJ"
+43125,"EDQG","small_airport","Giebelstadt Airport",49.6480560303,9.966388702390002,981,"EU","DE","DE-BY","Giebelstadt","no","EDQG","GHF","EDQG",,"http://www.edqg.de/","https://en.wikipedia.org/wiki/Giebelstadt_Airport",
+2265,"EDRB","small_airport","Bitburg Airport",49.945278,6.565,1220,"EU","DE","DE-RP","Bitburg","no","EDRB","BBJ","EDRB",,,"https://en.wikipedia.org/wiki/Bitburg_Airport",
+2283,"EDUW","small_airport","Tutow-Betriebs Airfield",53.917731,13.22026,26,"EU","DE","DE-MV","Tutow","no","EDUW",,"EDUW",,,"https://de.wikipedia.org/wiki/Flugplatz_Tutow","Flugplatz Tutow"
+2717,"ETAD","medium_airport","Spangdahlem Air Base",49.976507,6.698413,1197,"EU","DE","DE-RP","Trier","no","ETAD","SPM","ETAD",,"http://www.spangdahlem.af.mil/","https://en.wikipedia.org/wiki/Spangdahlem_Air_Base",
+2718,"ETAR","medium_airport","Ramstein Air Base",49.436901,7.60028,776,"EU","DE","DE-RP","Ramstein-Miesenbach","no","ETAR","RMS","ETAR",,"http://www.ramstein.af.mil/","https://en.wikipedia.org/wiki/Ramstein_Air_Base","Landstuhl Air Base"
+29395,"ETHA","small_airport","Altenstadt Army Airfield",47.835499,10.8712,2425,"EU","DE","DE-BY","Altenstadt","no","ETHA",,"ETHA",,,"http://de.wikipedia.org/wiki/Heeresflugplatz_Altenstadt","Heeresflugplatz Altenstadt"
+2721,"ETHB","medium_airport","Bückeburg Air Base",52.2785,9.08217,230,"EU","DE","DE-NI","Bückeburg","no","ETHB",,"ETHB",,,"https://en.wikipedia.org/wiki/B%C3%BCckeburg_Air_Base",
+2722,"ETHC","medium_airport","Celle Army Airfield",52.591202,10.0221,129,"EU","DE","DE-NI","Celle","no","ETHC",,"ETHC",,,"https://en.wikipedia.org/wiki/Celle_Air_Base","ZCN"
+2724,"ETHF","medium_airport","Fritzlar Army Airfield",51.1146,9.286,565,"EU","DE","DE-HE","Fritzlar","no","ETHF","FRZ","ETHF",,,"https://en.wikipedia.org/wiki/Fritzlar_Air_Base","Heeresflugplatz Fritzlar"
+2725,"ETHL","medium_airport","Laupheim Air Base",48.220299,9.91002,1766,"EU","DE","DE-BW","Laupheim","no","ETHL",,"ETHL",,,"https://en.wikipedia.org/wiki/Laupheim_Air_Base","Militärflugplatz Laupheim"
+2727,"ETHN","medium_airport","Niederstetten Army Air Base",49.39162,9.956747,1536,"EU","DE","DE-BW","Niederstetten","no","ETHN",,"ETHN",,,"https://en.wikipedia.org/wiki/Niederstetten_Air_Base",
+2729,"ETHS","medium_airport","Faßberg Air Base",52.919399,10.185827,245,"EU","DE","DE-NI","Faßberg","no","ETHS",,"ETHS",,,"https://en.wikipedia.org/wiki/Fa%C3%9Fberg_Air_Base","Fassberg"
+2730,"ETIC","medium_airport","Grafenwöhr Army Air Field",49.6987,11.9402,1363,"EU","DE","DE-BY","Grafenwöhr","no","ETIC",,"ETIC",,,"https://en.wikipedia.org/wiki/Grafenw%C3%B6hr_Army_Airfield",
+2732,"ETIH","medium_airport","Hohenfels Army Airfield",49.216541,11.836064,1455,"EU","DE","DE-BY","Hohenfels","no","ETIH",,"ETIH",,,"https://en.wikipedia.org/wiki/Hohenfels_Army_Airfield",
+29972,"ETIK","heliport","Illesheim Army Heliport",49.4739,10.3881,1079,"EU","DE","DE-BY","Illesheim","no","ETIK","ILH","ETIK",,,"https://en.wikipedia.org/wiki/Illesheim_Army_Heliport","Storck Barracks"
+2734,"ETMN","medium_airport","Sea-Airport Cuxhaven/Nordholz / Nordholz Naval Airbase",53.767689,8.659201,74,"EU","DE","DE-NI","Wurster Nordseeküste","yes","ETMN","FCN","ETMN",,,"https://en.wikipedia.org/wiki/Nordholz_Naval_Airbase","Cuxhaven, Fliegerhorst Nordholz, Flughafen Cuxhaven/Nordholz"
+2735,"ETND","medium_airport","Diepholz Air Base",52.585556,8.342222,128,"EU","DE","DE-NI","Diepholz","no","ETND",,"ETND",,,"https://en.wikipedia.org/wiki/Diepholz_Air_Base","Diepholz, Dümmerland"
+2736,"ETNG","medium_airport","Geilenkirchen Air Base",50.9608,6.04242,296,"EU","DE","DE-NW","Geilenkirchen","no","ETNG","GKE","ETNG",,,"https://en.wikipedia.org/wiki/NATO_Air_Base_Geilenkirchen",
+2737,"ETNH","medium_airport","Hohn Air Base",54.312199,9.53817,39,"EU","DE","DE-SH","Hohn","no","ETNH",,"ETNH",,,"https://de.wikipedia.org/wiki/Fliegerhorst_Hohn",
+2739,"ETNL","medium_airport","Rostock-Laage Airport",53.918201,12.2783,138,"EU","DE","DE-MV","Laage","yes","ETNL","RLG","ETNL",,,"https://en.wikipedia.org/wiki/Rostock-Laage_Airport",
+2740,"ETNN","medium_airport","Nörvenich Air Base",50.8312,6.65817,386,"EU","DE","DE-NW","Nörvenich","no","ETNN",,"ETNN",,,"https://en.wikipedia.org/wiki/N%C3%B6rvenich_Air_Base","QOE"
+2741,"ETNS","medium_airport","Schleswig Air Base",54.459301,9.51633,70,"EU","DE","DE-SH","Jagel","no","ETNS","WBG","ETNS",,,"https://en.wikipedia.org/wiki/Schleswig_Air_Base",
+2742,"ETNT","medium_airport","Wittmundhafen Air Base",53.547798,7.66733,26,"EU","DE","DE-NI","Wittmund","no","ETNT",,"ETNT",,,"https://en.wikipedia.org/wiki/Wittmundhafen_Air_Base",
+2744,"ETNW","medium_airport","Wunstorf Air Base",52.457298,9.42717,187,"EU","DE","DE-NI",,"no","ETNW",,"ETNW",,,"https://en.wikipedia.org/wiki/Wunstorf_Air_Base",
+2745,"ETOI","small_airport","Vilseck Army Air Field",49.634077,11.767495,1353,"EU","DE","DE-BY","Vilseck","no","ETOI",,"ETOI",,,,
+2746,"ETOR","closed","Coleman Army Air Field",49.563599,8.46339,309,"EU","DE","DE-BW",,"no",,,,,,"https://en.wikipedia.org/wiki/Coleman_Army_Airfield","ETOR"
+2747,"ETOU","medium_airport","Wiesbaden Army Airfield",50.049800872802734,8.325400352478027,461,"EU","DE","DE-HE","Wiesbaden","no","ETOU","WIE","ETOU",,,"https://en.wikipedia.org/wiki/Wiesbaden_Army_Airfield",
+2749,"ETSB","medium_airport","Büchel Air Base",50.173801,7.06333,1568,"EU","DE","DE-RP","Alflen","no","ETSB",,"ETSB",,,"https://en.wikipedia.org/wiki/B%C3%BCchel_Air_Base",
+2752,"ETSH","medium_airport","Holzdorf Air Base",51.767799,13.1677,265,"EU","DE","DE-BR","Holzdorf","no","ETSH",,"ETSH",,,"https://en.wikipedia.org/wiki/Holzdorf_Air_Base",
+2753,"ETSI","medium_airport","Ingolstadt Manching Airport",48.7156982421875,11.534000396728516,1202,"EU","DE","DE-BY","Manching","no","ETSI","IGS","ETSI",,,"https://en.wikipedia.org/wiki/Ingolstadt_Manching_Airport",
+2754,"ETSL","medium_airport","Lechfeld Air Base",48.185504,10.8612,1822,"EU","DE","DE-BY","Graben","no","ETSL",,"ETSL",,,"https://en.wikipedia.org/wiki/Lechfeld_Air_Base","Fliegerhorst Lechfeld"
+2755,"ETSN","medium_airport","Neuburg Air Base",48.710999,11.2115,1249,"EU","DE","DE-BY","Neuburg an der Donau","no","ETSN",,"ETSN",,,"https://en.wikipedia.org/wiki/Neuburg_Air_Base",
+29405,"ETWM","small_airport","Meppen Air Base",52.723202,7.32633,,"EU","DE","DE-NI",,"no","ETWM",,"ETWM",,,"https://de.wikipedia.org/wiki/Fliegerhorst_Meppen",

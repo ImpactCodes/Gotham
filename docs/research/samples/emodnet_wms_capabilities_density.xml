@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?><WMS_Capabilities xmlns:inspire_common="http://inspire.ec.europa.eu/schemas/common/1.0" xmlns:inspire_vs="http://inspire.ec.europa.eu/schemas/inspire_vs/1.0" version="1.3.0" updateSequence="10924" xmlns="http://www.opengis.net/wms" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.opengis.net/wms https://ows.emodnet-humanactivities.eu/geoserver/schemas/wms/1.3.0/capabilities_1_3_0.xsd http://inspire.ec.europa.eu/schemas/inspire_vs/1.0 https://inspire.ec.europa.eu/schemas/inspire_vs/1.0/inspire_vs.xsd">
+  <Service>
+    <Name>WMS</Name>
+    <Title>GeoServer Web Map Service</Title>
+    <Abstract>A compliant implementation of WMS plus most of the SLD extension (dynamic styling). Can also generate PDF, SVG, KML, GeoRSS</Abstract>
+    <KeywordList>
+      <Keyword>WFS</Keyword>
+      <Keyword>WMS</Keyword>
+      <Keyword>GEOSERVER</Keyword>
+    </KeywordList>
+    <OnlineResource xlink:type="simple" xlink:href="http://geoserver.org"/>
+    <ContactInformation>
+      <ContactPersonPrimary>
+        <ContactPerson/>
+        <ContactOrganization>EMODnet Human Activities</ContactOrganization>
+      </ContactPersonPrimary>
+      <ContactPosition/>
+      <ContactAddress>
+        <AddressType/>
+        <Address/>
+        <City/>
+        <StateOrProvince/>
+        <PostCode/>
+        <Country>UK</Country>
+      </ContactAddress>
+      <ContactVoiceTelephone/>
+      <ContactFacsimileTelephone/>
+      <ContactElectronicMailAddress/>
+    </ContactInformation>
+    <Fees>NONE</Fees>
+    <AccessConstraints>NONE</AccessConstraints>
+  </Service>
+  <Capability>
+  <Layer>
+    <Title>EMODnet Human Activities (gekürzt: nur vesseldensity_allavg)</Title>
+    <Layer queryable="1" opaque="0">
+        <Name>vesseldensity_allavg</Name>
+        <Title>Vessel Density Annual Averages - All types</Title>
+        <Abstract>The Vessel Density maps in the EU are created since the 2019 by Cogea for the European Marine Observation and Data Network (EMODnet). The dataset is updated every year and is available for viewing and download on EMODnet web portal (Human Activities, https://emodnet.ec.europa.eu/en/human-activities). The maps are based on AIS data yearly purchased from Collecte Localisation Satellites (CLS), ORBCOMM and vesseltracker.com. The maps, GeoTIFF format, show shipping density in 1x1km cells of a grid covering all EU waters and some neighbouring areas. Density is expressed as hours per square kilometre per month. The following ship types are available:0 Other, 1 Fishing, 2 Service, 3 Dredging or underwater ops, 4 Sailing, 5 Pleasure Craft, 6 High speed craft, 7 Tug and towing, 8 Passenger, 9 Cargo, 10 Tanker, 11 Military and Law Enforcement, 12 Unknown and All ship types. Data are available by month of year and yearly averages are also available; to date, the data cover the period 2017–2024. For the 2024 the AIS data provider experienced a loss of satellite data starting from the month of June and despite the fact that the provider tried to mitigate this important decrease of data, the average amount of data for 2024 is not dense as the previous years.</Abstract>
+        <KeywordList>
+          <Keyword>vesseldensity_allavg</Keyword>
+          <Keyword>WCS</Keyword>
+          <Keyword>ImageMosaic</Keyword>
+        </KeywordList>
+        <CRS>EPSG:3857</CRS>
+        <CRS>CRS:84</CRS>
+        <EX_GeographicBoundingBox>
+          <westBoundLongitude>-87.7064839294012</westBoundLongitude>
+          <eastBoundLongitude>97.63302660959336</eastBoundLongitude>
+          <southBoundLatitude>14.961111053032125</southBoundLatitude>
+          <northBoundLatitude>86.80081200297836</northBoundLatitude>
+        </EX_GeographicBoundingBox>
+        <BoundingBox CRS="CRS:84" minx="-87.7064839294012" miny="14.961111053032125" maxx="97.63302660959336" maxy="86.80081200297836"/>
+        <BoundingBox CRS="EPSG:3857" minx="-9763441.130289372" miny="1684718.7349552144" maxx="1.086845880678606E7" maxy="2.28223599215428E7"/>
+        <Dimension name="time" default="2024-01-01T00:00:00Z" units="ISO8601">2017-01-01T00:00:00.000Z,2018-01-01T00:00:00.000Z,2019-01-01T00:00:00.000Z,2020-01-01T00:00:00.000Z,2021-01-01T00:00:00.000Z,2022-01-01T00:00:00.000Z,2023-01-01T00:00:00.000Z,2024-01-01T00:00:00.000Z</Dimension>
+        <MetadataURL type="TC211">
+          <Format>text/xml</Format>
+          <OnlineResource xlink:type="simple" xlink:href="https://ows.emodnet-humanactivities.eu/geonetwork/srv/eng/csw?service=CSW&amp;version=2.0.2&amp;request=GetRecordById&amp;elementsetname=full&amp;id=0f2f3ff1-30ef-49e1-96e7-8ca78d58a07c&amp;outputschema=http://www.isotc211.org/2005/gmd"/>
+        </MetadataURL>
+        <DataURL>
+          <Format>application/zip</Format>
+          <OnlineResource xlink:type="simple" xlink:href="https://ows.emodnet-humanactivities.eu/geonetwork/srv/api/records/0f2f3ff1-30ef-49e1-96e7-8ca78d58a07c/attachments/EMODnet_HA_Vessel_Density_allAvg.zip"/>
+        </DataURL>
+        <Style>
+          <Name>VesselDensity</Name>
+          <Title>VesselDensity</Title>
+          <LegendURL width="58" height="213">
+            <Format>image/png</Format>
+            <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="https://ows.emodnet-humanactivities.eu/geoserver/emodnet/ows?service=WMS&amp;version=1.3.0&amp;request=GetLegendGraphic&amp;format=image%2Fpng&amp;width=58&amp;height=213&amp;layer=vesseldensity_allavg"/>
+          </LegendURL>
+        </Style>
+      </Layer>
+  </Layer>
+</Capability>
+</WMS_Capabilities>
